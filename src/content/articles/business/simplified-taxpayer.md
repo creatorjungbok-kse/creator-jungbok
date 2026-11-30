@@ -227,7 +227,7 @@ localSources:
 ## 간이과세자 기준과 받을 수 없는 경우
 
 <figure class="shot">
-  <a href="/images/articles/simplified-taxpayer-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/simplified-taxpayer-card-1.webp" width="800" height="774"><img src="/images/articles/simplified-taxpayer-card-1-m.webp" width="600" height="1041" alt="간이과세자 기준 확인 순서. 1 개인사업자인지 본다, 법인은 간이과세를 받을 수 없다. 2 직전 연도 공급대가가 1억400만원 미만인지 본다, 부동산임대업과 과세유흥장소는 4,800만원 미만. 3 간이과세 배제 업종이 아닌지 본다, 주로 최종소비자를 상대하는 사업은 예외가 있다. 4 일반과세 사업장, 일반과세자 사업 인수, 복식부기의무 같은 다른 배제 사유가 없는지 본다. 하나라도 아니면 원칙적으로 일반과세자다." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/simplified-taxpayer-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/simplified-taxpayer-card-1.webp" width="800" height="774"><img src="/images/articles/simplified-taxpayer-card-1-m.webp" width="600" height="1083" alt="간이과세자 기준 확인 순서. 1 개인사업자인지 본다, 법인은 간이과세를 받을 수 없다. 2 직전 연도 공급대가가 1억400만원 미만인지 본다, 부동산임대업과 과세유흥장소는 4,800만원 미만. 3 간이과세 배제 업종이 아닌지 본다, 주로 최종소비자를 상대하는 사업은 예외가 있다. 4 일반과세 사업장, 일반과세자 사업 인수, 복식부기의무 같은 다른 배제 사유가 없는지 본다. 하나라도 아니면 원칙적으로 일반과세자다." loading="lazy" decoding="async"></picture></a>
   <figcaption>네 가지를 모두 통과해야 간이과세를 받아요. 최종 판단은 세무서 안내를 따라요.</figcaption>
 </figure>
 

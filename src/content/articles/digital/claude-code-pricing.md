@@ -129,7 +129,7 @@ changelog:
 ## 클로드 코드 쓸 수 있는 요금제
 
 <figure class="shot">
-  <a href="/images/articles/claude-code-pricing-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-code-pricing-card-1.webp" width="800" height="528"><img src="/images/articles/claude-code-pricing-card-1-m.webp" width="600" height="849" alt="클로드 코드를 쓸 수 있는 요금제. Free 무료 플랜은 안 되고, Pro와 Max 5x, Max 20x 개인 구독과 Team, Enterprise 구독에는 포함돼 있어요. Console(API) 계정은 사용한 만큼 API 요금이 나가요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/claude-code-pricing-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-code-pricing-card-1.webp" width="800" height="528"><img src="/images/articles/claude-code-pricing-card-1-m.webp" width="600" height="895" alt="클로드 코드를 쓸 수 있는 요금제. Free 무료 플랜은 안 되고, Pro와 Max 5x, Max 20x 개인 구독과 Team, Enterprise 구독에는 포함돼 있어요. Console(API) 계정은 사용한 만큼 API 요금이 나가요." loading="lazy" decoding="async"></picture></a>
   <figcaption>무료 플랜에는 클로드 코드가 없어요.</figcaption>
 </figure>
 

@@ -213,7 +213,7 @@ localSources:
 ## 전자세금계산서 인증서와 보안카드
 
 <figure class="shot">
-  <a href="/images/articles/e-tax-invoice-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/e-tax-invoice-card-2.webp" width="800" height="528"><img src="/images/articles/e-tax-invoice-card-2-m.webp" width="600" height="932" alt="전자세금계산서 전자서명 수단 4가지. 전자세금계산서용 공동인증서는 은행 등 인증기관에서 받고 유료예요. 사업자 범용 공동인증서도 인증기관에서 받고 유료예요. 사업자용 간편인증은 홈택스에서 고르고 2026년 4월부터 홈택스 발급에 쓰여요. 보안카드는 세무서에 가서 신청하고 홈택스와 ARS에서만 써요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/e-tax-invoice-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/e-tax-invoice-card-2.webp" width="800" height="528"><img src="/images/articles/e-tax-invoice-card-2-m.webp" width="600" height="979" alt="전자세금계산서 전자서명 수단 4가지. 전자세금계산서용 공동인증서는 은행 등 인증기관에서 받고 유료예요. 사업자 범용 공동인증서도 인증기관에서 받고 유료예요. 사업자용 간편인증은 홈택스에서 고르고 2026년 4월부터 홈택스 발급에 쓰여요. 보안카드는 세무서에 가서 신청하고 홈택스와 ARS에서만 써요." loading="lazy" decoding="async"></picture></a>
   <figcaption>개인 은행 거래용 공동인증서로는 발급이 안 돼요.</figcaption>
 </figure>
 
