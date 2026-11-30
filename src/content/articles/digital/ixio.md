@@ -83,7 +83,7 @@ localSources:
 ## 익시오 무료로 쓸 수 있는 사람
 
 <figure class="shot">
-  <a href="/images/articles/ixio-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/ixio-card-1-pc.webp" width="800" height="363"><img src="/images/articles/ixio-card-1.webp" width="600" height="980" alt="익시오 쓸 수 있는 사람. LG U+ 휴대폰 고객과 KB리브엠 가입자, 만 14세 이상은 무료로 가입할 수 있어요. SKT, KT 고객과 KB리브엠 외 알뜰폰, 선불 요금제는 가입할 수 없어요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/ixio-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/ixio-card-1-pc.webp" width="800" height="363"><img src="/images/articles/ixio-card-1.webp" width="600" height="1005" alt="익시오 쓸 수 있는 사람. LG U+ 휴대폰 고객과 KB리브엠 가입자, 만 14세 이상은 무료로 가입할 수 있어요. SKT, KT 고객과 KB리브엠 외 알뜰폰, 선불 요금제는 가입할 수 없어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>알뜰폰은 KB리브엠만 가입할 수 있어요.</figcaption>
 </figure>
 
@@ -102,7 +102,7 @@ SKT나 KT를 쓰고 있다면 익시오에 가입할 수 없어요. U+ 망을 �
 ## 익시오 통화녹음 듣고 저장하는 법
 
 <figure class="shot">
-  <a href="/images/articles/ixio-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/ixio-card-2-pc.webp" width="800" height="297"><img src="/images/articles/ixio-card-2.webp" width="600" height="895" alt="익시오 통화녹음 듣고 저장하는 법. 1 최근 기록을 열어요. 2 통화 요약을 눌러요. 3 더보기를 눌러요. 4 녹음 파일 저장이나 대화 내용 저장을 눌러요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/ixio-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/ixio-card-2-pc.webp" width="800" height="297"><img src="/images/articles/ixio-card-2.webp" width="600" height="939" alt="익시오 통화녹음 듣고 저장하는 법. 1 최근 기록을 열어요. 2 통화 요약을 눌러요. 3 더보기를 눌러요. 4 녹음 파일 저장이나 대화 내용 저장을 눌러요." loading="lazy" decoding="async"></picture></a>
   <figcaption>녹음은 앱 안에서 바로 들을 수 있어요.</figcaption>
 </figure>
 
@@ -132,7 +132,7 @@ SKT나 KT를 쓰고 있다면 익시오에 가입할 수 없어요. U+ 망을 �
 ## 익시오 녹음 백업할 때 주의할 점
 
 <figure class="shot">
-  <a href="/images/articles/ixio-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/ixio-card-3-pc.webp" width="800" height="310"><img src="/images/articles/ixio-card-3.webp" width="600" height="799" alt="익시오 쓰기 전에 꼭 확인할 것. 앱을 지우면 녹음도 같이 지워지고, 폰을 바꾸기 전에 백업 및 복원을 해야 해요. 해외에서는 통화녹음이 안 되고, 궁금한 건 114로 물어봐요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/ixio-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/ixio-card-3-pc.webp" width="800" height="310"><img src="/images/articles/ixio-card-3.webp" width="600" height="894" alt="익시오 쓰기 전에 꼭 확인할 것. 앱을 지우면 녹음도 같이 지워지고, 폰을 바꾸기 전에 백업 및 복원을 해야 해요. 해외에서는 통화녹음이 안 되고, 궁금한 건 114로 물어봐요." loading="lazy" decoding="async"></picture></a>
   <figcaption>폰을 바꾸기 전에 백업부터 해요.</figcaption>
 </figure>
 

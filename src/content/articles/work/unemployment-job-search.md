@@ -138,7 +138,7 @@ localSources:
 ## 실업급여 구직활동 인정 기준
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-job-search-card-1.webp" class="shot__zoom"><img src="/images/articles/unemployment-job-search-card-1.webp" width="800" height="528" alt="일반 수급자 기준 실업급여 구직활동 차수별 횟수. 1차는 고용센터에 출석해 집체교육을 받고 따로 낼 활동은 없다. 2차와 3차는 4주에 1회이고 취업특강 같은 구직외활동도 된다. 4차부터는 4주에 2회이고 입사지원이나 면접 같은 구직활동 1회를 꼭 포함하며 4차는 출석한다. 8차부터는 1주에 1회, 구직활동만 인정되고 8차는 출석한다(받는 날이 210일 이상인 사람)." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-job-search-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-job-search-card-1.webp" width="800" height="528"><img src="/images/articles/unemployment-job-search-card-1-m.webp" width="600" height="948" alt="일반 수급자 기준 실업급여 구직활동 차수별 횟수. 1차는 고용센터에 출석해 집체교육을 받고 따로 낼 활동은 없다. 2차와 3차는 4주에 1회이고 취업특강 같은 구직외활동도 된다. 4차부터는 4주에 2회이고 입사지원이나 면접 같은 구직활동 1회를 꼭 포함하며 4차는 출석한다. 8차부터는 1주에 1회, 구직활동만 인정되고 8차는 출석한다(받는 날이 210일 이상인 사람)." loading="lazy" decoding="async"></picture></a>
   <figcaption>60세 이상·장애인과 반복 수급자는 기준이 달라요.</figcaption>
 </figure>
 
@@ -179,7 +179,7 @@ localSources:
 ### 인정 안 되는 구직활동
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-job-search-card-2.webp" class="shot__zoom"><img src="/images/articles/unemployment-job-search-card-2.webp" width="800" height="541" alt="실업급여 구직활동으로 인정되는 것과 안 되는 것. 인정되는 것은 고용24나 취업포털 입사지원, 채용 면접, 채용박람회 참여 후 면접, 한도 안의 취업특강. 인정 안 되는 것은 같은 회사만 반복 지원, 전화나 인터넷으로 문의만 한 것, 구직 신청과 현저히 다른 공고에 지원, 어학학원 수강." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-job-search-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-job-search-card-2.webp" width="800" height="541"><img src="/images/articles/unemployment-job-search-card-2-m.webp" width="600" height="1051" alt="실업급여 구직활동으로 인정되는 것과 안 되는 것. 인정되는 것은 고용24나 취업포털 입사지원, 채용 면접, 채용박람회 참여 후 면접, 한도 안의 취업특강. 인정 안 되는 것은 같은 회사만 반복 지원, 전화나 인터넷으로 문의만 한 것, 구직 신청과 현저히 다른 공고에 지원, 어학학원 수강." loading="lazy" decoding="async"></picture></a>
   <figcaption>지원했다고 다 인정되는 건 아니에요.</figcaption>
 </figure>
 
@@ -232,7 +232,7 @@ localSources:
 ### 2차와 3차 실업인정
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-job-search-card-3.webp" class="shot__zoom"><img src="/images/articles/unemployment-job-search-card-3.webp" width="800" height="419" alt="일반 수급자의 구직외활동 한도. 수급기간 전체에서 취업특강 2회(2025년 3월 31일 이전 신청자는 3회), 직업심리검사 1회, 심리안정프로그램 1회까지 인정된다. 65세 이상과 장애인은 횟수 제한이 없다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-job-search-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-job-search-card-3.webp" width="800" height="419"><img src="/images/articles/unemployment-job-search-card-3-m.webp" width="600" height="693" alt="일반 수급자의 구직외활동 한도. 수급기간 전체에서 취업특강 2회(2025년 3월 31일 이전 신청자는 3회), 직업심리검사 1회, 심리안정프로그램 1회까지 인정된다. 65세 이상과 장애인은 횟수 제한이 없다." loading="lazy" decoding="async"></picture></a>
   <figcaption>2025년 3월 31일 이전 신청자는 취업특강이 3회예요.</figcaption>
 </figure>
 
@@ -245,7 +245,7 @@ localSources:
 ### 실업급여 구직활동 4차
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-job-search-card-4.webp" class="shot__zoom"><img src="/images/articles/unemployment-job-search-card-4.webp" width="800" height="774" alt="일반 수급자의 4차 실업인정 준비 순서. 1 4주에 2회, 그중 입사지원이나 면접 1회라는 횟수를 확인한다. 2 같은 날은 1건만 인정되니 날짜를 나눠 지원한다. 3 고용24 밖에서 지원했다면 공고와 증빙을 그날 저장한다. 4 고용센터에 출석할 때 고용24 밖 증빙을 실물로 챙겨 간다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-job-search-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-job-search-card-4.webp" width="800" height="774"><img src="/images/articles/unemployment-job-search-card-4-m.webp" width="600" height="1065" alt="일반 수급자의 4차 실업인정 준비 순서. 1 4주에 2회, 그중 입사지원이나 면접 1회라는 횟수를 확인한다. 2 같은 날은 1건만 인정되니 날짜를 나눠 지원한다. 3 고용24 밖에서 지원했다면 공고와 증빙을 그날 저장한다. 4 고용센터에 출석할 때 고용24 밖 증빙을 실물로 챙겨 간다." loading="lazy" decoding="async"></picture></a>
   <figcaption>출석 방식은 센터 사정에 따라 바뀔 수 있어요.</figcaption>
 </figure>
 

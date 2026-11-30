@@ -112,7 +112,7 @@ localSources:
 ## 구글 안티그래비티 설치 방법
 
 <figure class="shot">
-  <a href="/images/articles/google-antigravity-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/google-antigravity-card-1-pc.webp" width="800" height="308"><img src="/images/articles/google-antigravity-card-1.webp" width="600" height="702" alt="안티그래비티 지원 OS. 윈도우는 10 이상 64비트, 맥은 macOS 13 이상 애플 실리콘과 인텔, 리눅스는 우분투 20 이상 등에서 x64와 ARM64를 지원해요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/google-antigravity-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/google-antigravity-card-1-pc.webp" width="800" height="308"><img src="/images/articles/google-antigravity-card-1.webp" width="600" height="754" alt="안티그래비티 지원 OS. 윈도우는 10 이상 64비트, 맥은 macOS 13 이상 애플 실리콘과 인텔, 리눅스는 우분투 20 이상 등에서 x64와 ARM64를 지원해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>설치 파일은 antigravity.google/download에서 받아요.</figcaption>
 </figure>
 
@@ -138,7 +138,7 @@ localSources:
 ## 안티그래비티 한글 설정
 
 <figure class="shot">
-  <a href="/images/articles/google-antigravity-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/google-antigravity-card-2-pc.webp" width="800" height="297"><img src="/images/articles/google-antigravity-card-2.webp" width="600" height="1169" alt="안티그래비티 한글로 쓰는 법. 1 내 폴더의 .gemini 안에 규칙 파일을 만들어요. 2 이름은 GEMINI.md 또는 AGENTS.md로 해요. 3 항상 한국어로 답해 줘라고 적어요. 4 저장하면 모든 프로젝트에 늘 적용돼요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/google-antigravity-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/google-antigravity-card-2-pc.webp" width="800" height="297"><img src="/images/articles/google-antigravity-card-2.webp" width="600" height="981" alt="안티그래비티 한글로 쓰는 법. 1 내 폴더의 .gemini 안에 규칙 파일을 만들어요. 2 이름은 GEMINI.md 또는 AGENTS.md로 해요. 3 항상 한국어로 답해 줘라고 적어요. 4 저장하면 모든 프로젝트에 늘 적용돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>프로젝트 폴더에 두면 그 프로젝트에만 적용돼요.</figcaption>
 </figure>
 
@@ -153,7 +153,7 @@ localSources:
 ## 안티그래비티 요금 가격
 
 <figure class="shot">
-  <a href="/images/articles/google-antigravity-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/google-antigravity-card-3-pc.webp" width="800" height="308"><img src="/images/articles/google-antigravity-card-3.webp" width="600" height="1009" alt="안티그래비티 요금 가격. 개인 무료는 0원이고 사용량이 매주 충전돼요. Google AI Pro는 월 29,000원으로 5시간마다 충전되고, Google AI Ultra는 월 119,000원부터로 가장 많이 써요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/google-antigravity-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/google-antigravity-card-3-pc.webp" width="800" height="308"><img src="/images/articles/google-antigravity-card-3.webp" width="600" height="800" alt="안티그래비티 요금 가격. 개인 무료는 0원이고 사용량이 매주 충전돼요. Google AI Pro는 월 29,000원으로 5시간마다 충전되고, Google AI Ultra는 월 119,000원부터로 가장 많이 써요." loading="lazy" decoding="async"></picture></a>
   <figcaption>회사 계정은 Pro, Ultra 대신 기업용 요금제를 써요.</figcaption>
 </figure>
 

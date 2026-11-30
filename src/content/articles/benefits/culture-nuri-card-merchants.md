@@ -120,7 +120,7 @@ localSources:
 ## 문화누리카드 사용처와 쓸 수 없는 곳
 
 <figure class="shot">
-  <a href="/images/articles/culture-nuri-card-merchants-card-1.webp" class="shot__zoom"><img src="/images/articles/culture-nuri-card-merchants-card-1.webp" width="800" height="541" alt="문화누리카드를 쓸 수 있는 곳과 없는 곳. 쓸 수 있는 곳은 문화·관광·체육 분야 가맹점, 기차와 시외·고속버스, 영화관 매점과 지역축제 음식부스예요. 쓸 수 없는 곳은 마트·백화점·다이소, 쿠팡 같은 오픈마켓, 식당·카페와 옷·신발, 시내버스·지하철·택시예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/culture-nuri-card-merchants-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/culture-nuri-card-merchants-card-1.webp" width="800" height="541"><img src="/images/articles/culture-nuri-card-merchants-card-1-m.webp" width="600" height="927" alt="문화누리카드를 쓸 수 있는 곳과 없는 곳. 쓸 수 있는 곳은 문화·관광·체육 분야 가맹점, 기차와 시외·고속버스, 영화관 매점과 지역축제 음식부스예요. 쓸 수 없는 곳은 마트·백화점·다이소, 쿠팡 같은 오픈마켓, 식당·카페와 옷·신발, 시내버스·지하철·택시예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>업종보다 가맹점으로 등록됐는지가 먼저예요.</figcaption>
 </figure>
 
@@ -152,7 +152,7 @@ localSources:
 ## 문화누리카드 사용처 찾는 방법 3가지
 
 <figure class="shot">
-  <a href="/images/articles/culture-nuri-card-merchants-card-2.webp" class="shot__zoom"><img src="/images/articles/culture-nuri-card-merchants-card-2.webp" width="800" height="387" alt="문화누리카드 가맹점 찾는 순서. 1단계 누리집 오프라인 가맹점 검색, 2단계 모바일 앱 가맹점 메뉴 검색, 3단계 네이버 지도에서 문화누리카드 검색, 4단계 작은 가게는 미리 전화로 결제되는지 확인." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/culture-nuri-card-merchants-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/culture-nuri-card-merchants-card-2.webp" width="800" height="387"><img src="/images/articles/culture-nuri-card-merchants-card-2-m.webp" width="600" height="939" alt="문화누리카드 가맹점 찾는 순서. 1단계 누리집 오프라인 가맹점 검색, 2단계 모바일 앱 가맹점 메뉴 검색, 3단계 네이버 지도에서 문화누리카드 검색, 4단계 작은 가게는 미리 전화로 결제되는지 확인." loading="lazy" decoding="async"></picture></a>
   <figcaption>세 군데에서 찾아보고, 작은 가게는 전화로 한 번 더 확인해요.</figcaption>
 </figure>
 
@@ -174,7 +174,7 @@ localSources:
 ## 문화누리카드 사용처 우리 지역에서 찾기
 
 <figure class="shot">
-  <a href="/images/articles/culture-nuri-card-merchants-card-3.webp" class="shot__zoom"><img src="/images/articles/culture-nuri-card-merchants-card-3.webp" width="800" height="528" alt="문화누리카드 지역별 가맹점 찾기. 부산, 대구, 대전, 울산 같은 광역시는 그 시를 고르고 분류도 같이 골라요. 광주는 2026년 누리집에서 전남광주로 묶여 있어요. 전주는 전북을 고른 뒤 이름이나 주소로 찾아요. 제주는 제주를 고르고 렌터카·숙박 같은 관광 분류로 찾아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/culture-nuri-card-merchants-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/culture-nuri-card-merchants-card-3.webp" width="800" height="528"><img src="/images/articles/culture-nuri-card-merchants-card-3-m.webp" width="600" height="849" alt="문화누리카드 지역별 가맹점 찾기. 부산, 대구, 대전, 울산 같은 광역시는 그 시를 고르고 분류도 같이 골라요. 광주는 2026년 누리집에서 전남광주로 묶여 있어요. 전주는 전북을 고른 뒤 이름이나 주소로 찾아요. 제주는 제주를 고르고 렌터카·숙박 같은 관광 분류로 찾아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>지역 검색에서 고를 시·도 이름이에요.</figcaption>
 </figure>
 
@@ -232,7 +232,7 @@ CGV, 롯데시네마, 메가박스 세 곳에서 쓰고, 할인 조건은 영화
 ## 문화누리카드 사용처에서 결제 안 될 때 확인할 것
 
 <figure class="shot">
-  <a href="/images/articles/culture-nuri-card-merchants-card-4.webp" class="shot__zoom"><img src="/images/articles/culture-nuri-card-merchants-card-4.webp" width="800" height="913" alt="문화누리카드 결제가 안 될 때 확인 순서. 카드 인식이 안 되면 IC 칸에 꽂아 거절을 받은 뒤 다시 긁어요. 한도초과는 결제 금액이 잔액보다 큰 경우예요. 비밀번호를 3번 틀리면 카드가 정지되고 바꾸면 1시간 뒤부터 써요. 거절 사유는 NH농협카드 1644-4000, 가맹점으로 검색되는데 결제가 안 되면 문화누리카드 고객지원센터 1544-3412에 알려요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/culture-nuri-card-merchants-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/culture-nuri-card-merchants-card-4.webp" width="800" height="913"><img src="/images/articles/culture-nuri-card-merchants-card-4-m.webp" width="600" height="1193" alt="문화누리카드 결제가 안 될 때 확인 순서. 카드 인식이 안 되면 IC 칸에 꽂아 거절을 받은 뒤 다시 긁어요. 한도초과는 결제 금액이 잔액보다 큰 경우예요. 비밀번호를 3번 틀리면 카드가 정지되고 바꾸면 1시간 뒤부터 써요. 거절 사유는 NH농협카드 1644-4000, 가맹점으로 검색되는데 결제가 안 되면 문화누리카드 고객지원센터 1544-3412에 알려요." loading="lazy" decoding="async"></picture></a>
   <figcaption>결제 단계에서 막히면 이 순서대로 확인해 보세요.</figcaption>
 </figure>
 
