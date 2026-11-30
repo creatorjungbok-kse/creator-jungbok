@@ -109,7 +109,7 @@ localSources:
 ## 주휴수당 계산 방법과 예시
 
 <figure class="shot">
-  <a href="/images/articles/weekly-holiday-pay-card-1.webp" class="shot__zoom"><img src="/images/articles/weekly-holiday-pay-card-1.webp" width="800" height="391" alt="주휴수당 계산 예시. 4주 평균 주 15시간 이상이고 그 주를 개근했다면 1주 소정근로시간을 5로 나눠 주휴시간을 구해요(최대 8시간). 주 20시간이면 주휴시간 4시간에 2026년 시급 10,320원을 곱해 주휴수당은 41,280원이에요. 같은 업무 통상근로자가 주 5일 근무하는 일반적인 경우 기준이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/weekly-holiday-pay-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/weekly-holiday-pay-card-1.webp" width="800" height="391"><img src="/images/articles/weekly-holiday-pay-card-1-m.webp" width="600" height="754" alt="주휴수당 계산 예시. 4주 평균 주 15시간 이상이고 그 주를 개근했다면 1주 소정근로시간을 5로 나눠 주휴시간을 구해요(최대 8시간). 주 20시간이면 주휴시간 4시간에 2026년 시급 10,320원을 곱해 주휴수당은 41,280원이에요. 같은 업무 통상근로자가 주 5일 근무하는 일반적인 경우 기준이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>1주 근로시간을 5로 나누고 시급을 곱하면 돼요.</figcaption>
 </figure>
 
@@ -156,7 +156,7 @@ A2에 20, B2에 10,320을 넣으면 41,280원이 나와요. 위 표랑 같은 �
 ### 다른 계산기와 결과가 다를 때
 
 <figure class="shot">
-  <a href="/images/articles/weekly-holiday-pay-card-2.webp" class="shot__zoom"><img src="/images/articles/weekly-holiday-pay-card-2.webp" width="800" height="570" alt="다른 계산기와 금액이 다를 때 확인할 것. 1주 근로시간은 실제로 일한 시간이 아니라 근로계약서에 약속한 시간을 넣고 더 일한 시간은 빼야 해요. 시급 기준 연도가 2026년 10,320원인지 2027년 10,700원인지 확인해요. 이미 주휴수당이 들어간 시급을 넣으면 두 번 계산돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/weekly-holiday-pay-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/weekly-holiday-pay-card-2.webp" width="800" height="570"><img src="/images/articles/weekly-holiday-pay-card-2-m.webp" width="600" height="809" alt="다른 계산기와 금액이 다를 때 확인할 것. 1주 근로시간은 실제로 일한 시간이 아니라 근로계약서에 약속한 시간을 넣고 더 일한 시간은 빼야 해요. 시급 기준 연도가 2026년 10,320원인지 2027년 10,700원인지 확인해요. 이미 주휴수당이 들어간 시급을 넣으면 두 번 계산돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>근로시간, 시급 연도, 주휴 포함 여부부터 비교해 보세요.</figcaption>
 </figure>
 
@@ -169,7 +169,7 @@ A2에 20, B2에 10,320을 넣으면 41,280원이 나와요. 위 표랑 같은 �
 ## 주휴수당 포함 시급표
 
 <figure class="shot">
-  <a href="/images/articles/weekly-holiday-pay-card-3.webp" class="shot__zoom"><img src="/images/articles/weekly-holiday-pay-card-3.webp" width="800" height="528" alt="주휴수당 포함 시급표. 4주 평균 주 15시간 이상 일하고 개근했다면 주휴수당 포함 시급은 시급 × 1.2예요. 2026년 최저임금 10,320원은 12,384원, 2027년 최저임금 10,700원은 12,840원, 시급 12,000원은 14,400원, 13,000원은 15,600원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/weekly-holiday-pay-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/weekly-holiday-pay-card-3.webp" width="800" height="528"><img src="/images/articles/weekly-holiday-pay-card-3-m.webp" width="600" height="849" alt="주휴수당 포함 시급표. 4주 평균 주 15시간 이상 일하고 개근했다면 주휴수당 포함 시급은 시급 × 1.2예요. 2026년 최저임금 10,320원은 12,384원, 2027년 최저임금 10,700원은 12,840원, 시급 12,000원은 14,400원, 13,000원은 15,600원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>1주에 몇 시간 일하든 1.2배는 같아요.</figcaption>
 </figure>
 
@@ -180,7 +180,7 @@ A2에 20, B2에 10,320을 넣으면 41,280원이 나와요. 위 표랑 같은 �
 ### 주휴수당 포함 시급 공고와 최저임금
 
 <figure class="shot">
-  <a href="/images/articles/weekly-holiday-pay-card-4.webp" class="shot__zoom"><img src="/images/articles/weekly-holiday-pay-card-4.webp" width="800" height="456" alt="주휴 포함 시급이 최저임금을 넘는지 확인하는 방법. 주휴 포함 시급을 1.2로 나누면 주휴수당을 뺀 시급이 나와요. 주휴 포함 12,000원은 시급 10,000원으로 2026년 최저임금 10,320원보다 낮아 최저임금 위반 소지가 있고, 주휴 포함 13,000원은 약 10,833원으로 2026년·2027년 최저임금 이상이에요. 최저임금을 지키려면 주휴 포함 시급이 2026년 12,384원 이상, 2027년 12,840원 이상이어야 해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/weekly-holiday-pay-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/weekly-holiday-pay-card-4.webp" width="800" height="456"><img src="/images/articles/weekly-holiday-pay-card-4-m.webp" width="600" height="918" alt="주휴 포함 시급이 최저임금을 넘는지 확인하는 방법. 주휴 포함 시급을 1.2로 나누면 주휴수당을 뺀 시급이 나와요. 주휴 포함 12,000원은 시급 10,000원으로 2026년 최저임금 10,320원보다 낮아 최저임금 위반 소지가 있고, 주휴 포함 13,000원은 약 10,833원으로 2026년·2027년 최저임금 이상이에요. 최저임금을 지키려면 주휴 포함 시급이 2026년 12,384원 이상, 2027년 12,840원 이상이어야 해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>2026년엔 주휴 포함 12,384원 이상이어야 해요.</figcaption>
 </figure>
 

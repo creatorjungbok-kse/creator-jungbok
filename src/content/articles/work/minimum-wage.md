@@ -99,7 +99,7 @@ localSources:
 ## 최저임금 2026년과 2027년 금액
 
 <figure class="shot">
-  <a href="/images/articles/minimum-wage-card-1.webp" class="shot__zoom"><img src="/images/articles/minimum-wage-card-1.webp" width="800" height="419" alt="최저임금 2026년과 2027년. 2026년 시급 10,320원(주 40시간 월 2,156,880원), 2027년 시급 10,700원(월 2,236,300원), 2027년 인상액은 380원으로 3.7%예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/minimum-wage-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/minimum-wage-card-1.webp" width="800" height="419"><img src="/images/articles/minimum-wage-card-1-m.webp" width="600" height="754" alt="최저임금 2026년과 2027년. 2026년 시급 10,320원(주 40시간 월 2,156,880원), 2027년 시급 10,700원(월 2,236,300원), 2027년 인상액은 380원으로 3.7%예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>2027년 금액은 2027년 1월 1일부터 일한 시간에 적용돼요.</figcaption>
 </figure>
 
@@ -119,7 +119,7 @@ localSources:
 ## 최저임금 미달인지 3단계로 확인하는 법
 
 <figure class="shot">
-  <a href="/images/articles/minimum-wage-card-2.webp" class="shot__zoom"><img src="/images/articles/minimum-wage-card-2.webp" width="800" height="636" alt="최저임금 미달 확인 3단계. 1단계 기본급, 주휴수당, 매달 주는 상여금 등 최저임금에 들어가는 돈만 더하기. 2단계 월 기준시간 찾기, 주 40시간이면 209시간. 3단계 1을 2로 나눈 시간급을 2026년 10,320원, 2027년 10,700원과 비교하기." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/minimum-wage-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/minimum-wage-card-2.webp" width="800" height="636"><img src="/images/articles/minimum-wage-card-2-m.webp" width="600" height="793" alt="최저임금 미달 확인 3단계. 1단계 기본급, 주휴수당, 매달 주는 상여금 등 최저임금에 들어가는 돈만 더하기. 2단계 월 기준시간 찾기, 주 40시간이면 209시간. 3단계 1을 2로 나눈 시간급을 2026년 10,320원, 2027년 10,700원과 비교하기." loading="lazy" decoding="async"></picture></a>
   <figcaption>들어가는 돈만 더해서 월 기준시간으로 나누면 돼요.</figcaption>
 </figure>
 
@@ -134,7 +134,7 @@ localSources:
 ### 들어가는 돈과 빠지는 돈
 
 <figure class="shot">
-  <a href="/images/articles/minimum-wage-card-3.webp" class="shot__zoom"><img src="/images/articles/minimum-wage-card-3.webp" width="800" height="541" alt="최저임금 계산에 들어가는 돈과 빠지는 돈. 들어가는 돈은 기본급과 매월 주는 직무·직책수당, 주휴수당, 매달 1회 이상 주는 상여금, 매달 현금으로 주는 식대·교통비예요. 빠지는 돈은 연장·휴일근로 임금과 가산임금, 연차휴가 미사용수당, 1개월 넘는 주기로 주는 상여금, 식사·숙소 같은 현물이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/minimum-wage-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/minimum-wage-card-3.webp" width="800" height="541"><img src="/images/articles/minimum-wage-card-3-m.webp" width="600" height="1051" alt="최저임금 계산에 들어가는 돈과 빠지는 돈. 들어가는 돈은 기본급과 매월 주는 직무·직책수당, 주휴수당, 매달 1회 이상 주는 상여금, 매달 현금으로 주는 식대·교통비예요. 빠지는 돈은 연장·휴일근로 임금과 가산임금, 연차휴가 미사용수당, 1개월 넘는 주기로 주는 상여금, 식사·숙소 같은 현물이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>매달 정기적으로 받는 돈은 들어가고, 추가 근로 대가는 빠져요.</figcaption>
 </figure>
 
@@ -160,7 +160,7 @@ localSources:
 ### 계산 예시
 
 <figure class="shot">
-  <a href="/images/articles/minimum-wage-card-4.webp" class="shot__zoom"><img src="/images/articles/minimum-wage-card-4.webp" width="800" height="391" alt="주 40시간, 2026년 가정 계산 예시. 기본급 190만원과 현금 식대 20만원을 더한 210만원이 들어가는 돈이고 연장근로수당 15만원은 빠져요. 210만원을 209시간으로 나누면 약 10,048원이라 2026년 최저임금 10,320원보다 적어 미달이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/minimum-wage-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/minimum-wage-card-4.webp" width="800" height="391"><img src="/images/articles/minimum-wage-card-4-m.webp" width="600" height="755" alt="주 40시간, 2026년 가정 계산 예시. 기본급 190만원과 현금 식대 20만원을 더한 210만원이 들어가는 돈이고 연장근로수당 15만원은 빠져요. 210만원을 209시간으로 나누면 약 10,048원이라 2026년 최저임금 10,320원보다 적어 미달이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>연장근로수당을 빼고 계산하면 최저임금보다 적어요.</figcaption>
 </figure>
 

@@ -138,7 +138,7 @@ localSources:
 ## 클로드 요금제 가격
 
 <figure class="shot">
-  <a href="/images/articles/claude-pricing-card-1.webp" class="shot__zoom"><img src="/images/articles/claude-pricing-card-1.webp" width="800" height="419" alt="클로드 개인 요금제 세전 공식 가격. Pro는 월 20달러로 한국 표시 가격은 월 22달러, Max 5x는 월 100달러로 한국 표시 가격은 110달러부터, Max 20x는 월 200달러로 한국 표시 가격은 약 220달러. 2026년 10월 28일 Anthropic 공식 요금 페이지 기준." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/claude-pricing-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-pricing-card-1.webp" width="800" height="419"><img src="/images/articles/claude-pricing-card-1-m.webp" width="600" height="730" alt="클로드 개인 요금제 세전 공식 가격. Pro는 월 20달러로 한국 표시 가격은 월 22달러, Max 5x는 월 100달러로 한국 표시 가격은 110달러부터, Max 20x는 월 200달러로 한국 표시 가격은 약 220달러. 2026년 10월 28일 Anthropic 공식 요금 페이지 기준." loading="lazy" decoding="async"></picture></a>
   <figcaption>한국에서는 부가세 10%가 붙은 가격으로 보여요.</figcaption>
 </figure>
 
@@ -183,7 +183,7 @@ Max에는 월간 API 크레딧도 있어요. Max 5x는 월 $100, Max 20x는 월 
 ### 클로드 요금제 토큰과 사용량 한도
 
 <figure class="shot">
-  <a href="/images/articles/claude-pricing-card-2.webp" class="shot__zoom"><img src="/images/articles/claude-pricing-card-2.webp" width="800" height="570" alt="클로드 사용량 한도 기준. 모든 플랜에 5시간 세션 한도가 있고 5시간마다 다시 채워진다. 유료 플랜에는 주간 한도도 있다. 웹, 데스크톱, 모바일, Claude Code 사용량이 같은 한도에서 빠진다. 대화 길이, 첨부 파일, 고른 모델, 쓰는 기능에 따라 쓸 수 있는 양이 달라진다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/claude-pricing-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-pricing-card-2.webp" width="800" height="570"><img src="/images/articles/claude-pricing-card-2-m.webp" width="600" height="840" alt="클로드 사용량 한도 기준. 모든 플랜에 5시간 세션 한도가 있고 5시간마다 다시 채워진다. 유료 플랜에는 주간 한도도 있다. 웹, 데스크톱, 모바일, Claude Code 사용량이 같은 한도에서 빠진다. 대화 길이, 첨부 파일, 고른 모델, 쓰는 기능에 따라 쓸 수 있는 양이 달라진다." loading="lazy" decoding="async"></picture></a>
   <figcaption>지금 얼마나 썼는지는 설정 > 사용량에서 봐요.</figcaption>
 </figure>
 
@@ -196,7 +196,7 @@ Max에는 월간 API 크레딧도 있어요. Max 5x는 월 $100, Max 20x는 월 
 ## 클로드 요금제 추천
 
 <figure class="shot">
-  <a href="/images/articles/claude-pricing-card-3.webp" class="shot__zoom"><img src="/images/articles/claude-pricing-card-3.webp" width="800" height="528" alt="1년 넘게 써 본 경험으로 정리한 클로드 요금제 추천. 가끔 질문하고 글을 다듬는 정도면 Free 0달러, 일반적인 사용이면 Pro 월 20달러, 사업이나 코딩, Claude Code 작업이면 Max 5x 월 100달러, Max 5x 한도에 자주 걸릴 만큼 방대한 작업이면 Max 20x 월 200달러." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/claude-pricing-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-pricing-card-3.webp" width="800" height="528"><img src="/images/articles/claude-pricing-card-3-m.webp" width="600" height="849" alt="1년 넘게 써 본 경험으로 정리한 클로드 요금제 추천. 가끔 질문하고 글을 다듬는 정도면 Free 0달러, 일반적인 사용이면 Pro 월 20달러, 사업이나 코딩, Claude Code 작업이면 Max 5x 월 100달러, Max 5x 한도에 자주 걸릴 만큼 방대한 작업이면 Max 20x 월 200달러." loading="lazy" decoding="async"></picture></a>
   <figcaption>제가 직접 써 보고 정리한 기준이에요.</figcaption>
 </figure>
 
@@ -211,7 +211,7 @@ Max에는 월간 API 크레딧도 있어요. Max 5x는 월 $100, Max 20x는 월 
 ## 클로드 요금제 변경 방법
 
 <figure class="shot">
-  <a href="/images/articles/claude-pricing-card-4.webp" class="shot__zoom"><img src="/images/articles/claude-pricing-card-4.webp" width="800" height="362" alt="웹이나 데스크톱에서 결제한 개인 요금제 기준 클로드 요금제 변경 순서. 1 claude.ai 웹이나 데스크톱 앱에서 설정을 연다. 2 설정에서 청구로 들어간다. 3 구독 관리에서 원하는 요금제를 고른다. 4 업그레이드는 즉시, 다운그레이드는 결제 주기가 끝날 때 적용된다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/claude-pricing-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-pricing-card-4.webp" width="800" height="362"><img src="/images/articles/claude-pricing-card-4-m.webp" width="600" height="878" alt="웹이나 데스크톱에서 결제한 개인 요금제 기준 클로드 요금제 변경 순서. 1 claude.ai 웹이나 데스크톱 앱에서 설정을 연다. 2 설정에서 청구로 들어간다. 3 구독 관리에서 원하는 요금제를 고른다. 4 업그레이드는 즉시, 다운그레이드는 결제 주기가 끝날 때 적용된다." loading="lazy" decoding="async"></picture></a>
   <figcaption>설정 > 청구 > 구독 관리에서 바꿔요.</figcaption>
 </figure>
 

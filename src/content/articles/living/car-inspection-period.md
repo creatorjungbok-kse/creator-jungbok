@@ -184,7 +184,7 @@ localSources:
 정기검사와 종합검사는 둘 다 **검사유효기간 만료일 전 90일부터 만료일 후 31일까지** 받으면 돼요. 만료일이 2026년 12월 31일이면 2026년 10월 2일부터 2027년 1월 31일까지가 검사기간이에요.
 
 <figure class="shot">
-  <a href="/images/articles/car-inspection-period-card-1.webp" class="shot__zoom"><img src="/images/articles/car-inspection-period-card-1.webp" width="800" height="362" alt="자동차검사 기간 계산 예시. 2025년 1월 1일 이후 검사부터 검사유효기간 만료일 전 90일부터 만료일 후 31일까지가 검사기간이에요. 만료일이 2026년 12월 31일이면 2026년 10월 2일부터 2027년 1월 31일까지 받으면 돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/car-inspection-period-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/car-inspection-period-card-1.webp" width="800" height="362"><img src="/images/articles/car-inspection-period-card-1-m.webp" width="600" height="746" alt="자동차검사 기간 계산 예시. 2025년 1월 1일 이후 검사부터 검사유효기간 만료일 전 90일부터 만료일 후 31일까지가 검사기간이에요. 만료일이 2026년 12월 31일이면 2026년 10월 2일부터 2027년 1월 31일까지 받으면 돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>이 사이에 합격하면 만료일에 검사받은 것으로 봐요.</figcaption>
 </figure>
 
@@ -221,7 +221,7 @@ localSources:
 일반 승용차의 한국교통안전공단 검사 수수료는 **정기검사 23,000원**, **종합검사 부하 방식 54,000원**이에요. 승용차와 10인 이하 승합차는 소형 수수료를 내요.
 
 <figure class="shot">
-  <a href="/images/articles/car-inspection-period-card-2.webp" class="shot__zoom"><img src="/images/articles/car-inspection-period-card-2.webp" width="800" height="419" alt="한국교통안전공단 검사소의 승용차(소형) 자동차검사 비용. 부가세 포함으로 정기검사 23,000원, 종합검사 부하 방식 54,000원이에요. 민간 검사소는 금액이 다를 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/car-inspection-period-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/car-inspection-period-card-2.webp" width="800" height="419"><img src="/images/articles/car-inspection-period-card-2-m.webp" width="600" height="537" alt="한국교통안전공단 검사소의 승용차(소형) 자동차검사 비용. 부가세 포함으로 정기검사 23,000원, 종합검사 부하 방식 54,000원이에요. 민간 검사소는 금액이 다를 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>민간 검사소는 금액이 다를 수 있어요.</figcaption>
 </figure>
 
@@ -269,7 +269,7 @@ localSources:
 PC나 모바일의 **TS 사이버검사소**(www.cyberts.kr), 또는 고객콜센터 **1577-0990**에서 예약해요. 지정정비사업자(민간 검사소)에서 받아도 돼요.
 
 <figure class="shot">
-  <a href="/images/articles/car-inspection-period-card-3.webp" class="shot__zoom"><img src="/images/articles/car-inspection-period-card-3.webp" width="800" height="774" alt="자동차검사 예약 순서. TS 사이버검사소(PC·모바일) 또는 1577-0990에서 예약해요. 1 자동차검사예약을 고르고 정기검사나 종합검사를 선택, 2 약관 동의, 3 검사소와 날짜 고르기(민간 검사소는 금액을 미리 물어보기), 4 결제하면 예약이 끝나요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/car-inspection-period-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/car-inspection-period-card-3.webp" width="800" height="774"><img src="/images/articles/car-inspection-period-card-3-m.webp" width="600" height="981" alt="자동차검사 예약 순서. TS 사이버검사소(PC·모바일) 또는 1577-0990에서 예약해요. 1 자동차검사예약을 고르고 정기검사나 종합검사를 선택, 2 약관 동의, 3 검사소와 날짜 고르기(민간 검사소는 금액을 미리 물어보기), 4 결제하면 예약이 끝나요." loading="lazy" decoding="async"></picture></a>
   <figcaption>검사 종류 선택, 약관 동의, 검사소·날짜 선택, 결제 순서예요.</figcaption>
 </figure>
 
@@ -308,7 +308,7 @@ PC나 모바일의 **TS 사이버검사소**(www.cyberts.kr), 또는 고객콜�
 지연 일수는 검사기간 마지막 날의 다음 날부터 세요.
 
 <figure class="shot">
-  <a href="/images/articles/car-inspection-period-card-4.webp" class="shot__zoom"><img src="/images/articles/car-inspection-period-card-4.webp" width="800" height="455" alt="자동차검사 지연 과태료 기준. 검사기간 마지막 날의 다음 날부터 지연 일수를 세요. 30일 이내는 4만원, 31일부터 114일까지는 4만원에 3일 초과 시마다 2만원씩 더하고, 115일 이상은 60만원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/car-inspection-period-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/car-inspection-period-card-4.webp" width="800" height="455"><img src="/images/articles/car-inspection-period-card-4-m.webp" width="600" height="693" alt="자동차검사 지연 과태료 기준. 검사기간 마지막 날의 다음 날부터 지연 일수를 세요. 30일 이내는 4만원, 31일부터 114일까지는 4만원에 3일 초과 시마다 2만원씩 더하고, 115일 이상은 60만원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>과태료는 관할 시·군·구가 고지서로 부과해요.</figcaption>
 </figure>
 

@@ -147,7 +147,7 @@ localSources:
 ## 두루누리 지원 대상
 
 <figure class="shot">
-  <a href="/images/articles/durunuri-social-insurance-card-1.webp" class="shot__zoom"><img src="/images/articles/durunuri-social-insurance-card-1.webp" width="800" height="657" alt="두루누리 지원 대상 5가지. 근로자 10명 미만 사업장, 직원 월평균보수 270만원 미만, 신청일 직전 1년간 고용보험·국민연금 자격취득 이력 없음, 2018년 이후 합산해 지원받은 기간 36개월 미만, 직원의 전년도 재산 과세표준 6억원 미만이고 종합소득 4,300만원 미만." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/durunuri-social-insurance-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/durunuri-social-insurance-card-1.webp" width="800" height="657"><img src="/images/articles/durunuri-social-insurance-card-1-m.webp" width="600" height="953" alt="두루누리 지원 대상 5가지. 근로자 10명 미만 사업장, 직원 월평균보수 270만원 미만, 신청일 직전 1년간 고용보험·국민연금 자격취득 이력 없음, 2018년 이후 합산해 지원받은 기간 36개월 미만, 직원의 전년도 재산 과세표준 6억원 미만이고 종합소득 4,300만원 미만." loading="lazy" decoding="async"></picture></a>
   <figcaption>다섯 가지를 모두 갖춘 직원만 지원돼요.</figcaption>
 </figure>
 
@@ -181,14 +181,14 @@ localSources:
 ## 두루누리 지원금
 
 <figure class="shot">
-  <a href="/images/articles/durunuri-social-insurance-card-2.webp" class="shot__zoom"><img src="/images/articles/durunuri-social-insurance-card-2.webp" width="800" height="528" alt="두루누리 직원 월평균보수별 월 지원금. 150만원은 직원 약 67,800원, 사업주 약 70,800원. 200만원은 직원 약 90,400원, 사업주 약 94,400원. 230만원 이상 270만원 미만은 직원 103,960원, 사업주 108,560원. 270만원 이상은 지원이 없어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/durunuri-social-insurance-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/durunuri-social-insurance-card-2.webp" width="800" height="528"><img src="/images/articles/durunuri-social-insurance-card-2-m.webp" width="600" height="1092" alt="두루누리 직원 월평균보수별 월 지원금. 150만원은 직원 약 67,800원, 사업주 약 70,800원. 200만원은 직원 약 90,400원, 사업주 약 94,400원. 230만원 이상 270만원 미만은 직원 103,960원, 사업주 108,560원. 270만원 이상은 지원이 없어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>230만원부터는 월 상한에 걸려서 지원액이 더 늘지 않아요.</figcaption>
 </figure>
 
 월급이 오를수록 지원금도 늘다가 **230만원에서 멈춰요.** 월 상한이 고용보험 직원 16,560원·사업주 21,160원, 국민연금 직원·사업주 각 87,400원으로 정해져 있거든요.
 
 <figure class="shot">
-  <a href="/images/articles/durunuri-social-insurance-card-3.webp" class="shot__zoom"><img src="/images/articles/durunuri-social-insurance-card-3.webp" width="800" height="391" alt="두루누리 월보수 230만원 공식 예시. 직원 몫은 고용보험 16,560원과 국민연금 87,400원을 더해 월 103,960원이고, 사업주 몫은 고용보험 21,160원과 국민연금 87,400원을 더해 월 108,560원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/durunuri-social-insurance-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/durunuri-social-insurance-card-3.webp" width="800" height="391"><img src="/images/articles/durunuri-social-insurance-card-3-m.webp" width="600" height="816" alt="두루누리 월보수 230만원 공식 예시. 직원 몫은 고용보험 16,560원과 국민연금 87,400원을 더해 월 103,960원이고, 사업주 몫은 고용보험 21,160원과 국민연금 87,400원을 더해 월 108,560원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>이 금액이 월 상한이에요.</figcaption>
 </figure>
 
@@ -236,7 +236,7 @@ localSources:
 ## 두루누리 조회와 환급방법
 
 <figure class="shot">
-  <a href="/images/articles/durunuri-social-insurance-card-4.webp" class="shot__zoom"><img src="/images/articles/durunuri-social-insurance-card-4.webp" width="800" height="362" alt="두루누리 지원금 받는 흐름. 1단계 직원을 뽑은 달에 취득신고와 지원신청을 함께 하기, 2단계 그달 보험료를 기한 안에 전부 내기, 3단계 다음 달 보험료에서 지원금만큼 빼고 고지받기. 지원금은 계좌로 따로 환급되지 않아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/durunuri-social-insurance-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/durunuri-social-insurance-card-4.webp" width="800" height="362"><img src="/images/articles/durunuri-social-insurance-card-4-m.webp" width="600" height="709" alt="두루누리 지원금 받는 흐름. 1단계 직원을 뽑은 달에 취득신고와 지원신청을 함께 하기, 2단계 그달 보험료를 기한 안에 전부 내기, 3단계 다음 달 보험료에서 지원금만큼 빼고 고지받기. 지원금은 계좌로 따로 환급되지 않아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>신청 전 달은 소급되지 않으니 채용한 달에 바로 신청해요.</figcaption>
 </figure>
 

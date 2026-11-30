@@ -148,7 +148,7 @@ localSources:
 ## 실손24 참여병원이면 이렇게 아니면 이렇게
 
 <figure class="shot">
-  <a href="/images/articles/silson24-hospital-card-1.webp" class="shot__zoom"><img src="/images/articles/silson24-hospital-card-1.webp" width="800" height="496" alt="실손24 참여병원 여부에 따른 청구 방법. 참여병원이면 실손24 앱·홈페이지·네이버·토스로 청구하고, 영수증·세부내역서·처방전은 병원이 보내서 서류를 뗄 필요가 없고, 진단서가 필요할 때만 사진으로 첨부해요. 아직 참여하지 않은 병원이면 진료비 영수증과 세부내역서를 떼서 보험사 앱이나 네이버페이·토스 사진 청구로 내고, 실손24 앱·홈페이지에서 병원에 참여를 요청해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson24-hospital-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson24-hospital-card-1.webp" width="800" height="496"><img src="/images/articles/silson24-hospital-card-1-m.webp" width="600" height="1007" alt="실손24 참여병원 여부에 따른 청구 방법. 참여병원이면 실손24 앱·홈페이지·네이버·토스로 청구하고, 영수증·세부내역서·처방전은 병원이 보내서 서류를 뗄 필요가 없고, 진단서가 필요할 때만 사진으로 첨부해요. 아직 참여하지 않은 병원이면 진료비 영수증과 세부내역서를 떼서 보험사 앱이나 네이버페이·토스 사진 청구로 내고, 실손24 앱·홈페이지에서 병원에 참여를 요청해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>참여병원이 아니어도 서류 사진으로 청구하면 돼요.</figcaption>
 </figure>
 
@@ -159,7 +159,7 @@ localSources:
 ## 실손24 참여병원 조회 방법
 
 <figure class="shot">
-  <a href="/images/articles/silson24-hospital-card-2.webp" class="shot__zoom"><img src="/images/articles/silson24-hospital-card-2.webp" width="800" height="455" alt="실손24 참여병원 찾는 곳. 실손24 홈페이지·앱 첫 화면에서 참여병원을 누르고 병원 이름을 넣거나 지도에서 찾아요. 네이버 지도에서 실손24 필터를 켜면 간편 청구가 되는 병원만 보여요. 네이버 지도나 카카오맵 검색창에 실손24를 넣으면 주변 연결 기관이 나와요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson24-hospital-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson24-hospital-card-2.webp" width="800" height="455"><img src="/images/articles/silson24-hospital-card-2-m.webp" width="600" height="693" alt="실손24 참여병원 찾는 곳. 실손24 홈페이지·앱 첫 화면에서 참여병원을 누르고 병원 이름을 넣거나 지도에서 찾아요. 네이버 지도에서 실손24 필터를 켜면 간편 청구가 되는 병원만 보여요. 네이버 지도나 카카오맵 검색창에 실손24를 넣으면 주변 연결 기관이 나와요." loading="lazy" decoding="async"></picture></a>
   <figcaption>병원 이름만 검색해 보면 바로 알 수 있어요.</figcaption>
 </figure>
 
@@ -182,7 +182,7 @@ localSources:
 ## 실손24 참여병원 현황과 부산
 
 <figure class="shot">
-  <a href="/images/articles/silson24-hospital-card-3.webp" class="shot__zoom"><img src="/images/articles/silson24-hospital-card-3.webp" width="800" height="419" alt="실손24 참여병원 현황. 2026년 9월 28일 기준 전국 병원·의원·약국·보건소 10만5,643곳 중 5만340곳, 47.7%가 연결됐어요. 1단계 병원급·보건소는 60.0%, 2단계 의원·약국은 46.7%예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson24-hospital-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson24-hospital-card-3.webp" width="800" height="419"><img src="/images/articles/silson24-hospital-card-3-m.webp" width="600" height="693" alt="실손24 참여병원 현황. 2026년 9월 28일 기준 전국 병원·의원·약국·보건소 10만5,643곳 중 5만340곳, 47.7%가 연결됐어요. 1단계 병원급·보건소는 60.0%, 2단계 의원·약국은 46.7%예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>연결된 의원은 2만4,995곳, 약국은 2만608곳이에요.</figcaption>
 </figure>
 
@@ -207,7 +207,7 @@ localSources:
 ## 실손24 참여병원 아닌 곳 청구 방법
 
 <figure class="shot">
-  <a href="/images/articles/silson24-hospital-card-4.webp" class="shot__zoom"><img src="/images/articles/silson24-hospital-card-4.webp" width="800" height="362" alt="실손24 미참여병원 청구 순서. 1 진료 후 진료비 영수증과 진료비 세부내역서를 받아요. 3만원이 넘으면 질병분류기호가 적힌 처방전도 받아요. 2 서류를 사진으로 찍어요. 3 보험사 앱이나 네이버페이·토스의 사진 청구 메뉴로 올려요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson24-hospital-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson24-hospital-card-4.webp" width="800" height="362"><img src="/images/articles/silson24-hospital-card-4-m.webp" width="600" height="770" alt="실손24 미참여병원 청구 순서. 1 진료 후 진료비 영수증과 진료비 세부내역서를 받아요. 3만원이 넘으면 질병분류기호가 적힌 처방전도 받아요. 2 서류를 사진으로 찍어요. 3 보험사 앱이나 네이버페이·토스의 사진 청구 메뉴로 올려요." loading="lazy" decoding="async"></picture></a>
   <figcaption>예전 방식 그대로라 어렵지 않아요.</figcaption>
 </figure>
 

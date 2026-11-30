@@ -134,7 +134,7 @@ localSources:
 ## 사업자등록 신청 방법
 
 <figure class="shot">
-  <a href="/images/articles/business-registration-application-card-1.webp" class="shot__zoom"><img src="/images/articles/business-registration-application-card-1.webp" width="800" height="913" alt="홈택스 사업자등록 신청 순서. 1 로그인 뒤 오른쪽 위 전체메뉴 열기, 2 증명·등록·신청·사업장현황 메뉴 찾기, 3 개인 사업자등록 신청 화면 열기, 4 인적사항·사업장 주소·업종·개업일을 입력하고 서류를 첨부해 제출, 5 사업자등록 민원처리상태 조회에서 처리 결과 보기." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/business-registration-application-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-registration-application-card-1.webp" width="800" height="913"><img src="/images/articles/business-registration-application-card-1-m.webp" width="600" height="1151" alt="홈택스 사업자등록 신청 순서. 1 로그인 뒤 오른쪽 위 전체메뉴 열기, 2 증명·등록·신청·사업장현황 메뉴 찾기, 3 개인 사업자등록 신청 화면 열기, 4 인적사항·사업장 주소·업종·개업일을 입력하고 서류를 첨부해 제출, 5 사업자등록 민원처리상태 조회에서 처리 결과 보기." loading="lazy" decoding="async"></picture></a>
   <figcaption>홈택스에서는 이 다섯 단계면 신청이 끝나요.</figcaption>
 </figure>
 
@@ -210,7 +210,7 @@ localSources:
 ## 사업자등록 신청 기간과 늦었을 때
 
 <figure class="shot">
-  <a href="/images/articles/business-registration-application-card-2.webp" class="shot__zoom"><img src="/images/articles/business-registration-application-card-2.webp" width="800" height="419" alt="사업자등록 신청 기간. 신청 기한은 사업 개시일부터 20일 이내, 사업자등록증 발급은 신청일부터 2일 이내(공휴일 제외), 현장 확인이 필요하면 5일 이내에서 발급 기한을 늘릴 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/business-registration-application-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-registration-application-card-2.webp" width="800" height="419"><img src="/images/articles/business-registration-application-card-2-m.webp" width="600" height="693" alt="사업자등록 신청 기간. 신청 기한은 사업 개시일부터 20일 이내, 사업자등록증 발급은 신청일부터 2일 이내(공휴일 제외), 현장 확인이 필요하면 5일 이내에서 발급 기한을 늘릴 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>사업 시작 전에 미리 신청해도 돼요.</figcaption>
 </figure>
 
@@ -221,7 +221,7 @@ localSources:
 ### 늦게 신청하면
 
 <figure class="shot">
-  <a href="/images/articles/business-registration-application-card-3.webp" class="shot__zoom"><img src="/images/articles/business-registration-application-card-3.webp" width="800" height="455" alt="사업자등록을 늦게 신청하면 생기는 일. 미등록 가산세는 사업 개시일부터 등록 신청 전날까지 공급가액 합계의 1%예요. 등록 신청 전에 낸 매입세액은 원칙적으로 공제되지 않아요. 다만 산 날이 속한 과세기간이 끝난 뒤 20일 이내에 신청하면 예외가 돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/business-registration-application-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-registration-application-card-3.webp" width="800" height="455"><img src="/images/articles/business-registration-application-card-3-m.webp" width="600" height="806" alt="사업자등록을 늦게 신청하면 생기는 일. 미등록 가산세는 사업 개시일부터 등록 신청 전날까지 공급가액 합계의 1%예요. 등록 신청 전에 낸 매입세액은 원칙적으로 공제되지 않아요. 다만 산 날이 속한 과세기간이 끝난 뒤 20일 이내에 신청하면 예외가 돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>인테리어나 장비를 샀다면 등록을 미루지 마세요.</figcaption>
 </figure>
 
@@ -234,7 +234,7 @@ localSources:
 ## 사업자등록 신청 때 과세유형 고르기
 
 <figure class="shot">
-  <a href="/images/articles/business-registration-application-card-4.webp" class="shot__zoom"><img src="/images/articles/business-registration-application-card-4.webp" width="800" height="456" alt="사업자등록 신청 때 과세유형 비교. 간이과세자는 첫해 예상 매출이 1억 400만원 미만일 때 신청서에서 간이과세 적용 신고를 함께 해야 하고, 배제업종·배제지역은 안 돼요. 간이과세를 포기하고 일반과세자가 되면 3년 동안 간이과세로 못 돌아가지만, 직전 연도 공급대가 4,800만원 이상이고 기준금액 미만인 경우 등은 예외예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/business-registration-application-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-registration-application-card-4.webp" width="800" height="456"><img src="/images/articles/business-registration-application-card-4-m.webp" width="600" height="881" alt="사업자등록 신청 때 과세유형 비교. 간이과세자는 첫해 예상 매출이 1억 400만원 미만일 때 신청서에서 간이과세 적용 신고를 함께 해야 하고, 배제업종·배제지역은 안 돼요. 간이과세를 포기하고 일반과세자가 되면 3년 동안 간이과세로 못 돌아가지만, 직전 연도 공급대가 4,800만원 이상이고 기준금액 미만인 경우 등은 예외예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>실제로 할 거래를 먼저 따져 보고 골라요.</figcaption>
 </figure>
 

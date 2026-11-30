@@ -159,7 +159,7 @@ localSources:
 ## 정부24 인터넷 전입신고 순서
 
 <figure class="shot">
-  <a href="/images/articles/move-in-report-card-1.webp" class="shot__zoom"><img src="/images/articles/move-in-report-card-1.webp" width="800" height="774" alt="정부24 전입신고 순서 4단계. 1단계 정부24에 로그인한 뒤 전입신고 서비스로 들어가기, 2단계 새 주소와 이사한 날, 함께 옮기는 세대원 입력, 3단계 세대주 확인이 필요한 경우 세대주에게 알리기, 4단계 처리 결과 확인, 결과가 안 보이면 최대 10분쯤 뒤 다시 확인. 이사한 날부터 14일 안에 하고 온라인은 본인만 신청할 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/move-in-report-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/move-in-report-card-1.webp" width="800" height="774"><img src="/images/articles/move-in-report-card-1-m.webp" width="600" height="878" alt="정부24 전입신고 순서 4단계. 1단계 정부24에 로그인한 뒤 전입신고 서비스로 들어가기, 2단계 새 주소와 이사한 날, 함께 옮기는 세대원 입력, 3단계 세대주 확인이 필요한 경우 세대주에게 알리기, 4단계 처리 결과 확인, 결과가 안 보이면 최대 10분쯤 뒤 다시 확인. 이사한 날부터 14일 안에 하고 온라인은 본인만 신청할 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>로그인부터 결과 확인까지 네 단계면 돼요.</figcaption>
 </figure>
 
@@ -187,7 +187,7 @@ localSources:
 ## 전입신고 준비물과 서류
 
 <figure class="shot">
-  <a href="/images/articles/move-in-report-card-2.webp" class="shot__zoom"><img src="/images/articles/move-in-report-card-2.webp" width="800" height="566" alt="정부24 인터넷과 주민센터 방문 비교. 정부24 인터넷은 본인만 신청할 수 있고 수수료가 없으며 근무시간 안에 신청하면 3시간 안에 처리되고, 세대주 확인이 필요하면 8일 안에 해야 해요. 주민센터 방문은 신분증과 행정정보 공동이용 동의서가 필요하고, 대리인은 위임장과 두 사람의 신분증을 챙겨요. 해외에 머물다 입국한 경우와 재외국민은 주민센터에 가야 해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/move-in-report-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/move-in-report-card-2.webp" width="800" height="566"><img src="/images/articles/move-in-report-card-2-m.webp" width="600" height="1133" alt="정부24 인터넷과 주민센터 방문 비교. 정부24 인터넷은 본인만 신청할 수 있고 수수료가 없으며 근무시간 안에 신청하면 3시간 안에 처리되고, 세대주 확인이 필요하면 8일 안에 해야 해요. 주민센터 방문은 신분증과 행정정보 공동이용 동의서가 필요하고, 대리인은 위임장과 두 사람의 신분증을 챙겨요. 해외에 머물다 입국한 경우와 재외국민은 주민센터에 가야 해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>대리 신고나 해외 체류 후 입국이라면 주민센터로 가야 해요.</figcaption>
 </figure>
 
@@ -229,7 +229,7 @@ localSources:
 ### 세대주가 정부24에서 확인하는 순서
 
 <figure class="shot">
-  <a href="/images/articles/move-in-report-card-3.webp" class="shot__zoom"><img src="/images/articles/move-in-report-card-3.webp" width="800" height="362" alt="세대주 확인 순서 4단계. 1단계 정부24 민원서비스에서 사실/진위확인 메뉴로 이동, 2단계 세대주·전입자 확인을 선택하고 이름, 주민등록번호, 입력확인번호 입력, 3단계 공동인증서 또는 금융인증서로 본인확인, 4단계 신청된 전입신고를 확인하고 상세내역 아래 본인확인 버튼 누르기. 세대주가 8일 안에 해야 해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/move-in-report-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/move-in-report-card-3.webp" width="800" height="362"><img src="/images/articles/move-in-report-card-3-m.webp" width="600" height="939" alt="세대주 확인 순서 4단계. 1단계 정부24 민원서비스에서 사실/진위확인 메뉴로 이동, 2단계 세대주·전입자 확인을 선택하고 이름, 주민등록번호, 입력확인번호 입력, 3단계 공동인증서 또는 금융인증서로 본인확인, 4단계 신청된 전입신고를 확인하고 상세내역 아래 본인확인 버튼 누르기. 세대주가 8일 안에 해야 해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>세대주가 8일 안에 정부24에서 확인해 줘야 해요.</figcaption>
 </figure>
 
@@ -242,7 +242,7 @@ localSources:
 ## 전입신고 14일 지나면 내는 과태료
 
 <figure class="shot">
-  <a href="/images/articles/move-in-report-card-4.webp" class="shot__zoom"><img src="/images/articles/move-in-report-card-4.webp" width="800" height="565" alt="전입신고 늦으면 내는 과태료 기준. 14일 기한이 지난 뒤 7일 이내 신고하면 5천원, 1개월 이내 2만원, 3개월 이내 3만원, 6개월 이내 4만원, 6개월이 지나 신고하거나 계속 안 하면 5만원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/move-in-report-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/move-in-report-card-4.webp" width="800" height="565"><img src="/images/articles/move-in-report-card-4-m.webp" width="600" height="878" alt="전입신고 늦으면 내는 과태료 기준. 14일 기한이 지난 뒤 7일 이내 신고하면 5천원, 1개월 이내 2만원, 3개월 이내 3만원, 6개월 이내 4만원, 6개월이 지나 신고하거나 계속 안 하면 5만원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>일주일을 넘기면 5천원에서 2만원으로 확 뛰어요.</figcaption>
 </figure>
 

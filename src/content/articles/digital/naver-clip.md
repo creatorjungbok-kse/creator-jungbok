@@ -104,7 +104,7 @@ localSources:
 ## 네이버 클립 올리기
 
 <figure class="shot">
-  <a href="/images/articles/naver-clip-card-1.webp" class="shot__zoom"><img src="/images/articles/naver-clip-card-1.webp" width="800" height="774" alt="네이버 클립 올리는 법. 1 네이버 앱이나 클립 크리에이터 앱에서 플러스 버튼을 눌러요. 2 세로 영상을 골라요. 3 편집하고 설명, 태그, 카테고리를 넣어요. 4 올려서 공개해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/naver-clip-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/naver-clip-card-1.webp" width="800" height="774"><img src="/images/articles/naver-clip-card-1-m.webp" width="600" height="878" alt="네이버 클립 올리는 법. 1 네이버 앱이나 클립 크리에이터 앱에서 플러스 버튼을 눌러요. 2 세로 영상을 골라요. 3 편집하고 설명, 태그, 카테고리를 넣어요. 4 올려서 공개해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>PC는 클립 크리에이터 웹에서 올려요.</figcaption>
 </figure>
 
@@ -118,7 +118,7 @@ PC에서는 클립 크리에이터 웹에 들어가 업로드에서 동영상을
 ## 네이버 클립 크리에이터 수익화
 
 <figure class="shot">
-  <a href="/images/articles/naver-clip-card-2.webp" class="shot__zoom"><img src="/images/articles/naver-clip-card-2.webp" width="800" height="496" alt="네이버 클립 크리에이터와 광고 인센티브 차이. 클립 크리에이터는 선발된 사람이 매달 영상 10개 같은 미션을 하고 활동비를 받아요. 광고 인센티브는 팔로워 1,000명과 최근 90일 유효 조회수 300만 회를 넘은 사람이 광고 수익을 나눠 받아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/naver-clip-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/naver-clip-card-2.webp" width="800" height="496"><img src="/images/articles/naver-clip-card-2-m.webp" width="600" height="1007" alt="네이버 클립 크리에이터와 광고 인센티브 차이. 클립 크리에이터는 선발된 사람이 매달 영상 10개 같은 미션을 하고 활동비를 받아요. 광고 인센티브는 팔로워 1,000명과 최근 90일 유효 조회수 300만 회를 넘은 사람이 광고 수익을 나눠 받아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>두 가지는 따로 운영돼요.</figcaption>
 </figure>
 
@@ -133,7 +133,7 @@ PC에서는 클립 크리에이터 웹에 들어가 업로드에서 동영상을
 ### 광고 수익(광고 인센티브)
 
 <figure class="shot">
-  <a href="/images/articles/naver-clip-card-3.webp" class="shot__zoom"><img src="/images/articles/naver-clip-card-3.webp" width="800" height="419" alt="네이버 클립 광고 수익 조건. 팔로워 1,000명 이상과 최근 90일 유효 조회수 300만 회를 함께 넘어야 하고, 창작자는 정산 기준액의 45%를 받는다고 알려져 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/naver-clip-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/naver-clip-card-3.webp" width="800" height="419"><img src="/images/articles/naver-clip-card-3-m.webp" width="600" height="754" alt="네이버 클립 광고 수익 조건. 팔로워 1,000명 이상과 최근 90일 유효 조회수 300만 회를 함께 넘어야 하고, 창작자는 정산 기준액의 45%를 받는다고 알려져 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>AI로 거의 다 만든 클립은 유효 조회수에서 빠져요.</figcaption>
 </figure>
 

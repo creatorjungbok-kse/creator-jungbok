@@ -134,7 +134,7 @@ localSources:
 ## 청년미래적금 2차 남은 일정
 
 <figure class="shot">
-  <a href="/images/articles/youth-future-savings-result-card-1.webp" class="shot__zoom"><img src="/images/articles/youth-future-savings-result-card-1.webp" width="800" height="774" alt="청년미래적금 2차 남은 일정. 사전심사 결과는 10월 30일과 11월 2일에 순차 안내, 이의신청은 11월 2일부터 5일까지, 최종 결과 안내는 11월 12일부터 13일까지, 계좌개설은 11월 16일부터 27일까지예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/youth-future-savings-result-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/youth-future-savings-result-card-1.webp" width="800" height="774"><img src="/images/articles/youth-future-savings-result-card-1-m.webp" width="600" height="981" alt="청년미래적금 2차 남은 일정. 사전심사 결과는 10월 30일과 11월 2일에 순차 안내, 이의신청은 11월 2일부터 5일까지, 최종 결과 안내는 11월 12일부터 13일까지, 계좌개설은 11월 16일부터 27일까지예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>계좌개설 기간이 지나면 가입 승인을 받았어도 가입되지 않아요.</figcaption>
 </figure>
 
@@ -178,7 +178,7 @@ localSources:
 ### 청년미래적금 탈락 이유
 
 <figure class="shot">
-  <a href="/images/articles/youth-future-savings-result-card-2.webp" class="shot__zoom"><img src="/images/articles/youth-future-savings-result-card-2.webp" width="800" height="570" alt="청년미래적금 심사에서 떨어지는 대표적인 이유. 개인소득이나 가구소득 기준을 넘은 경우, 직전 3년 중 한 번이라도 금융소득종합과세 대상이었던 경우, 청년희망적금이나 청년도약계좌를 갖고 있는 경우, 소상공인으로 신청했지만 사업을 운영하지 않거나 제외 업종인 경우예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/youth-future-savings-result-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/youth-future-savings-result-card-2.webp" width="800" height="570"><img src="/images/articles/youth-future-savings-result-card-2-m.webp" width="600" height="840" alt="청년미래적금 심사에서 떨어지는 대표적인 이유. 개인소득이나 가구소득 기준을 넘은 경우, 직전 3년 중 한 번이라도 금융소득종합과세 대상이었던 경우, 청년희망적금이나 청년도약계좌를 갖고 있는 경우, 소상공인으로 신청했지만 사업을 운영하지 않거나 제외 업종인 경우예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>가구소득은 등본상 가구원 소득을 합쳐서 봐요.</figcaption>
 </figure>
 
@@ -227,7 +227,7 @@ localSources:
 ## 청년미래적금 우대형과 일반형 차이
 
 <figure class="shot">
-  <a href="/images/articles/youth-future-savings-result-card-3.webp" class="shot__zoom"><img src="/images/articles/youth-future-savings-result-card-3.webp" width="800" height="496" alt="청년미래적금 일반형과 우대형 비교. 일반형은 납입액의 6%를 정부기여금으로 받고, 총급여 6천만원(종합소득 4,800만원) 이하이거나 연매출 3억원 이하 소상공인이 대상이에요. 우대형은 납입액의 12%를 받고, 총급여 3,600만원(종합소득 2,600만원) 이하 중소기업 재직자·신규 취업자나 연매출 1억원 이하 소상공인이 대상이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/youth-future-savings-result-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/youth-future-savings-result-card-3.webp" width="800" height="496"><img src="/images/articles/youth-future-savings-result-card-3-m.webp" width="600" height="1007" alt="청년미래적금 일반형과 우대형 비교. 일반형은 납입액의 6%를 정부기여금으로 받고, 총급여 6천만원(종합소득 4,800만원) 이하이거나 연매출 3억원 이하 소상공인이 대상이에요. 우대형은 납입액의 12%를 받고, 총급여 3,600만원(종합소득 2,600만원) 이하 중소기업 재직자·신규 취업자나 연매출 1억원 이하 소상공인이 대상이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>월 최대 50만원씩 3년 넣고, 이자는 비과세예요.</figcaption>
 </figure>
 
@@ -248,7 +248,7 @@ localSources:
 저도 청년 적금에 들었다가 올해 초에 목돈이 필요해서 중간에 깼어요. 그런데 이렇게 계속해서 혜택이 나오다니, 지금 보니 아쉽더라고요.
 
 <figure class="shot">
-  <a href="/images/articles/youth-future-savings-result-card-4.webp" class="shot__zoom"><img src="/images/articles/youth-future-savings-result-card-4.webp" width="800" height="455" alt="청년미래적금 중도해지 비교. 일반 중도해지는 정부기여금을 받지 못하고 비과세도 적용되지 않으며 낮은 중도해지 이율이 붙어요. 특별 중도해지는 기여금과 비과세가 유지되고 우대금리 없이 기본금리만 적용돼요. 해지한 뒤 2개월이 지나면 다시 가입할 수 있지만 기여금 비율은 이미 가입했던 기간만큼 줄어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/youth-future-savings-result-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/youth-future-savings-result-card-4.webp" width="800" height="455"><img src="/images/articles/youth-future-savings-result-card-4-m.webp" width="600" height="754" alt="청년미래적금 중도해지 비교. 일반 중도해지는 정부기여금을 받지 못하고 비과세도 적용되지 않으며 낮은 중도해지 이율이 붙어요. 특별 중도해지는 기여금과 비과세가 유지되고 우대금리 없이 기본금리만 적용돼요. 해지한 뒤 2개월이 지나면 다시 가입할 수 있지만 기여금 비율은 이미 가입했던 기간만큼 줄어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>3년 상품이라 중간에 깨면 손해가 커요.</figcaption>
 </figure>
 

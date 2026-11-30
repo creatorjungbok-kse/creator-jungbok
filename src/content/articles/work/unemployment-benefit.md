@@ -180,7 +180,7 @@ localSources:
 법령에서는 '구직급여'라는 이름을 써요. 아래 네 가지를 모두 갖춰야 나와요.
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-card-1.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-card-1.webp" width="800" height="570" alt="실업급여(구직급여) 네 가지 조건. 이직일 전 18개월 동안 피보험 단위기간 180일 이상, 권고사직·계약만료 같은 비자발적 이직이거나 법이 정한 정당한 사유, 일할 의사와 능력이 있는데도 취업하지 못한 상태, 재취업을 위한 적극적인 노력(실업인정 때 구직활동으로 증명)." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-benefit-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-card-1.webp" width="800" height="570"><img src="/images/articles/unemployment-benefit-card-1-m.webp" width="600" height="748" alt="실업급여(구직급여) 네 가지 조건. 이직일 전 18개월 동안 피보험 단위기간 180일 이상, 권고사직·계약만료 같은 비자발적 이직이거나 법이 정한 정당한 사유, 일할 의사와 능력이 있는데도 취업하지 못한 상태, 재취업을 위한 적극적인 노력(실업인정 때 구직활동으로 증명)." loading="lazy" decoding="async"></picture></a>
   <figcaption>가입기간과 그만둔 이유가 가장 크게 갈려요.</figcaption>
 </figure>
 
@@ -196,7 +196,7 @@ localSources:
 보통은 **6개월로는 부족해요.** 180일은 달력 날짜가 아니라 '보수 지급의 기초가 된 날'을 센 피보험 단위기간이거든요.
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-card-2.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-card-2.webp" width="800" height="571" alt="실업급여 피보험 단위기간 180일에 들어가는 날과 빠지는 날. 실제로 일한 날, 유급 주휴일, 약정 유급휴일, 평균임금 70% 이상 휴업수당을 받은 휴업 기간, 출산전후휴가처럼 회사에서 돈을 받은 유급휴가 기간은 들어가고, 주 5일 근무의 무급 토요일 같은 무급 휴일은 빠져요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-benefit-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-card-2.webp" width="800" height="571"><img src="/images/articles/unemployment-benefit-card-2-m.webp" width="600" height="907" alt="실업급여 피보험 단위기간 180일에 들어가는 날과 빠지는 날. 실제로 일한 날, 유급 주휴일, 약정 유급휴일, 평균임금 70% 이상 휴업수당을 받은 휴업 기간, 출산전후휴가처럼 회사에서 돈을 받은 유급휴가 기간은 들어가고, 주 5일 근무의 무급 토요일 같은 무급 휴일은 빠져요." loading="lazy" decoding="async"></picture></a>
   <figcaption>무급 휴일이 빠져서 한 달을 다녀도 30일이 쌓이지 않아요.</figcaption>
 </figure>
 
@@ -246,7 +246,7 @@ localSources:
 "자진퇴사 후 계약직으로 일하다 계약이 끝나면?"이라는 질문도 이 원칙으로 풀려요.
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-card-3.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-card-3.webp" width="800" height="362" alt="이전 직장 합산 예시. A회사에서 주 5일로 4개월 일하고 자진퇴사, B회사에서 주 5일로 4개월 일하고 계약만료로 그만두면 18개월 안에 약 8개월이 합산돼 180일을 넘길 수 있고, 받을 수 있는지는 마지막 회사인 B회사 기준으로 판단해요. B회사가 일용직이면 일용직 조건을 따로 봐요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-benefit-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-card-3.webp" width="800" height="362"><img src="/images/articles/unemployment-benefit-card-3-m.webp" width="600" height="878" alt="이전 직장 합산 예시. A회사에서 주 5일로 4개월 일하고 자진퇴사, B회사에서 주 5일로 4개월 일하고 계약만료로 그만두면 18개월 안에 약 8개월이 합산돼 180일을 넘길 수 있고, 받을 수 있는지는 마지막 회사인 B회사 기준으로 판단해요. B회사가 일용직이면 일용직 조건을 따로 봐요." loading="lazy" decoding="async"></picture></a>
   <figcaption>기간은 합치고, 받을 수 있는지는 마지막 회사 기준이에요.</figcaption>
 </figure>
 
@@ -329,7 +329,7 @@ A회사를 자진퇴사했더라도 B회사의 계약만료가 기준이 돼요.
 하루 금액은 퇴사 전 평균임금의 60%이고, 상한과 하한이 있어요.
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-card-4.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-card-4.webp" width="800" height="419" alt="2026년 실업급여 하루 금액. 퇴사 전 평균임금의 60%이고, 상한은 2026년 1월 1일 이후 이직자 기준 하루 68,100원, 하한은 1일 소정근로시간 8시간인 경우 하루 66,048원(최저임금 10,320원 × 8시간 × 80%)이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-benefit-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-card-4.webp" width="800" height="419"><img src="/images/articles/unemployment-benefit-card-4-m.webp" width="600" height="636" alt="2026년 실업급여 하루 금액. 퇴사 전 평균임금의 60%이고, 상한은 2026년 1월 1일 이후 이직자 기준 하루 68,100원, 하한은 1일 소정근로시간 8시간인 경우 하루 66,048원(최저임금 10,320원 × 8시간 × 80%)이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>하한은 1일 소정근로시간이 8시간보다 짧으면 그만큼 낮아져요.</figcaption>
 </figure>
 

@@ -105,7 +105,7 @@ localSources:
 ## 텍스트 음성 변환 무료 프로그램 비교
 
 <figure class="shot">
-  <a href="/images/articles/text-to-speech-card-1.webp" class="shot__zoom"><img src="/images/articles/text-to-speech-card-1.webp" width="800" height="496" alt="브루와 일레븐랩스 차이. 브루는 한국어 영상에 편하고 무료로 매월 200크레딧을 주며 1크레딧에 100자를 만들고 상업 이용이 가능해요. 일레븐랩스는 목소리가 더 자연스럽고 무료로 매월 1만 크레딧을 주지만 상업 라이선스와 더빙 스튜디오는 유료 플랜부터예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/text-to-speech-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/text-to-speech-card-1.webp" width="800" height="496"><img src="/images/articles/text-to-speech-card-1-m.webp" width="600" height="946" alt="브루와 일레븐랩스 차이. 브루는 한국어 영상에 편하고 무료로 매월 200크레딧을 주며 1크레딧에 100자를 만들고 상업 이용이 가능해요. 일레븐랩스는 목소리가 더 자연스럽고 무료로 매월 1만 크레딧을 주지만 상업 라이선스와 더빙 스튜디오는 유료 플랜부터예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>요금과 크레딧은 바뀔 수 있으니 결제 전에 꼭 확인하세요.</figcaption>
 </figure>
 
@@ -126,7 +126,7 @@ localSources:
 ## 텍스트 음성 변환 브루 무료로 쓰는 양
 
 <figure class="shot">
-  <a href="/images/articles/text-to-speech-card-2.webp" class="shot__zoom"><img src="/images/articles/text-to-speech-card-2.webp" width="800" height="419" alt="브루 무료로 만들 수 있는 양. 무료 플랜은 매달 1일에 200크레딧이 충전되고, 1크레딧으로 AI 목소리 100자를 만들 수 있어서 한 달에 약 2만 자를 무료로 만들 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/text-to-speech-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/text-to-speech-card-2.webp" width="800" height="419"><img src="/images/articles/text-to-speech-card-2-m.webp" width="600" height="754" alt="브루 무료로 만들 수 있는 양. 무료 플랜은 매달 1일에 200크레딧이 충전되고, 1크레딧으로 AI 목소리 100자를 만들 수 있어서 한 달에 약 2만 자를 무료로 만들 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>크레딧을 다른 AI 기능에 쓰면 그만큼 줄어요.</figcaption>
 </figure>
 
@@ -139,7 +139,7 @@ AI 목소리는 1크레딧에 100자를 만들어요. 그래서 다른 기능에
 ## 텍스트 음성 변환 하는 법 브루 기준
 
 <figure class="shot">
-  <a href="/images/articles/text-to-speech-card-3.webp" class="shot__zoom"><img src="/images/articles/text-to-speech-card-3.webp" width="800" height="774" alt="텍스트 음성 변환 순서. 1 브루를 설치하고 로그인해요. 2 새로 만들기에서 텍스트로 영상 만들기를 골라요. 3 대본을 붙여넣으면 문장별로 나뉘어요. 4 목소리를 골라 미리 듣고 내보내요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/text-to-speech-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/text-to-speech-card-3.webp" width="800" height="774"><img src="/images/articles/text-to-speech-card-3-m.webp" width="600" height="878" alt="텍스트 음성 변환 순서. 1 브루를 설치하고 로그인해요. 2 새로 만들기에서 텍스트로 영상 만들기를 골라요. 3 대본을 붙여넣으면 문장별로 나뉘어요. 4 목소리를 골라 미리 듣고 내보내요." loading="lazy" decoding="async"></picture></a>
   <figcaption>메뉴 이름은 브루 버전에 따라 조금 다를 수 있어요.</figcaption>
 </figure>
 
@@ -153,7 +153,7 @@ AI 목소리는 1크레딧에 100자를 만들어요. 그래서 다른 기능에
 ## 텍스트 음성 변환 어색할 때 고치는 법
 
 <figure class="shot">
-  <a href="/images/articles/text-to-speech-card-4.webp" class="shot__zoom"><img src="/images/articles/text-to-speech-card-4.webp" width="800" height="570" alt="목소리가 어색할 때 확인할 것. 문장을 짧게 끊고, 숫자는 한글로 풀어 쓰고, 쉼표로 쉬는 곳을 넣고, 다른 목소리로 바꿔 보세요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/text-to-speech-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/text-to-speech-card-4.webp" width="800" height="570"><img src="/images/articles/text-to-speech-card-4-m.webp" width="600" height="656" alt="목소리가 어색할 때 확인할 것. 문장을 짧게 끊고, 숫자는 한글로 풀어 쓰고, 쉼표로 쉬는 곳을 넣고, 다른 목소리로 바꿔 보세요." loading="lazy" decoding="async"></picture></a>
   <figcaption>대본을 조금만 손봐도 훨씬 자연스러워져요.</figcaption>
 </figure>
 

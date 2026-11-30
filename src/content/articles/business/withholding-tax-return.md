@@ -170,7 +170,7 @@ localSources:
 ## 원천세 신고기간
 
 <figure class="shot">
-  <a href="/images/articles/withholding-tax-return-card-1.webp" class="shot__zoom"><img src="/images/articles/withholding-tax-return-card-1.webp" width="800" height="528" alt="원천세 신고기간. 매월 납부(기본)는 원천징수한 달의 다음 달 10일, 승인받은 반기납부는 상반기(1월부터 6월)분이 7월 10일, 하반기(7월부터 12월)분이 다음 해 1월 10일까지예요. 지방소득세는 소득세와 같은 기한에 지방자치단체에 따로 내요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/withholding-tax-return-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/withholding-tax-return-card-1.webp" width="800" height="528"><img src="/images/articles/withholding-tax-return-card-1-m.webp" width="600" height="849" alt="원천세 신고기간. 매월 납부(기본)는 원천징수한 달의 다음 달 10일, 승인받은 반기납부는 상반기(1월부터 6월)분이 7월 10일, 하반기(7월부터 12월)분이 다음 해 1월 10일까지예요. 지방소득세는 소득세와 같은 기한에 지방자치단체에 따로 내요." loading="lazy" decoding="async"></picture></a>
   <figcaption>기한이 주말·공휴일·노동절이면 그다음 날까지예요.</figcaption>
 </figure>
 
@@ -183,7 +183,7 @@ localSources:
 ### 얼마를 떼나
 
 <figure class="shot">
-  <a href="/images/articles/withholding-tax-return-card-2.webp" class="shot__zoom"><img src="/images/articles/withholding-tax-return-card-2.webp" width="800" height="419" alt="원천세 원천징수 세율. 매월 급여(근로소득)는 근로소득 간이세액표, 일용근로자 급여는 6%, 프리랜서 등 원천징수 대상 사업소득은 3%, 기타소득은 20%예요. 여기에 각각 소득세의 10%를 지방소득세로 함께 떼서 사업소득은 3.3%가 돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/withholding-tax-return-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/withholding-tax-return-card-2.webp" width="800" height="419"><img src="/images/articles/withholding-tax-return-card-2-m.webp" width="600" height="693" alt="원천세 원천징수 세율. 매월 급여(근로소득)는 근로소득 간이세액표, 일용근로자 급여는 6%, 프리랜서 등 원천징수 대상 사업소득은 3%, 기타소득은 20%예요. 여기에 각각 소득세의 10%를 지방소득세로 함께 떼서 사업소득은 3.3%가 돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>3.3%는 소득세 3%와 지방소득세 0.3%를 더한 거예요.</figcaption>
 </figure>
 
@@ -217,7 +217,7 @@ localSources:
 ### 홈택스에서 신고하기
 
 <figure class="shot">
-  <a href="/images/articles/withholding-tax-return-card-3.webp" class="shot__zoom"><img src="/images/articles/withholding-tax-return-card-3.webp" width="800" height="774" alt="원천세 홈택스 신고 4단계. 1단계 전체메뉴, 세금신고, 원천세 신고, 일반신고로 들어가기(손택스 앱도 같은 메뉴), 2단계 귀속연월·지급연월과 사업자등록번호를 넣고 소득 종류별 인원·총지급액·징수세액을 적어 원천징수이행상황신고서 작성, 3단계 신고서를 제출하고 소득세 납부, 4단계 소득세의 10%인 지방소득세를 납세지 관할 지방자치단체에 따로 납부." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/withholding-tax-return-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/withholding-tax-return-card-3.webp" width="800" height="774"><img src="/images/articles/withholding-tax-return-card-3-m.webp" width="600" height="920" alt="원천세 홈택스 신고 4단계. 1단계 전체메뉴, 세금신고, 원천세 신고, 일반신고로 들어가기(손택스 앱도 같은 메뉴), 2단계 귀속연월·지급연월과 사업자등록번호를 넣고 소득 종류별 인원·총지급액·징수세액을 적어 원천징수이행상황신고서 작성, 3단계 신고서를 제출하고 소득세 납부, 4단계 소득세의 10%인 지방소득세를 납세지 관할 지방자치단체에 따로 납부." loading="lazy" decoding="async"></picture></a>
   <figcaption>소득세는 국세청에, 지방소득세는 지자체에 따로 내요.</figcaption>
 </figure>
 
@@ -270,7 +270,7 @@ localSources:
 ## 원천세 신고 누락하거나 안 하면
 
 <figure class="shot">
-  <a href="/images/articles/withholding-tax-return-card-4.webp" class="shot__zoom"><img src="/images/articles/withholding-tax-return-card-4.webp" width="800" height="391" alt="원천세 가산세 계산 예시. 고지 전에 스스로 낸 경우 미납세액 100만원을 30일 늦게 내면 미납세액의 3%인 30,000원과 하루 0.022%에 30일을 곱한 6,600원을 더해 가산세 36,600원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/withholding-tax-return-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/withholding-tax-return-card-4.webp" width="800" height="391"><img src="/images/articles/withholding-tax-return-card-4-m.webp" width="600" height="777" alt="원천세 가산세 계산 예시. 고지 전에 스스로 낸 경우 미납세액 100만원을 30일 늦게 내면 미납세액의 3%인 30,000원과 하루 0.022%에 30일을 곱한 6,600원을 더해 가산세 36,600원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>두 금액의 합은 미납세액의 10%를 넘지 않아요.</figcaption>
 </figure>
 

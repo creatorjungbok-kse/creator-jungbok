@@ -119,7 +119,7 @@ localSources:
 ## 4대보험 가입확인서 발급 방법
 
 <figure class="shot">
-  <a href="/images/articles/social-insurance-enrollment-certificate-card-1.webp" class="shot__zoom"><img src="/images/articles/social-insurance-enrollment-certificate-card-1.webp" width="800" height="387" alt="4대사회보험 가입자 가입내역 확인서 신청 순서. 1단계 정부24나 정보연계센터에서 신청, 2단계 처리중 상태에서 세 공단에 가입내역 확인 요청, 3단계 출력가능으로 바뀌면 네 보험이 모두 처리됐는지 확인, 4단계 출력가능일부터 90일 안에 1번 출력." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/social-insurance-enrollment-certificate-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/social-insurance-enrollment-certificate-card-1.webp" width="800" height="387"><img src="/images/articles/social-insurance-enrollment-certificate-card-1-m.webp" width="600" height="939" alt="4대사회보험 가입자 가입내역 확인서 신청 순서. 1단계 정부24나 정보연계센터에서 신청, 2단계 처리중 상태에서 세 공단에 가입내역 확인 요청, 3단계 출력가능으로 바뀌면 네 보험이 모두 처리됐는지 확인, 4단계 출력가능일부터 90일 안에 1번 출력." loading="lazy" decoding="async"></picture></a>
   <figcaption>신청하고, 네 보험이 모두 처리됐는지 본 다음 출력해요.</figcaption>
 </figure>
 
@@ -141,7 +141,7 @@ localSources:
 ## 4대보험 가입확인서 출력
 
 <figure class="shot">
-  <a href="/images/articles/social-insurance-enrollment-certificate-card-2.webp" class="shot__zoom"><img src="/images/articles/social-insurance-enrollment-certificate-card-2.webp" width="800" height="419" alt="4대보험 가입확인서 출력 규칙. 출력은 출력가능일부터 90일 안에, 신청 1건당 1번만 돼요. 국민연금공단·국민건강보험공단·근로복지공단 지사 창구는 평일 9시부터 18시까지예요(공휴일 제외)." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/social-insurance-enrollment-certificate-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/social-insurance-enrollment-certificate-card-2.webp" width="800" height="419"><img src="/images/articles/social-insurance-enrollment-certificate-card-2-m.webp" width="600" height="754" alt="4대보험 가입확인서 출력 규칙. 출력은 출력가능일부터 90일 안에, 신청 1건당 1번만 돼요. 국민연금공단·국민건강보험공단·근로복지공단 지사 창구는 평일 9시부터 18시까지예요(공휴일 제외)." loading="lazy" decoding="async"></picture></a>
   <figcaption>90일은 출력 기간이지 서류 유효기간이 아니에요.</figcaption>
 </figure>
 
@@ -163,7 +163,7 @@ localSources:
 ### 출력 전 프린터 확인
 
 <figure class="shot">
-  <a href="/images/articles/social-insurance-enrollment-certificate-card-3.webp" class="shot__zoom"><img src="/images/articles/social-insurance-enrollment-certificate-card-3.webp" width="800" height="570" alt="4대보험 가입확인서 출력 전 프린터 확인. 컴퓨터와 직접 연결된 프린터이거나 IP가 있는 네트워크 프린터인지, 진행 중인 다른 인쇄 작업이 없는지, 테스트 페이지가 정상으로 나오는지, 용지와 토너가 충분한지 확인해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/social-insurance-enrollment-certificate-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/social-insurance-enrollment-certificate-card-3.webp" width="800" height="570"><img src="/images/articles/social-insurance-enrollment-certificate-card-3-m.webp" width="600" height="748" alt="4대보험 가입확인서 출력 전 프린터 확인. 컴퓨터와 직접 연결된 프린터이거나 IP가 있는 네트워크 프린터인지, 진행 중인 다른 인쇄 작업이 없는지, 테스트 페이지가 정상으로 나오는지, 용지와 토너가 충분한지 확인해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>다른 인쇄 작업이 걸려 있으면 출력이 안 돼요.</figcaption>
 </figure>
 
@@ -186,7 +186,7 @@ localSources:
 ## 4대보험 가입확인서 무인발급기
 
 <figure class="shot">
-  <a href="/images/articles/social-insurance-enrollment-certificate-card-4.webp" class="shot__zoom"><img src="/images/articles/social-insurance-enrollment-certificate-card-4.webp" width="800" height="455" alt="무인민원발급기에서 뗄 수 있는 보험별 증명서. 건강보험은 자격득실확인서와 자격확인서, 국민연금은 가입자 가입증명과 연금산정용 가입내역 확인서, 고용·산재보험은 고용보험 자격이력내역서(근로자용)와 고용·산재보험가입증명원이에요. 정부24 안내 목록 기준 수수료는 무료이고 본인 확인이 필요해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/social-insurance-enrollment-certificate-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/social-insurance-enrollment-certificate-card-4.webp" width="800" height="455"><img src="/images/articles/social-insurance-enrollment-certificate-card-4-m.webp" width="600" height="693" alt="무인민원발급기에서 뗄 수 있는 보험별 증명서. 건강보험은 자격득실확인서와 자격확인서, 국민연금은 가입자 가입증명과 연금산정용 가입내역 확인서, 고용·산재보험은 고용보험 자격이력내역서(근로자용)와 고용·산재보험가입증명원이에요. 정부24 안내 목록 기준 수수료는 무료이고 본인 확인이 필요해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>설치 장소마다 서류·시간·수수료가 다르기도 해요.</figcaption>
 </figure>
 

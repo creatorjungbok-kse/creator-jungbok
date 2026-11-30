@@ -138,7 +138,7 @@ localSources:
 ## 녹음 텍스트 변환 무료로 하는 방법 3가지
 
 <figure class="shot">
-  <a href="/images/articles/recording-text-conversion-card-1.webp" class="shot__zoom"><img src="/images/articles/recording-text-conversion-card-1.webp" width="800" height="528" alt="녹음 텍스트 변환 방법 한눈에 보기. 갤럭시는 기본 음성 녹음 앱의 텍스트 변환, 아이폰은 iPhone 12 이상에서 메모 앱 오디오 녹음, 통화녹음은 갤럭시 음성 녹음 앱이나 아이폰 메모 앱에서 보며 상대방 동의가 필요하고, 클로바노트는 무료 앱에 파일을 불러와 변환하고 PC와 연동돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/recording-text-conversion-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/recording-text-conversion-card-1.webp" width="800" height="528"><img src="/images/articles/recording-text-conversion-card-1-m.webp" width="600" height="1061" alt="녹음 텍스트 변환 방법 한눈에 보기. 갤럭시는 기본 음성 녹음 앱의 텍스트 변환, 아이폰은 iPhone 12 이상에서 메모 앱 오디오 녹음, 통화녹음은 갤럭시 음성 녹음 앱이나 아이폰 메모 앱에서 보며 상대방 동의가 필요하고, 클로바노트는 무료 앱에 파일을 불러와 변환하고 PC와 연동돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>내 휴대폰 기본 앱으로 먼저 해 보고, 안 되면 클로바노트를 써요.</figcaption>
 </figure>
 
@@ -153,7 +153,7 @@ localSources:
 ## 갤럭시 녹음 텍스트 변환 하는법
 
 <figure class="shot">
-  <a href="/images/articles/recording-text-conversion-card-2.webp" class="shot__zoom"><img src="/images/articles/recording-text-conversion-card-2.webp" width="800" height="774" alt="갤럭시 녹음 텍스트 변환 순서. 1 음성 녹음 앱에서 변환할 녹음 파일을 선택해요. 2 텍스트 변환 어시스트에서 텍스트 변환을 눌러요. 3 언어로 한국어를 고르고 변환해요. 4 결과를 확인하고 번역이나 요약도 할 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/recording-text-conversion-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/recording-text-conversion-card-2.webp" width="800" height="774"><img src="/images/articles/recording-text-conversion-card-2-m.webp" width="600" height="939" alt="갤럭시 녹음 텍스트 변환 순서. 1 음성 녹음 앱에서 변환할 녹음 파일을 선택해요. 2 텍스트 변환 어시스트에서 텍스트 변환을 눌러요. 3 언어로 한국어를 고르고 변환해요. 4 결과를 확인하고 번역이나 요약도 할 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>삼성전자서비스 안내 순서예요. 네트워크 연결과 삼성 계정 로그인이 필요해요.</figcaption>
 </figure>
 
@@ -172,7 +172,7 @@ localSources:
 ## 아이폰 녹음 텍스트 변환 하는법
 
 <figure class="shot">
-  <a href="/images/articles/recording-text-conversion-card-3.webp" class="shot__zoom"><img src="/images/articles/recording-text-conversion-card-3.webp" width="800" height="362" alt="아이폰 녹음 텍스트 변환 흐름. 메모 앱에서 새 메모를 열고, 오디오 녹음을 시작하면 말하는 내용이 전사문으로 바로 나와요. 다 끝나면 전사문을 메모에 추가하거나 복사해요. iPhone 12 이상에서 돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/recording-text-conversion-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/recording-text-conversion-card-3.webp" width="800" height="362"><img src="/images/articles/recording-text-conversion-card-3-m.webp" width="600" height="878" alt="아이폰 녹음 텍스트 변환 흐름. 메모 앱에서 새 메모를 열고, 오디오 녹음을 시작하면 말하는 내용이 전사문으로 바로 나와요. 다 끝나면 전사문을 메모에 추가하거나 복사해요. iPhone 12 이상에서 돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>아이폰은 메모 앱에서 녹음하면 바로 글자로 바뀌어요.</figcaption>
 </figure>
 
@@ -218,7 +218,7 @@ localSources:
 ## 녹음 텍스트 변환 정확도 높이는 법
 
 <figure class="shot">
-  <a href="/images/articles/recording-text-conversion-card-4.webp" class="shot__zoom"><img src="/images/articles/recording-text-conversion-card-4.webp" width="800" height="570" alt="녹음 텍스트 변환 정확도 높이는 법 체크리스트. 휴대폰을 말하는 사람 가까이 두고, 조용한 곳에서 녹음하고, 변환 언어를 한국어로 맞추고, 틀린 단어는 찾아 바꾸기로 한 번에 고쳐요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/recording-text-conversion-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/recording-text-conversion-card-4.webp" width="800" height="570"><img src="/images/articles/recording-text-conversion-card-4-m.webp" width="600" height="809" alt="녹음 텍스트 변환 정확도 높이는 법 체크리스트. 휴대폰을 말하는 사람 가까이 두고, 조용한 곳에서 녹음하고, 변환 언어를 한국어로 맞추고, 틀린 단어는 찾아 바꾸기로 한 번에 고쳐요." loading="lazy" decoding="async"></picture></a>
   <figcaption>녹음 기기와 음질에 따라 정확도가 달라져요.</figcaption>
 </figure>
 

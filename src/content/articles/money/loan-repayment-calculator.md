@@ -128,7 +128,7 @@ localSources:
 ## 대출 상환방식 3가지 비교
 
 <figure class="shot">
-  <a href="/images/articles/loan-repayment-calculator-card-1.webp" class="shot__zoom"><img src="/images/articles/loan-repayment-calculator-card-1.webp" width="800" height="453" alt="1억원을 연 4%로 30년(360개월) 빌린 경우 상환방식별 총이자. 원금균등 60,166,655원(약 6,017만원), 원리금균등 71,869,273원(약 7,187만원), 만기일시 119,999,880원(약 1억 2천만원)." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/loan-repayment-calculator-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/loan-repayment-calculator-card-1.webp" width="800" height="453"><img src="/images/articles/loan-repayment-calculator-card-1-m.webp" width="600" height="580" alt="1억원을 연 4%로 30년(360개월) 빌린 경우 상환방식별 총이자. 원금균등 60,166,655원(약 6,017만원), 원리금균등 71,869,273원(약 7,187만원), 만기일시 119,999,880원(약 1억 2천만원)." loading="lazy" decoding="async"></picture></a>
   <figcaption>같은 1억원이라도 만기일시의 총이자가 가장 많고, 원금균등이 가장 적어요.</figcaption>
 </figure>
 
@@ -153,7 +153,7 @@ localSources:
 ### 원리금균등과 원금균등 유리한 쪽 비교
 
 <figure class="shot">
-  <a href="/images/articles/loan-repayment-calculator-card-2.webp" class="shot__zoom"><img src="/images/articles/loan-repayment-calculator-card-2.webp" width="800" height="496" alt="1억원·연 4%·30년 기준 원리금균등과 원금균등 비교. 원리금균등은 매달 477,415원으로 같고 첫 1년 동안 5,728,980원을 내며 총이자는 71,869,273원이다. 원금균등은 첫 달 611,110원에서 줄어들고 첫 1년 동안 7,272,207원을 내 약 154만원 더 내지만, 146회차(약 12년 뒤)부터 월 납입액이 더 적어지고 총이자는 11,702,618원 적다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/loan-repayment-calculator-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/loan-repayment-calculator-card-2.webp" width="800" height="496"><img src="/images/articles/loan-repayment-calculator-card-2-m.webp" width="600" height="1007" alt="1억원·연 4%·30년 기준 원리금균등과 원금균등 비교. 원리금균등은 매달 477,415원으로 같고 첫 1년 동안 5,728,980원을 내며 총이자는 71,869,273원이다. 원금균등은 첫 달 611,110원에서 줄어들고 첫 1년 동안 7,272,207원을 내 약 154만원 더 내지만, 146회차(약 12년 뒤)부터 월 납입액이 더 적어지고 총이자는 11,702,618원 적다." loading="lazy" decoding="async"></picture></a>
   <figcaption>원금균등은 처음엔 더 내지만, 총이자는 1,170만원 넘게 적어요.</figcaption>
 </figure>
 
@@ -173,7 +173,7 @@ localSources:
 ## 대출 상환 계산기 거치기간 계산
 
 <figure class="shot">
-  <a href="/images/articles/loan-repayment-calculator-card-3.webp" class="shot__zoom"><img src="/images/articles/loan-repayment-calculator-card-3.webp" width="800" height="362" alt="1억원·연 4%·30년·원리금균등 대출에 거치 1년을 둔 경우의 흐름. 1 거치기간 12개월 동안은 매달 이자 333,333원만 내고 원금은 그대로다. 2 남은 29년(348개월) 동안 매달 485,973원씩 원금과 이자를 갚는다. 3 총이자는 73,118,577원으로 거치가 없을 때의 71,869,273원보다 늘어난다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/loan-repayment-calculator-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/loan-repayment-calculator-card-3.webp" width="800" height="362"><img src="/images/articles/loan-repayment-calculator-card-3-m.webp" width="600" height="709" alt="1억원·연 4%·30년·원리금균등 대출에 거치 1년을 둔 경우의 흐름. 1 거치기간 12개월 동안은 매달 이자 333,333원만 내고 원금은 그대로다. 2 남은 29년(348개월) 동안 매달 485,973원씩 원금과 이자를 갚는다. 3 총이자는 73,118,577원으로 거치가 없을 때의 71,869,273원보다 늘어난다." loading="lazy" decoding="async"></picture></a>
   <figcaption>거치 1년이면 원금을 29년 동안 갚게 되고, 총이자도 늘어나요.</figcaption>
 </figure>
 
@@ -232,7 +232,7 @@ localSources:
 ## 대출 중도상환수수료
 
 <figure class="shot">
-  <a href="/images/articles/loan-repayment-calculator-card-4.webp" class="shot__zoom"><img src="/images/articles/loan-repayment-calculator-card-4.webp" width="800" height="419" alt="대출 중도상환수수료 숫자. 중도상환수수료는 원칙적으로 금지되고 대출계약이 성립한 날부터 3년 이내에 갚는 경우 등에만 예외로 부과한다. 2025년 1월 13일 개편 뒤 금융위원회가 발표한 은행 평균 수수료율은 주택담보대출 고정금리가 1.43%에서 0.56%로, 신용대출 변동금리가 0.83%에서 0.11%로 내려갔다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/loan-repayment-calculator-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/loan-repayment-calculator-card-4.webp" width="800" height="419"><img src="/images/articles/loan-repayment-calculator-card-4-m.webp" width="600" height="730" alt="대출 중도상환수수료 숫자. 중도상환수수료는 원칙적으로 금지되고 대출계약이 성립한 날부터 3년 이내에 갚는 경우 등에만 예외로 부과한다. 2025년 1월 13일 개편 뒤 금융위원회가 발표한 은행 평균 수수료율은 주택담보대출 고정금리가 1.43%에서 0.56%로, 신용대출 변동금리가 0.83%에서 0.11%로 내려갔다." loading="lazy" decoding="async"></picture></a>
   <figcaption>발표 당시 신규 계약 평균이라 모든 곳에 같은 율은 아니에요.</figcaption>
 </figure>
 

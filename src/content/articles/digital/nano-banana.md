@@ -105,7 +105,7 @@ AI로 캐릭터 이미지를 만들다 보면 장면마다 얼굴이 바뀌어�
 ## 나노바나나 무료와 유료 차이
 
 <figure class="shot">
-  <a href="/images/articles/nano-banana-card-1.webp" class="shot__zoom"><img src="/images/articles/nano-banana-card-1.webp" width="800" height="496" alt="나노바나나 무료와 유료. 나노바나나 2는 무료로 이미지 만들기와 편집, 캐릭터 일관성, 2K 화질을 쓸 수 있어요. 2.1과 프로는 구글 AI 요금제에서 더 정교한 결과와 더 많은 생성 한도, 프로로 다시 만들기를 쓸 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/nano-banana-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/nano-banana-card-1.webp" width="800" height="496"><img src="/images/articles/nano-banana-card-1-m.webp" width="600" height="946" alt="나노바나나 무료와 유료. 나노바나나 2는 무료로 이미지 만들기와 편집, 캐릭터 일관성, 2K 화질을 쓸 수 있어요. 2.1과 프로는 구글 AI 요금제에서 더 정교한 결과와 더 많은 생성 한도, 프로로 다시 만들기를 쓸 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>무료 한도를 넘으면 기본 모델로 바뀌어요.</figcaption>
 </figure>
 
@@ -119,7 +119,7 @@ AI로 캐릭터 이미지를 만들다 보면 장면마다 얼굴이 바뀌어�
 ## 나노바나나 무료 사용법
 
 <figure class="shot">
-  <a href="/images/articles/nano-banana-card-2.webp" class="shot__zoom"><img src="/images/articles/nano-banana-card-2.webp" width="800" height="774" alt="나노바나나 쓰는 법. 1 제미나이 앱이나 웹을 열어요. 2 도구 메뉴에서 Create images를 골라요. 3 프롬프트를 쓰거나 사진을 올려요. 4 마음에 들 때까지 말로 고쳐 달라고 해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/nano-banana-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/nano-banana-card-2.webp" width="800" height="774"><img src="/images/articles/nano-banana-card-2-m.webp" width="600" height="878" alt="나노바나나 쓰는 법. 1 제미나이 앱이나 웹을 열어요. 2 도구 메뉴에서 Create images를 골라요. 3 프롬프트를 쓰거나 사진을 올려요. 4 마음에 들 때까지 말로 고쳐 달라고 해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>구글 계정만 있으면 바로 쓸 수 있어요.</figcaption>
 </figure>
 
@@ -133,7 +133,7 @@ AI로 캐릭터 이미지를 만들다 보면 장면마다 얼굴이 바뀌어�
 ## 나노바나나 똑같은 캐릭터 만드는 법
 
 <figure class="shot">
-  <a href="/images/articles/nano-banana-card-3.webp" class="shot__zoom"><img src="/images/articles/nano-banana-card-3.webp" width="800" height="570" alt="캐릭터 똑같이 유지하는 법. 캐릭터 기준 사진을 먼저 올리고, 사진마다 어떤 역할인지 적어 주고, 옷과 머리와 표정을 고정해서 쓰고, 장면만 바꿔 달라고 하세요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/nano-banana-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/nano-banana-card-3.webp" width="800" height="570"><img src="/images/articles/nano-banana-card-3-m.webp" width="600" height="656" alt="캐릭터 똑같이 유지하는 법. 캐릭터 기준 사진을 먼저 올리고, 사진마다 어떤 역할인지 적어 주고, 옷과 머리와 표정을 고정해서 쓰고, 장면만 바꿔 달라고 하세요." loading="lazy" decoding="async"></picture></a>
   <figcaption>참고 사진은 최대 14장까지 넣을 수 있어요.</figcaption>
 </figure>
 

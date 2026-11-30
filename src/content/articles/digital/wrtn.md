@@ -99,7 +99,7 @@ localSources:
 ## 뤼튼 AI 무료로 쓸 수 있는 것
 
 <figure class="shot">
-  <a href="/images/articles/wrtn-card-1.webp" class="shot__zoom"><img src="/images/articles/wrtn-card-1.webp" width="800" height="419" alt="뤼튼 앱 지금 기준. 앱은 무료이고 앱 안에서 구매할 수 있는 상품이 있어요. AI 도구 약 20개를 무제한 무료로 쓸 수 있고, 크레딧은 2,500개 3,300원부터 살 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/wrtn-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/wrtn-card-1.webp" width="800" height="419"><img src="/images/articles/wrtn-card-1-m.webp" width="600" height="693" alt="뤼튼 앱 지금 기준. 앱은 무료이고 앱 안에서 구매할 수 있는 상품이 있어요. AI 도구 약 20개를 무제한 무료로 쓸 수 있고, 크레딧은 2,500개 3,300원부터 살 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>앱스토어 뤼튼 앱 소개 기준이에요.</figcaption>
 </figure>
 
@@ -115,7 +115,7 @@ localSources:
 ## 뤼튼 사용법
 
 <figure class="shot">
-  <a href="/images/articles/wrtn-card-3.webp" class="shot__zoom"><img src="/images/articles/wrtn-card-3.webp" width="800" height="774" alt="뤼튼 쓰는 법. 1 뤼튼 앱을 설치하거나 웹에 들어가요. 2 따로 결제 없이 로그인해요. 3 채팅이나 글쓰기, 검색 같은 도구를 골라요. 4 질문하고 대화로 다듬어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/wrtn-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/wrtn-card-3.webp" width="800" height="774"><img src="/images/articles/wrtn-card-3-m.webp" width="600" height="878" alt="뤼튼 쓰는 법. 1 뤼튼 앱을 설치하거나 웹에 들어가요. 2 따로 결제 없이 로그인해요. 3 채팅이나 글쓰기, 검색 같은 도구를 골라요. 4 질문하고 대화로 다듬어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>한국어로 편하게 물어보면 돼요.</figcaption>
 </figure>
 
@@ -129,7 +129,7 @@ localSources:
 ## 뤼튼과 크랙 차이
 
 <figure class="shot">
-  <a href="/images/articles/wrtn-card-2.webp" class="shot__zoom"><img src="/images/articles/wrtn-card-2.webp" width="800" height="496" alt="뤼튼과 크랙 차이. 뤼튼은 매일 쓰는 AI 앱으로 AI 검색과 글쓰기, AI 이미지를 쓰고 12세 이상이에요. 크랙은 AI 캐릭터 채팅 앱으로 캐릭터와 대화하며 웹소설처럼 이야기를 만들고 15세 이상이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/wrtn-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/wrtn-card-2.webp" width="800" height="496"><img src="/images/articles/wrtn-card-2-m.webp" width="600" height="946" alt="뤼튼과 크랙 차이. 뤼튼은 매일 쓰는 AI 앱으로 AI 검색과 글쓰기, AI 이미지를 쓰고 12세 이상이에요. 크랙은 AI 캐릭터 채팅 앱으로 캐릭터와 대화하며 웹소설처럼 이야기를 만들고 15세 이상이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>캐릭터 채팅은 2025년 4월부터 크랙 앱으로 나뉘었어요.</figcaption>
 </figure>
 
@@ -145,7 +145,7 @@ localSources:
 ## 뤼튼 이럴 때 쓰면 좋아요
 
 <figure class="shot">
-  <a href="/images/articles/wrtn-card-4.webp" class="shot__zoom"><img src="/images/articles/wrtn-card-4.webp" width="800" height="570" alt="뤼튼 이럴 때 좋아요. 결제 없이 AI를 써 보고 싶을 때, 짧은 글이나 문구가 필요할 때, 한국어로 빠르게 물어볼 때, 여러 AI를 한 앱에서 쓰고 싶을 때 좋아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/wrtn-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/wrtn-card-4.webp" width="800" height="570"><img src="/images/articles/wrtn-card-4-m.webp" width="600" height="702" alt="뤼튼 이럴 때 좋아요. 결제 없이 AI를 써 보고 싶을 때, 짧은 글이나 문구가 필요할 때, 한국어로 빠르게 물어볼 때, 여러 AI를 한 앱에서 쓰고 싶을 때 좋아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>긴 작업은 전용 AI 요금제가 더 편할 수 있어요.</figcaption>
 </figure>
 

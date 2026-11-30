@@ -149,7 +149,7 @@ localSources:
 그럼 실제로 어떤 과정이 있을까요? 2026년 10월 28일에 고용24에서 전국, 개강일 1년 범위로 몇 가지를 검색해 봤어요.
 
 <figure class="shot">
-  <a href="/images/articles/national-learning-card-usage-card-1.webp" class="shot__zoom"><img src="/images/articles/national-learning-card-usage-card-1.webp" width="800" height="509" alt="2026년 10월 28일 고용24에서 전국, 개강일 1년 범위로 검색한 내일배움카드 훈련과정 수. 챗GPT 316개, 요양보호사 747개, 미용 1,142개, 전산회계 1,203개." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-learning-card-usage-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-learning-card-usage-card-1.webp" width="800" height="509"><img src="/images/articles/national-learning-card-usage-card-1-m.webp" width="600" height="698" alt="2026년 10월 28일 고용24에서 전국, 개강일 1년 범위로 검색한 내일배움카드 훈련과정 수. 챗GPT 316개, 요양보호사 747개, 미용 1,142개, 전산회계 1,203개." loading="lazy" decoding="async"></picture></a>
   <figcaption>과정은 수시로 바뀌어서 그날 기준 숫자예요.</figcaption>
 </figure>
 
@@ -160,7 +160,7 @@ localSources:
 고용24 메뉴에서 직업 능력 개발 > 훈련 찾기·신청 > 국민내일배움카드 훈련과정으로 들어가요. 검색어와 지역을 넣으면 목록이 떠요.
 
 <figure class="shot">
-  <a href="/images/articles/national-learning-card-usage-card-2.webp" class="shot__zoom"><img src="/images/articles/national-learning-card-usage-card-2.webp" width="800" height="913" alt="고용24에서 내일배움카드 훈련과정을 찾고 신청하는 순서. 1 직업 능력 개발 메뉴에서 훈련 찾기·신청, 국민내일배움카드 훈련과정을 연다. 2 챗GPT, 요양보호사, 미용 같은 검색어와 지역을 넣는다. 3 목록에서 훈련비, 본인부담액, 기간, 취업률을 비교한다. 4 140시간 이상 과정이면 훈련 진단·상담을 먼저 받는다. 5 수강 신청하고 본인부담금도 내일배움카드로 결제한다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-learning-card-usage-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-learning-card-usage-card-2.webp" width="800" height="913"><img src="/images/articles/national-learning-card-usage-card-2-m.webp" width="600" height="1131" alt="고용24에서 내일배움카드 훈련과정을 찾고 신청하는 순서. 1 직업 능력 개발 메뉴에서 훈련 찾기·신청, 국민내일배움카드 훈련과정을 연다. 2 챗GPT, 요양보호사, 미용 같은 검색어와 지역을 넣는다. 3 목록에서 훈련비, 본인부담액, 기간, 취업률을 비교한다. 4 140시간 이상 과정이면 훈련 진단·상담을 먼저 받는다. 5 수강 신청하고 본인부담금도 내일배움카드로 결제한다." loading="lazy" decoding="async"></picture></a>
   <figcaption>과정 찾기부터 결제까지 다섯 단계예요.</figcaption>
 </figure>
 
@@ -200,7 +200,7 @@ localSources:
 10월 28일 '챗GPT' 검색 결과에 있던 "쉽게 배우는 챗GPT(ChatGPT) 입문&활용" 과정(10일 총 30시간)으로 결제가 어떻게 나뉘는지 볼게요.
 
 <figure class="shot">
-  <a href="/images/articles/national-learning-card-usage-card-3.webp" class="shot__zoom"><img src="/images/articles/national-learning-card-usage-card-3.webp" width="800" height="391" alt="고용24 목록에 나온 AI 입문 과정 예시로 본 결제 구조. 훈련비 198,600원에서 목록에 표시된 본인부담액 49,650원을 빼면 148,950원이 300만원 지원 한도에서 차감된다. 본인부담액도 내일배움카드로 결제한다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-learning-card-usage-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-learning-card-usage-card-3.webp" width="800" height="391"><img src="/images/articles/national-learning-card-usage-card-3-m.webp" width="600" height="755" alt="고용24 목록에 나온 AI 입문 과정 예시로 본 결제 구조. 훈련비 198,600원에서 목록에 표시된 본인부담액 49,650원을 빼면 148,950원이 300만원 지원 한도에서 차감된다. 본인부담액도 내일배움카드로 결제한다." loading="lazy" decoding="async"></picture></a>
   <figcaption>본인부담액은 카드로 내고, 나머지는 지원 한도에서 빠져요.</figcaption>
 </figure>
 
@@ -213,7 +213,7 @@ localSources:
 남은 지원금은 고용24에 로그인해서 마이페이지 > 훈련관리 > 국민내일배움카드 > 카드사용내역에서 봐요. 고용24에 생성된 정부지원금이 여기 나와요.
 
 <figure class="shot">
-  <a href="/images/articles/national-learning-card-usage-card-4.webp" class="shot__zoom"><img src="/images/articles/national-learning-card-usage-card-4.webp" width="800" height="528" alt="고용24 로그인 후 마이페이지 훈련관리에서 찾는 메뉴 모음. 남은 지원금은 국민내일배움카드 카드사용내역, 훈련장려금과 출석은 직업훈련이력 정산현황, 수강포기는 직업훈련이력, 카드 발급확인서 출력은 국민내일배움카드 발급확인서에서 해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-learning-card-usage-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-learning-card-usage-card-4.webp" width="800" height="528"><img src="/images/articles/national-learning-card-usage-card-4-m.webp" width="600" height="849" alt="고용24 로그인 후 마이페이지 훈련관리에서 찾는 메뉴 모음. 남은 지원금은 국민내일배움카드 카드사용내역, 훈련장려금과 출석은 직업훈련이력 정산현황, 수강포기는 직업훈련이력, 카드 발급확인서 출력은 국민내일배움카드 발급확인서에서 해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>잔액, 장려금, 수강포기 메뉴는 모두 마이페이지 훈련관리 안에 있어요.</figcaption>
 </figure>
 

@@ -115,7 +115,7 @@ localSources:
 ## 깃허브 데스크탑 다운로드
 
 <figure class="shot">
-  <a href="/images/articles/github-desktop-card-2.webp" class="shot__zoom"><img src="/images/articles/github-desktop-card-2.webp" width="800" height="419" alt="깃허브 데스크탑 다운로드 기준. 무료 오픈 소스 프로그램이고 윈도우는 10 이상 64비트, 맥은 macOS 12.0 이상에서 써요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/github-desktop-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/github-desktop-card-2.webp" width="800" height="419"><img src="/images/articles/github-desktop-card-2-m.webp" width="600" height="693" alt="깃허브 데스크탑 다운로드 기준. 무료 오픈 소스 프로그램이고 윈도우는 10 이상 64비트, 맥은 macOS 12.0 이상에서 써요." loading="lazy" decoding="async"></picture></a>
   <figcaption>리눅스는 아직 지원하지 않아요.</figcaption>
 </figure>
 
@@ -138,7 +138,7 @@ localSources:
 ## 깃허브 데스크탑 사용법
 
 <figure class="shot">
-  <a href="/images/articles/github-desktop-card-1.webp" class="shot__zoom"><img src="/images/articles/github-desktop-card-1.webp" width="800" height="362" alt="깃허브 데스크탑 쓰는 흐름. 설치하고 브라우저로 로그인한 뒤, 저장소를 만들거나 복제하고, 바뀐 내용을 커밋으로 저장하고, 푸시로 깃허브에 올려요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/github-desktop-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/github-desktop-card-1.webp" width="800" height="362"><img src="/images/articles/github-desktop-card-1-m.webp" width="600" height="878" alt="깃허브 데스크탑 쓰는 흐름. 설치하고 브라우저로 로그인한 뒤, 저장소를 만들거나 복제하고, 바뀐 내용을 커밋으로 저장하고, 푸시로 깃허브에 올려요." loading="lazy" decoding="async"></picture></a>
   <figcaption>커밋은 저장, 푸시는 업로드라고 생각하면 쉬워요.</figcaption>
 </figure>
 
@@ -162,7 +162,7 @@ File에서 **Clone Repository**를 누르고 목록에서 저장소를 골라요
 ## 깃허브 데스크탑 커밋하는 방법
 
 <figure class="shot">
-  <a href="/images/articles/github-desktop-card-3.webp" class="shot__zoom"><img src="/images/articles/github-desktop-card-3.webp" width="800" height="774" alt="깃허브 데스크탑 커밋하는 법. 1 왼쪽 Changes에서 바뀐 파일을 체크해요. 2 아래 Summary에 무엇을 바꿨는지 적어요. 3 Commit to main을 눌러요. 4 위쪽 Push origin을 눌러 깃허브에 올려요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/github-desktop-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/github-desktop-card-3.webp" width="800" height="774"><img src="/images/articles/github-desktop-card-3-m.webp" width="600" height="939" alt="깃허브 데스크탑 커밋하는 법. 1 왼쪽 Changes에서 바뀐 파일을 체크해요. 2 아래 Summary에 무엇을 바꿨는지 적어요. 3 Commit to main을 눌러요. 4 위쪽 Push origin을 눌러 깃허브에 올려요." loading="lazy" decoding="async"></picture></a>
   <figcaption>버튼 이름의 main은 지금 브랜치 이름이에요.</figcaption>
 </figure>
 
@@ -178,7 +178,7 @@ File에서 **Clone Repository**를 누르고 목록에서 저장소를 골라요
 ### 깃허브 데스크탑 버튼 뜻
 
 <figure class="shot">
-  <a href="/images/articles/github-desktop-card-4.webp" class="shot__zoom"><img src="/images/articles/github-desktop-card-4.webp" width="800" height="455" alt="깃허브 데스크탑 버튼 뜻. Fetch origin은 깃허브에 새 변경이 있는지 확인하고, Pull origin은 그 변경을 내 컴퓨터로 내려받고, Push origin은 내 커밋을 깃허브로 올려요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/github-desktop-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/github-desktop-card-4.webp" width="800" height="455"><img src="/images/articles/github-desktop-card-4-m.webp" width="600" height="693" alt="깃허브 데스크탑 버튼 뜻. Fetch origin은 깃허브에 새 변경이 있는지 확인하고, Pull origin은 그 변경을 내 컴퓨터로 내려받고, Push origin은 내 커밋을 깃허브로 올려요." loading="lazy" decoding="async"></picture></a>
   <figcaption>다른 컴퓨터에서 고쳤다면 먼저 Pull해요.</figcaption>
 </figure>
 

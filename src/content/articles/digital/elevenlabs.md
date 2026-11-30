@@ -127,7 +127,7 @@ localSources:
 ## 일레븐랩스 한국어로 쓰는 법
 
 <figure class="shot">
-  <a href="/images/articles/elevenlabs-card-2.webp" class="shot__zoom"><img src="/images/articles/elevenlabs-card-2.webp" width="800" height="419" alt="일레븐랩스 한국어 기준. Eleven v3는 70개 넘는 언어, Eleven v4는 90개 넘는 언어를 지원하고 둘 다 한국어가 들어 있어요. 언어는 따로 고르지 않고 한글로 쓰면 한국어로 읽어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/elevenlabs-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/elevenlabs-card-2.webp" width="800" height="419"><img src="/images/articles/elevenlabs-card-2-m.webp" width="600" height="693" alt="일레븐랩스 한국어 기준. Eleven v3는 70개 넘는 언어, Eleven v4는 90개 넘는 언어를 지원하고 둘 다 한국어가 들어 있어요. 언어는 따로 고르지 않고 한글로 쓰면 한국어로 읽어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>속도 조절은 v4가 아닌 모델에서 돼요.</figcaption>
 </figure>
 
@@ -144,7 +144,7 @@ localSources:
 ## 일레븐랩스 목소리 복제하는 법
 
 <figure class="shot">
-  <a href="/images/articles/elevenlabs-card-3.webp" class="shot__zoom"><img src="/images/articles/elevenlabs-card-3.webp" width="800" height="774" alt="일레븐랩스 목소리 복제하는 법. 1 왼쪽 Voices에서 플러스 아이콘을 눌러요. 2 Instant Voice Clone을 골라요. 3 깨끗한 목소리를 1분에서 2분 정도 올리거나 녹음해요. 4 권리와 동의를 확인하고 Save voice를 눌러요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/elevenlabs-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/elevenlabs-card-3.webp" width="800" height="774"><img src="/images/articles/elevenlabs-card-3-m.webp" width="600" height="878" alt="일레븐랩스 목소리 복제하는 법. 1 왼쪽 Voices에서 플러스 아이콘을 눌러요. 2 Instant Voice Clone을 골라요. 3 깨끗한 목소리를 1분에서 2분 정도 올리거나 녹음해요. 4 권리와 동의를 확인하고 Save voice를 눌러요." loading="lazy" decoding="async"></picture></a>
   <figcaption>3분 넘게 올려도 품질은 크게 안 올라가요.</figcaption>
 </figure>
 
@@ -162,7 +162,7 @@ localSources:
 ## 일레븐랩스 요금제 가격
 
 <figure class="shot">
-  <a href="/images/articles/elevenlabs-card-1.webp" class="shot__zoom"><img src="/images/articles/elevenlabs-card-1.webp" width="800" height="528" alt="일레븐랩스 요금제 가격. 무료는 매달 1만 크레딧, Starter는 월 6달러에 3만 크레딧, Creator는 월 22달러에 12만1천 크레딧, Pro는 월 99달러에 60만 크레딧이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/elevenlabs-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/elevenlabs-card-1.webp" width="800" height="528"><img src="/images/articles/elevenlabs-card-1-m.webp" width="600" height="849" alt="일레븐랩스 요금제 가격. 무료는 매달 1만 크레딧, Starter는 월 6달러에 3만 크레딧, Creator는 월 22달러에 12만1천 크레딧, Pro는 월 99달러에 60만 크레딧이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>1분 음성에 약 1,000크레딧이 들어요.</figcaption>
 </figure>
 
@@ -178,7 +178,7 @@ localSources:
 ## 일레븐랩스 환불하는 방법
 
 <figure class="shot">
-  <a href="/images/articles/elevenlabs-card-4.webp" class="shot__zoom"><img src="/images/articles/elevenlabs-card-4.webp" width="800" height="433" alt="일레븐랩스 환불 조건. 결제 후 14일 안에 요청하고 그 기간 크레딧을 쓰지 않았으면 환불돼요. 14일이 지났거나 크레딧을 조금이라도 썼으면 환불이 안 돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/elevenlabs-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/elevenlabs-card-4.webp" width="800" height="433"><img src="/images/articles/elevenlabs-card-4-m.webp" width="600" height="737" alt="일레븐랩스 환불 조건. 결제 후 14일 안에 요청하고 그 기간 크레딧을 쓰지 않았으면 환불돼요. 14일이 지났거나 크레딧을 조금이라도 썼으면 환불이 안 돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>가입한 이메일로 support@elevenlabs.io에 요청해요.</figcaption>
 </figure>
 

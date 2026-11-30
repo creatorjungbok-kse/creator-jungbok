@@ -104,7 +104,7 @@ localSources:
 ## 캔바 무료와 프로 차이
 
 <figure class="shot">
-  <a href="/images/articles/canva-card-1.webp" class="shot__zoom"><img src="/images/articles/canva-card-1.webp" width="800" height="496" alt="캔바 무료와 프로 차이. 무료는 무료 템플릿과 요소로 기본 디자인을 하고 AI는 월 사용량 한도 안에서 쓰며 배경 제거가 안 돼요. 프로는 프리미엄 템플릿을 무제한으로 쓰고 배경 제거와 매직 리사이즈, 브랜드 키트와 브랜드 템플릿을 쓸 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/canva-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/canva-card-1.webp" width="800" height="496"><img src="/images/articles/canva-card-1-m.webp" width="600" height="946" alt="캔바 무료와 프로 차이. 무료는 무료 템플릿과 요소로 기본 디자인을 하고 AI는 월 사용량 한도 안에서 쓰며 배경 제거가 안 돼요. 프로는 프리미엄 템플릿을 무제한으로 쓰고 배경 제거와 매직 리사이즈, 브랜드 키트와 브랜드 템플릿을 쓸 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>인스타나 유튜브용으로 자주 만들면 프로가 편해요.</figcaption>
 </figure>
 
@@ -121,7 +121,7 @@ localSources:
 ## 캔바 AI 무료로 쓸 수 있는 양
 
 <figure class="shot">
-  <a href="/images/articles/canva-card-2.webp" class="shot__zoom"><img src="/images/articles/canva-card-2.webp" width="800" height="455" alt="캔바 AI 사용량. 무료는 기본과 프리미엄 AI를 월 한도 안에서 쓰고, 프로는 기본 AI가 무제한이고 프리미엄 AI는 무료의 10배, 비즈니스는 무료의 20배예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/canva-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/canva-card-2.webp" width="800" height="455"><img src="/images/articles/canva-card-2-m.webp" width="600" height="693" alt="캔바 AI 사용량. 무료는 기본과 프리미엄 AI를 월 한도 안에서 쓰고, 프로는 기본 AI가 무제한이고 프리미엄 AI는 무료의 10배, 비즈니스는 무료의 20배예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>남은 사용량은 설정 결제 메뉴의 AI usage에서 봐요.</figcaption>
 </figure>
 
@@ -134,7 +134,7 @@ localSources:
 ## 캔바로 인스타 캐러셀 템플릿 만드는 법
 
 <figure class="shot">
-  <a href="/images/articles/canva-card-3.webp" class="shot__zoom"><img src="/images/articles/canva-card-3.webp" width="800" height="774" alt="인스타 캐러셀 템플릿 만들기. 1 인스타 게시물 크기로 새 디자인을 열어요. 2 표지와 본문 장을 디자인하고 글꼴과 색을 고정해요. 3 페이지를 복제해서 같은 틀로 장을 늘려요. 4 내 템플릿으로 저장하면 다음엔 글만 바꿔요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/canva-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/canva-card-3.webp" width="800" height="774"><img src="/images/articles/canva-card-3-m.webp" width="600" height="939" alt="인스타 캐러셀 템플릿 만들기. 1 인스타 게시물 크기로 새 디자인을 열어요. 2 표지와 본문 장을 디자인하고 글꼴과 색을 고정해요. 3 페이지를 복제해서 같은 틀로 장을 늘려요. 4 내 템플릿으로 저장하면 다음엔 글만 바꿔요." loading="lazy" decoding="async"></picture></a>
   <figcaption>처음 세팅은 오래 걸려도 그다음부터 빨라져요.</figcaption>
 </figure>
 
@@ -152,7 +152,7 @@ localSources:
 ## 캔바로 유튜브 썸네일 만들기
 
 <figure class="shot">
-  <a href="/images/articles/canva-card-4.webp" class="shot__zoom"><img src="/images/articles/canva-card-4.webp" width="800" height="570" alt="캔바로 많이 만드는 것. 인스타 캐러셀과 카드뉴스, 유튜브 썸네일, 발표 자료와 PPT, 상세페이지 이미지를 만들 때 특히 편해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/canva-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/canva-card-4.webp" width="800" height="570"><img src="/images/articles/canva-card-4-m.webp" width="600" height="656" alt="캔바로 많이 만드는 것. 인스타 캐러셀과 카드뉴스, 유튜브 썸네일, 발표 자료와 PPT, 상세페이지 이미지를 만들 때 특히 편해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>같은 틀을 반복해서 쓰는 디자인일수록 시간이 줄어요.</figcaption>
 </figure>
 

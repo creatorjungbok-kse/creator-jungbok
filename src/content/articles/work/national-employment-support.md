@@ -197,7 +197,7 @@ localSources:
 ## 국민취업지원제도 1유형 2유형 차이
 
 <figure class="shot">
-  <a href="/images/articles/national-employment-support-card-1.webp" class="shot__zoom"><img src="/images/articles/national-employment-support-card-1.webp" width="800" height="566" alt="국민취업지원제도 유형 비교. 1유형은 구직촉진수당을 받아요. 요건심사형은 가구·본인 소득이 각각 기준 중위소득 60% 이하, 재산 4억원 이하(청년은 5억원 이하), 신청 전 2년 안에 100일 또는 800시간 이상 취업 경험이 있어야 해요. 취업 경험이 부족하면 예산 범위에서 뽑는 선발형이 있고, 청년 선발형은 가구 소득 중위소득 120% 이하, 재산 5억원 이하예요. 2유형은 취업활동비용을 받아요. 청년은 소득과 관계없이, 35세부터 69세까지 중장년은 가구 소득 중위소득 100% 이하, 특정계층은 소득을 보지 않거나 완화해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-employment-support-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-employment-support-card-1.webp" width="800" height="566"><img src="/images/articles/national-employment-support-card-1-m.webp" width="600" height="1220" alt="국민취업지원제도 유형 비교. 1유형은 구직촉진수당을 받아요. 요건심사형은 가구·본인 소득이 각각 기준 중위소득 60% 이하, 재산 4억원 이하(청년은 5억원 이하), 신청 전 2년 안에 100일 또는 800시간 이상 취업 경험이 있어야 해요. 취업 경험이 부족하면 예산 범위에서 뽑는 선발형이 있고, 청년 선발형은 가구 소득 중위소득 120% 이하, 재산 5억원 이하예요. 2유형은 취업활동비용을 받아요. 청년은 소득과 관계없이, 35세부터 69세까지 중장년은 가구 소득 중위소득 100% 이하, 특정계층은 소득을 보지 않거나 완화해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>1유형은 구직촉진수당, 2유형은 취업활동비용을 받아요.</figcaption>
 </figure>
 
@@ -237,7 +237,7 @@ localSources:
 ## 국민취업지원제도 수당
 
 <figure class="shot">
-  <a href="/images/articles/national-employment-support-card-2.webp" class="shot__zoom"><img src="/images/articles/national-employment-support-card-2.webp" width="800" height="419" alt="국민취업지원제도로 받는 돈 세 가지. 1유형 구직촉진수당은 월 60만원씩 6개월이고 부양가족 1명당 월 10만원, 최대 월 40만원을 더 받아요. 2유형 취업활동비용은 2026년 최대 35만원이에요. 취업성공수당은 최대 150만원으로 취업 후 6개월 계속 근무하면 50만원, 그 뒤 6개월 더 근무하면 100만원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-employment-support-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-employment-support-card-2.webp" width="800" height="419"><img src="/images/articles/national-employment-support-card-2-m.webp" width="600" height="754" alt="국민취업지원제도로 받는 돈 세 가지. 1유형 구직촉진수당은 월 60만원씩 6개월이고 부양가족 1명당 월 10만원, 최대 월 40만원을 더 받아요. 2유형 취업활동비용은 2026년 최대 35만원이에요. 취업성공수당은 최대 150만원으로 취업 후 6개월 계속 근무하면 50만원, 그 뒤 6개월 더 근무하면 100만원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>구직촉진수당, 취업활동비용, 취업성공수당을 한눈에 정리했어요.</figcaption>
 </figure>
 
@@ -304,7 +304,7 @@ localSources:
 ## 국민취업지원제도 신청 방법
 
 <figure class="shot">
-  <a href="/images/articles/national-employment-support-card-3.webp" class="shot__zoom"><img src="/images/articles/national-employment-support-card-3.webp" width="800" height="913" alt="국민취업지원제도 신청 순서. 1단계 고용24에서 사전진단으로 대상인지 확인하고 구직 등록 후 안내 동영상 시청, 2단계 고용24 온라인 또는 거주지 관할 고용센터에서 참여 신청, 3단계 심사 후 보통 1개월 안에 결과 안내, 4단계 취업활동계획을 세우고 지급 신청을 하면 14일 안에 첫 수당 지급, 5단계 기본 1년 동안 활동하고 최대 6개월 연장될 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-employment-support-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-employment-support-card-3.webp" width="800" height="913"><img src="/images/articles/national-employment-support-card-3-m.webp" width="600" height="1230" alt="국민취업지원제도 신청 순서. 1단계 고용24에서 사전진단으로 대상인지 확인하고 구직 등록 후 안내 동영상 시청, 2단계 고용24 온라인 또는 거주지 관할 고용센터에서 참여 신청, 3단계 심사 후 보통 1개월 안에 결과 안내, 4단계 취업활동계획을 세우고 지급 신청을 하면 14일 안에 첫 수당 지급, 5단계 기본 1년 동안 활동하고 최대 6개월 연장될 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>사전진단부터 활동까지, 신청 흐름을 순서대로 보여 줘요.</figcaption>
 </figure>
 
@@ -340,7 +340,7 @@ localSources:
 ## 국민취업지원제도 재신청
 
 <figure class="shot">
-  <a href="/images/articles/national-employment-support-card-4.webp" class="shot__zoom"><img src="/images/articles/national-employment-support-card-4.webp" width="800" height="601" alt="국민취업지원제도 재신청 시기. 기간 만료나 중도 포기 등으로 끝났다면 종료일부터 3년 뒤, 취업·창업·직접일자리 후 6개월 미만 근무했다면 2년 뒤, 6개월 이상 1년 미만 근무했다면 1년 6개월 뒤, 1년 이상 근무했다면 1년 뒤, 부정수급으로 지급이 취소됐다면 5년 뒤에 다시 신청할 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-employment-support-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-employment-support-card-4.webp" width="800" height="601"><img src="/images/articles/national-employment-support-card-4-m.webp" width="600" height="1121" alt="국민취업지원제도 재신청 시기. 기간 만료나 중도 포기 등으로 끝났다면 종료일부터 3년 뒤, 취업·창업·직접일자리 후 6개월 미만 근무했다면 2년 뒤, 6개월 이상 1년 미만 근무했다면 1년 6개월 뒤, 1년 이상 근무했다면 1년 뒤, 부정수급으로 지급이 취소됐다면 5년 뒤에 다시 신청할 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>취업해서 오래 일할수록 다시 신청하는 시기가 빨라져요.</figcaption>
 </figure>
 

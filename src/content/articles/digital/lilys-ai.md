@@ -123,7 +123,7 @@ localSources:
 ## 릴리스AI 유튜브 요약 무료로 하는 법
 
 <figure class="shot">
-  <a href="/images/articles/lilys-ai-card-1.webp" class="shot__zoom"><img src="/images/articles/lilys-ai-card-1.webp" width="800" height="774" alt="릴리스AI로 유튜브 요약하는 법. 1 유튜브 영상 링크를 복사해요. 2 새로 추가하기를 누르고 유튜브를 골라요. 3 링크를 붙여 넣어요. 한 번에 10개까지 돼요. 4 왼쪽 영상과 스크립트, 오른쪽 요약을 확인해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/lilys-ai-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/lilys-ai-card-1.webp" width="800" height="774"><img src="/images/articles/lilys-ai-card-1-m.webp" width="600" height="939" alt="릴리스AI로 유튜브 요약하는 법. 1 유튜브 영상 링크를 복사해요. 2 새로 추가하기를 누르고 유튜브를 골라요. 3 링크를 붙여 넣어요. 한 번에 10개까지 돼요. 4 왼쪽 영상과 스크립트, 오른쪽 요약을 확인해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>3시간 넘는 영상은 유료 기능이에요.</figcaption>
 </figure>
 
@@ -143,7 +143,7 @@ localSources:
 ## 릴리스AI 무료 크레딧
 
 <figure class="shot">
-  <a href="/images/articles/lilys-ai-card-2.webp" class="shot__zoom"><img src="/images/articles/lilys-ai-card-2.webp" width="800" height="419" alt="릴리스AI 무료 크레딧. 가입하면 500크레딧을 한 번 주고, 매일 출석하면 100크레딧씩 최대 500까지 쌓여요. 무료 플랜에서 유튜브 30분 영상 노트는 20에서 40크레딧 정도 들어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/lilys-ai-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/lilys-ai-card-2.webp" width="800" height="419"><img src="/images/articles/lilys-ai-card-2-m.webp" width="600" height="693" alt="릴리스AI 무료 크레딧. 가입하면 500크레딧을 한 번 주고, 매일 출석하면 100크레딧씩 최대 500까지 쌓여요. 무료 플랜에서 유튜브 30분 영상 노트는 20에서 40크레딧 정도 들어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>쓰는 크레딧은 영상과 기능에 따라 달라요.</figcaption>
 </figure>
 
@@ -156,7 +156,7 @@ localSources:
 ## 릴리스AI 요금제 가격
 
 <figure class="shot">
-  <a href="/images/articles/lilys-ai-card-3.webp" class="shot__zoom"><img src="/images/articles/lilys-ai-card-3.webp" width="800" height="455" alt="릴리스AI 요금제 가격. 월간 결제 기준 스타터는 월 5,000크레딧에 9,900원, 베이직은 월 15,000크레딧에 19,900원, 프로는 월 60,000크레딧에 63,900원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/lilys-ai-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/lilys-ai-card-3.webp" width="800" height="455"><img src="/images/articles/lilys-ai-card-3-m.webp" width="600" height="693" alt="릴리스AI 요금제 가격. 월간 결제 기준 스타터는 월 5,000크레딧에 9,900원, 베이직은 월 15,000크레딧에 19,900원, 프로는 월 60,000크레딧에 63,900원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>연간 결제는 20% 할인돼요.</figcaption>
 </figure>
 
@@ -171,7 +171,7 @@ localSources:
 ## 릴리스AI 환불 방법
 
 <figure class="shot">
-  <a href="/images/articles/lilys-ai-card-4.webp" class="shot__zoom"><img src="/images/articles/lilys-ai-card-4.webp" width="800" height="433" alt="릴리스AI 환불 조건. 결제 후 7일 안이고 유료 기능을 쓰지 않았으면 전액 환불돼요. 7일이 지났거나 연간 결제를 중간에 해지하면 환불이 안 돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/lilys-ai-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/lilys-ai-card-4.webp" width="800" height="433"><img src="/images/articles/lilys-ai-card-4-m.webp" width="600" height="737" alt="릴리스AI 환불 조건. 결제 후 7일 안이고 유료 기능을 쓰지 않았으면 전액 환불돼요. 7일이 지났거나 연간 결제를 중간에 해지하면 환불이 안 돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>아이폰에서 결제했다면 애플에 요청해요.</figcaption>
 </figure>
 

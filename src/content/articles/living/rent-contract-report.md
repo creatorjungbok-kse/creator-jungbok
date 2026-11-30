@@ -146,7 +146,7 @@ localSources:
 </figure>
 
 <figure class="shot">
-  <a href="/images/articles/rent-contract-report-card-1.webp" class="shot__zoom"><img src="/images/articles/rent-contract-report-card-1.webp" width="800" height="517" alt="주택 임대차 신고 대상. 보증금 6천만원 초과 또는 월세 30만원 초과 계약이면서 수도권 전역(경기도의 군 포함), 광역시·세종시·제주도, 그 밖의 도는 시 지역이면 신고해야 해요. 보증금 5천만원에 월세 25만원처럼 둘 다 기준 아래인 계약, 지방 도의 군 지역, 금액 변동 없이 기간만 늘린 갱신은 신고하지 않아도 돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/rent-contract-report-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/rent-contract-report-card-1.webp" width="800" height="517"><img src="/images/articles/rent-contract-report-card-1-m.webp" width="600" height="907" alt="주택 임대차 신고 대상. 보증금 6천만원 초과 또는 월세 30만원 초과 계약이면서 수도권 전역(경기도의 군 포함), 광역시·세종시·제주도, 그 밖의 도는 시 지역이면 신고해야 해요. 보증금 5천만원에 월세 25만원처럼 둘 다 기준 아래인 계약, 지방 도의 군 지역, 금액 변동 없이 기간만 늘린 갱신은 신고하지 않아도 돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>보증금과 월세 중 하나만 기준을 넘어도 대상이에요.</figcaption>
 </figure>
 
@@ -187,7 +187,7 @@ localSources:
 ### 전월세 신고 인터넷 모바일 방법
 
 <figure class="shot">
-  <a href="/images/articles/rent-contract-report-card-2.webp" class="shot__zoom"><img src="/images/articles/rent-contract-report-card-2.webp" width="800" height="362" alt="전월세 신고 인터넷 방법 4단계. 1단계 부동산거래관리시스템에 간편인증, 공동인증서, 정부 통합로그인 중 하나로 로그인, 2단계 첫 화면의 주택 임대차 계약신고 누르기, 3단계 주소, 보증금·월세, 계약 기간, 계약일 등 계약 내용 입력, 4단계 임대차계약서를 첨부해 제출하면 한쪽만 신고해도 되고 확정일자도 자동으로 부여돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/rent-contract-report-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/rent-contract-report-card-2.webp" width="800" height="362"><img src="/images/articles/rent-contract-report-card-2-m.webp" width="600" height="878" alt="전월세 신고 인터넷 방법 4단계. 1단계 부동산거래관리시스템에 간편인증, 공동인증서, 정부 통합로그인 중 하나로 로그인, 2단계 첫 화면의 주택 임대차 계약신고 누르기, 3단계 주소, 보증금·월세, 계약 기간, 계약일 등 계약 내용 입력, 4단계 임대차계약서를 첨부해 제출하면 한쪽만 신고해도 되고 확정일자도 자동으로 부여돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>휴대폰 브라우저로도 같은 순서로 하면 돼요.</figcaption>
 </figure>
 
@@ -221,7 +221,7 @@ localSources:
 ### 전월세 신고 확정일자
 
 <figure class="shot">
-  <a href="/images/articles/rent-contract-report-card-3.webp" class="shot__zoom"><img src="/images/articles/rent-contract-report-card-3.webp" width="800" height="528" alt="전월세 신고와 확정일자. 전입신고 때 계약서를 함께 내면 신고한 것으로 보고 확정일자도 부여된 것으로 봐요. 부동산거래관리시스템에서 계약서를 첨부해 신고하면 신고 완료이고 확정일자도 부여된 것으로 봐요. 계약서나 임대차 신고서 없이 전입신고만 하면 둘 다 안 돼요. 신고 대상이 아닌 계약은 신고는 필요 없지만 확정일자는 따로 받아야 해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/rent-contract-report-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/rent-contract-report-card-3.webp" width="800" height="528"><img src="/images/articles/rent-contract-report-card-3-m.webp" width="600" height="942" alt="전월세 신고와 확정일자. 전입신고 때 계약서를 함께 내면 신고한 것으로 보고 확정일자도 부여된 것으로 봐요. 부동산거래관리시스템에서 계약서를 첨부해 신고하면 신고 완료이고 확정일자도 부여된 것으로 봐요. 계약서나 임대차 신고서 없이 전입신고만 하면 둘 다 안 돼요. 신고 대상이 아닌 계약은 신고는 필요 없지만 확정일자는 따로 받아야 해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>신고 대상이 아닌 계약도 확정일자는 꼭 챙기세요.</figcaption>
 </figure>
 
@@ -238,7 +238,7 @@ localSources:
 ## 전월세 신고 과태료
 
 <figure class="shot">
-  <a href="/images/articles/rent-contract-report-card-4.webp" class="shot__zoom"><img src="/images/articles/rent-contract-report-card-4.webp" width="800" height="565" alt="계약금액 1억원 이상 3억원 미만일 때 전월세 신고 과태료 기준 금액. 3개월 이하 늦으면 3만원, 3개월 초과 6개월 이하 8만원, 6개월 초과 1년 이하 10만원, 1년 초과 2년 이하 13만원, 2년 초과 또는 공동신고 거부는 15만원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/rent-contract-report-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/rent-contract-report-card-4.webp" width="800" height="565"><img src="/images/articles/rent-contract-report-card-4-m.webp" width="600" height="878" alt="계약금액 1억원 이상 3억원 미만일 때 전월세 신고 과태료 기준 금액. 3개월 이하 늦으면 3만원, 3개월 초과 6개월 이하 8만원, 6개월 초과 1년 이하 10만원, 1년 초과 2년 이하 13만원, 2년 초과 또는 공동신고 거부는 15만원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>늦은 걸 알았다면 그날 바로 신고하는 게 가장 싸요.</figcaption>
 </figure>
 

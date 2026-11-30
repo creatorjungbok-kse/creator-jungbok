@@ -110,7 +110,7 @@ localSources:
 ## 알뜰폰 요금제 비교 순서
 
 <figure class="shot">
-  <a href="/images/articles/mvno-plan-comparison-card-1.webp" class="shot__zoom"><img src="/images/articles/mvno-plan-comparison-card-1.webp" width="800" height="913" alt="알뜰폰허브 기준 알뜰폰 요금제 비교 순서. 1 통신사 앱이나 청구서에서 최근 데이터와 통화 사용량을 확인해요. 2 알뜰폰허브 맞춤형 요금제로 사용자, 속도, 데이터를 골라 걸러요. 3 카드에서 지금 할인 요금과 N개월 이후 요금 두 가격을 봐요. 4 상세 화면에서 할인 기간, 소진 후 속도, 유심 비용을 확인해요. 5 계산기에 넣어 12개월과 24개월 총액을 비교해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/mvno-plan-comparison-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/mvno-plan-comparison-card-1.webp" width="800" height="913"><img src="/images/articles/mvno-plan-comparison-card-1-m.webp" width="600" height="1173" alt="알뜰폰허브 기준 알뜰폰 요금제 비교 순서. 1 통신사 앱이나 청구서에서 최근 데이터와 통화 사용량을 확인해요. 2 알뜰폰허브 맞춤형 요금제로 사용자, 속도, 데이터를 골라 걸러요. 3 카드에서 지금 할인 요금과 N개월 이후 요금 두 가격을 봐요. 4 상세 화면에서 할인 기간, 소진 후 속도, 유심 비용을 확인해요. 5 계산기에 넣어 12개월과 24개월 총액을 비교해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>내 사용량부터 확인하고 총비용으로 비교해요.</figcaption>
 </figure>
 
@@ -119,7 +119,7 @@ localSources:
 ### 통신사 최저 요금제와 알뜰폰 비교
 
 <figure class="shot">
-  <a href="/images/articles/mvno-plan-comparison-card-2.webp" class="shot__zoom"><img src="/images/articles/mvno-plan-comparison-card-2.webp" width="800" height="536" alt="통신사 최저 요금제와 알뜰폰 비교 예시. LG유플러스 데이터플랜300MB는 월 28,000원(약정 할인 시 21,000원)에 데이터 300MB, 다 쓰면 최대 400Kbps, 통화 125분, 문자 150건이에요(2026년 10월 28일 확인). 알뜰폰 예시(KT망)는 6개월간 월 2,500원, 이후 월 23,100원이고 데이터 7GB, 다 쓰면 최대 1Mbps이며 통화·문자는 요금제마다 달라 상세 화면에서 확인해요(2026년 10월 25일 확인). 특정 요금제 추천이 아닌 예시예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/mvno-plan-comparison-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/mvno-plan-comparison-card-2.webp" width="800" height="536"><img src="/images/articles/mvno-plan-comparison-card-2-m.webp" width="600" height="1170" alt="통신사 최저 요금제와 알뜰폰 비교 예시. LG유플러스 데이터플랜300MB는 월 28,000원(약정 할인 시 21,000원)에 데이터 300MB, 다 쓰면 최대 400Kbps, 통화 125분, 문자 150건이에요(2026년 10월 28일 확인). 알뜰폰 예시(KT망)는 6개월간 월 2,500원, 이후 월 23,100원이고 데이터 7GB, 다 쓰면 최대 1Mbps이며 통화·문자는 요금제마다 달라 상세 화면에서 확인해요(2026년 10월 25일 확인). 특정 요금제 추천이 아닌 예시예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>통신사 최저 요금제와 알뜰폰 예시를 나란히 놓고 봤어요.</figcaption>
 </figure>
 
@@ -183,7 +183,7 @@ localSources:
 ## 알뜰폰 요금제 계산기에 넣을 숫자
 
 <figure class="shot">
-  <a href="/images/articles/mvno-plan-comparison-card-3.webp" class="shot__zoom"><img src="/images/articles/mvno-plan-comparison-card-3.webp" width="800" height="570" alt="알뜰폰 요금 계산기에 넣을 숫자 4가지. 지금 가입하면 내는 할인 월요금, 할인이 적용되는 할인 개월 수, 할인기간이 끝난 뒤 내는 할인 종료 후 월요금, 가입할 때 한 번 내는 유심·eSIM 등 1회 비용." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/mvno-plan-comparison-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/mvno-plan-comparison-card-3.webp" width="800" height="570"><img src="/images/articles/mvno-plan-comparison-card-3-m.webp" width="600" height="656" alt="알뜰폰 요금 계산기에 넣을 숫자 4가지. 지금 가입하면 내는 할인 월요금, 할인이 적용되는 할인 개월 수, 할인기간이 끝난 뒤 내는 할인 종료 후 월요금, 가입할 때 한 번 내는 유심·eSIM 등 1회 비용." loading="lazy" decoding="async"></picture></a>
   <figcaption>네 값 모두 요금제 상세 화면에 나와요.</figcaption>
 </figure>
 
@@ -196,7 +196,7 @@ localSources:
 ### 예시 카드 숫자 그대로 계산해 보기
 
 <figure class="shot">
-  <a href="/images/articles/mvno-plan-comparison-card-4.webp" class="shot__zoom"><img src="/images/articles/mvno-plan-comparison-card-4.webp" width="800" height="455" alt="카드 숫자 그대로 계산한 결과. 월 2,500원으로 6개월 할인 뒤 23,100원인 요금제와 할인 없이 계속 월 16,500원인 가상의 요금제를 유심 비용 0원으로 비교했어요. 12개월 총액은 할인 요금제가 153,600원으로 198,000원보다 44,400원 적어요. 24개월 총액은 계속 16,500원 요금제가 396,000원으로 430,800원보다 34,800원 적어요. 할인 요금제의 24개월 월평균은 17,950원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/mvno-plan-comparison-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/mvno-plan-comparison-card-4.webp" width="800" height="455"><img src="/images/articles/mvno-plan-comparison-card-4-m.webp" width="600" height="791" alt="카드 숫자 그대로 계산한 결과. 월 2,500원으로 6개월 할인 뒤 23,100원인 요금제와 할인 없이 계속 월 16,500원인 가상의 요금제를 유심 비용 0원으로 비교했어요. 12개월 총액은 할인 요금제가 153,600원으로 198,000원보다 44,400원 적어요. 24개월 총액은 계속 16,500원 요금제가 396,000원으로 430,800원보다 34,800원 적어요. 할인 요금제의 24개월 월평균은 17,950원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>첫 달 2,500원이어도 2년 쓰면 월평균은 17,950원이에요.</figcaption>
 </figure>
 

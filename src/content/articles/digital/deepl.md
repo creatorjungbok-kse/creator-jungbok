@@ -120,7 +120,7 @@ localSources:
 딥엘은 deepl.com의 번역기 화면에서 바로 무료로 써요. 왼쪽에 문장을 붙여 넣고 번역할 언어를 고르면 오른쪽에 번역이 나와요.
 
 <figure class="shot">
-  <a href="/images/articles/deepl-card-1.webp" class="shot__zoom"><img src="/images/articles/deepl-card-1.webp" width="800" height="496" alt="딥엘 무료와 유료 차이. 무료는 한 달 5만 자, 파일 번역은 월 1개, 파일당 최대 5MB예요. 유료 Individual은 한 달 30만 자, 파일 번역 월 3개, 파일당 최대 30MB예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/deepl-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/deepl-card-1.webp" width="800" height="496"><img src="/images/articles/deepl-card-1-m.webp" width="600" height="946" alt="딥엘 무료와 유료 차이. 무료는 한 달 5만 자, 파일 번역은 월 1개, 파일당 최대 5MB예요. 유료 Individual은 한 달 30만 자, 파일 번역 월 3개, 파일당 최대 30MB예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>유료는 웹페이지 전체 번역도 돼요.</figcaption>
 </figure>
 
@@ -135,7 +135,7 @@ localSources:
 ## 딥엘 번역기 다운로드
 
 <figure class="shot">
-  <a href="/images/articles/deepl-card-2.webp" class="shot__zoom"><img src="/images/articles/deepl-card-2.webp" width="800" height="774" alt="딥엘 번역기 다운로드 방법. 1 deepl.com에서 앱 메뉴를 열어요. 2 윈도우나 맥을 골라요. 3 무료 다운로드한 설치 파일을 실행해요. 4 글자를 고르고 Ctrl+C를 두 번 누르면 바로 번역돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/deepl-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/deepl-card-2.webp" width="800" height="774"><img src="/images/articles/deepl-card-2-m.webp" width="600" height="878" alt="딥엘 번역기 다운로드 방법. 1 deepl.com에서 앱 메뉴를 열어요. 2 윈도우나 맥을 골라요. 3 무료 다운로드한 설치 파일을 실행해요. 4 글자를 고르고 Ctrl+C를 두 번 누르면 바로 번역돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>맥은 macOS 14 이상에서 써요.</figcaption>
 </figure>
 
@@ -153,7 +153,7 @@ PC 앱의 진짜 장점은 단축키예요. 아무 프로그램에서 글자를 
 ## 딥엘 구독 가격
 
 <figure class="shot">
-  <a href="/images/articles/deepl-card-3.webp" class="shot__zoom"><img src="/images/articles/deepl-card-3.webp" width="800" height="455" alt="딥엘 구독 가격. 한국 기준 월간 결제로 Individual은 월 10.49달러, Team은 1인당 월 34.49달러, Business는 1인당 월 68.99달러예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/deepl-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/deepl-card-3.webp" width="800" height="455"><img src="/images/articles/deepl-card-3-m.webp" width="600" height="693" alt="딥엘 구독 가격. 한국 기준 월간 결제로 Individual은 월 10.49달러, Team은 1인당 월 34.49달러, Business는 1인당 월 68.99달러예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>연간 결제는 16% 할인돼요.</figcaption>
 </figure>
 
@@ -172,7 +172,7 @@ PC 앱의 진짜 장점은 단축키예요. 아무 프로그램에서 글자를 
 ## 딥엘 구독 취소와 환불하는 방법
 
 <figure class="shot">
-  <a href="/images/articles/deepl-card-4.webp" class="shot__zoom"><img src="/images/articles/deepl-card-4.webp" width="800" height="774" alt="딥엘 구독 취소하는 법. 1 딥엘에 로그인해 계정을 열어요. 2 플랜 탭을 눌러요. 3 구독 취소를 눌러요. 4 지금 결제 기간이 끝날 때까지는 Pro 기능을 쓸 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/deepl-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/deepl-card-4.webp" width="800" height="774"><img src="/images/articles/deepl-card-4-m.webp" width="600" height="878" alt="딥엘 구독 취소하는 법. 1 딥엘에 로그인해 계정을 열어요. 2 플랜 탭을 눌러요. 3 구독 취소를 눌러요. 4 지금 결제 기간이 끝날 때까지는 Pro 기능을 쓸 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>30일 무료 체험 중에 취소하면 돈이 안 나가요.</figcaption>
 </figure>
 

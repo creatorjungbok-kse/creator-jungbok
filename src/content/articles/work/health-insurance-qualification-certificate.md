@@ -160,7 +160,7 @@ localSources:
 ## 건강보험 자격득실확인서란
 
 <figure class="shot">
-  <a href="/images/articles/health-insurance-qualification-certificate-card-1.webp" class="shot__zoom"><img src="/images/articles/health-insurance-qualification-certificate-card-1.webp" width="800" height="496" alt="자격득실확인서와 자격확인서 비교. 자격득실확인서는 건강보험 자격을 얻은 날과 잃은 날 이력을 보여 주어 예전 직장 가입 기간이나 퇴사 뒤 자격상실일을 보여 줄 때 써요. 자격확인서는 지금의 건강보험 자격을 보여 주어 현재 가입자인지 피부양자인지 보여 줄 때 써요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/health-insurance-qualification-certificate-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/health-insurance-qualification-certificate-card-1.webp" width="800" height="496"><img src="/images/articles/health-insurance-qualification-certificate-card-1-m.webp" width="600" height="1007" alt="자격득실확인서와 자격확인서 비교. 자격득실확인서는 건강보험 자격을 얻은 날과 잃은 날 이력을 보여 주어 예전 직장 가입 기간이나 퇴사 뒤 자격상실일을 보여 줄 때 써요. 자격확인서는 지금의 건강보험 자격을 보여 주어 현재 가입자인지 피부양자인지 보여 줄 때 써요." loading="lazy" decoding="async"></picture></a>
   <figcaption>이력이 필요하면 자격득실확인서, 지금 상태만 필요하면 자격확인서예요.</figcaption>
 </figure>
 
@@ -179,7 +179,7 @@ localSources:
 ## 건강보험 자격득실확인서 발급 방법
 
 <figure class="shot">
-  <a href="/images/articles/health-insurance-qualification-certificate-card-2.webp" class="shot__zoom"><img src="/images/articles/health-insurance-qualification-certificate-card-2.webp" width="800" height="601" alt="자격득실확인서 발급처별 방법. 정부24는 본인 인증 후 인쇄하거나 전자문서지갑으로 받아요. 공단 홈페이지는 본인 인증 후 인쇄, 팩스, 전자증명서로 받아요. 건강보험25시 앱은 본인 인증 후 팩스나 전자증명서로 받아요. 무인민원발급기는 지문 등으로 본인 확인 후 종이로, 공단 지사는 신분증을 들고 가서 종이로 받아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/health-insurance-qualification-certificate-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/health-insurance-qualification-certificate-card-2.webp" width="800" height="601"><img src="/images/articles/health-insurance-qualification-certificate-card-2-m.webp" width="600" height="1066" alt="자격득실확인서 발급처별 방법. 정부24는 본인 인증 후 인쇄하거나 전자문서지갑으로 받아요. 공단 홈페이지는 본인 인증 후 인쇄, 팩스, 전자증명서로 받아요. 건강보험25시 앱은 본인 인증 후 팩스나 전자증명서로 받아요. 무인민원발급기는 지문 등으로 본인 확인 후 종이로, 공단 지사는 신분증을 들고 가서 종이로 받아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>휴대폰만 있으면 건강보험25시 앱으로 바로 받아요.</figcaption>
 </figure>
 
@@ -199,7 +199,7 @@ localSources:
 ### 정부24 온라인 발급
 
 <figure class="shot">
-  <a href="/images/articles/health-insurance-qualification-certificate-card-3.webp" class="shot__zoom"><img src="/images/articles/health-insurance-qualification-certificate-card-3.webp" width="800" height="774" alt="정부24에서 자격득실확인서를 떼는 4단계. 1 정부24에 간편인증, 공동·금융인증서, 모바일 신분증으로 로그인해요. 2 건강보험 자격득실 확인서를 검색해 발급하기를 눌러요. 3 주민번호 뒷자리 표시 여부와 받는 방법(출력 또는 전자문서지갑)을 골라요. 4 문서출력으로 인쇄하고 파일이 필요하면 전자문서지갑으로 받아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/health-insurance-qualification-certificate-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/health-insurance-qualification-certificate-card-3.webp" width="800" height="774"><img src="/images/articles/health-insurance-qualification-certificate-card-3-m.webp" width="600" height="1023" alt="정부24에서 자격득실확인서를 떼는 4단계. 1 정부24에 간편인증, 공동·금융인증서, 모바일 신분증으로 로그인해요. 2 건강보험 자격득실 확인서를 검색해 발급하기를 눌러요. 3 주민번호 뒷자리 표시 여부와 받는 방법(출력 또는 전자문서지갑)을 골라요. 4 문서출력으로 인쇄하고 파일이 필요하면 전자문서지갑으로 받아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>정부24 출력 화면에서는 PDF 저장이 안 돼요.</figcaption>
 </figure>
 
@@ -224,7 +224,7 @@ localSources:
 ### 건강보험 자격득실확인서 팩스 보내는 법
 
 <figure class="shot">
-  <a href="/images/articles/health-insurance-qualification-certificate-card-4.webp" class="shot__zoom"><img src="/images/articles/health-insurance-qualification-certificate-card-4.webp" width="800" height="362" alt="자격득실확인서 팩스 보내는 법. 1 건강보험25시 앱을 열고 로그인해요. 2 전체메뉴 > 증명서에서 자격득실확인서를 골라요. 3 받는 곳 팩스 번호를 넣고 보내요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/health-insurance-qualification-certificate-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/health-insurance-qualification-certificate-card-4.webp" width="800" height="362"><img src="/images/articles/health-insurance-qualification-certificate-card-4-m.webp" width="600" height="770" alt="자격득실확인서 팩스 보내는 법. 1 건강보험25시 앱을 열고 로그인해요. 2 전체메뉴 ></picture> 증명서에서 자격득실확인서를 골라요. 3 받는 곳 팩스 번호를 넣고 보내요." loading="lazy" decoding="async"></a>
   <figcaption>고객센터 1577-1000 디지털 ARS로도 팩스를 받아요.</figcaption>
 </figure>
 

@@ -183,7 +183,7 @@ localSources:
 ## 부가세 예정신고 대상
 
 <figure class="shot">
-  <a href="/images/articles/vat-preliminary-return-card-1.webp" class="shot__zoom"><img src="/images/articles/vat-preliminary-return-card-1.webp" width="800" height="528" alt="부가세 예정신고 대상 비교. 직전 과세기간 공급가액 1억5천만원 이상인 법인은 예정신고를 해요. 1억5천만원 미만인 소규모 법인과 개인 일반과세자는 원칙적으로 예정신고 대신 예정고지 세액을 내요. 간이과세자는 7월에 예정부과분을 내요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/vat-preliminary-return-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/vat-preliminary-return-card-1.webp" width="800" height="528"><img src="/images/articles/vat-preliminary-return-card-1-m.webp" width="600" height="924" alt="부가세 예정신고 대상 비교. 직전 과세기간 공급가액 1억5천만원 이상인 법인은 예정신고를 해요. 1억5천만원 미만인 소규모 법인과 개인 일반과세자는 원칙적으로 예정신고 대신 예정고지 세액을 내요. 간이과세자는 7월에 예정부과분을 내요." loading="lazy" decoding="async"></picture></a>
   <figcaption>예정신고는 법인이 하고, 개인 일반과세자와 소규모 법인은 보통 예정고지 세액을 내요.</figcaption>
 </figure>
 
@@ -244,7 +244,7 @@ localSources:
 ### 매출이 크게 줄었다면 예정신고 선택
 
 <figure class="shot">
-  <a href="/images/articles/vat-preliminary-return-card-2.webp" class="shot__zoom"><img src="/images/articles/vat-preliminary-return-card-2.webp" width="800" height="570" alt="예정고지 대상이라도 예정신고를 고를 수 있는 경우. 휴업이나 사업 부진 등으로 공급가액이나 납부세액이 직전 과세기간의 3분의 1에 못 미치는 경우와 그 예정신고기간분에 대해 조기환급을 받으려는 경우예요. 예정신고를 하면 받은 예정고지는 없었던 것으로 보고, 기한은 4월 25일과 10월 25일이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/vat-preliminary-return-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/vat-preliminary-return-card-2.webp" width="800" height="570"><img src="/images/articles/vat-preliminary-return-card-2-m.webp" width="600" height="855" alt="예정고지 대상이라도 예정신고를 고를 수 있는 경우. 휴업이나 사업 부진 등으로 공급가액이나 납부세액이 직전 과세기간의 3분의 1에 못 미치는 경우와 그 예정신고기간분에 대해 조기환급을 받으려는 경우예요. 예정신고를 하면 받은 예정고지는 없었던 것으로 보고, 기한은 4월 25일과 10월 25일이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>실적이 3분의 1에 못 미치거나 조기환급을 받으려면 예정신고를 고를 수 있어요.</figcaption>
 </figure>
 
@@ -262,7 +262,7 @@ localSources:
 ## 부가세 예정신고 기간
 
 <figure class="shot">
-  <a href="/images/articles/vat-preliminary-return-card-3.webp" class="shot__zoom"><img src="/images/articles/vat-preliminary-return-card-3.webp" width="800" height="362" alt="부가세 신고기간 1년 일정. 1기 예정은 1월부터 3월분을 4월 25일까지, 1기 확정은 1월부터 6월분을 7월 25일까지, 2기 예정은 7월부터 9월분을 10월 25일까지, 2기 확정은 7월부터 12월분을 다음 해 1월 25일까지 신고해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/vat-preliminary-return-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/vat-preliminary-return-card-3.webp" width="800" height="362"><img src="/images/articles/vat-preliminary-return-card-3-m.webp" width="600" height="878" alt="부가세 신고기간 1년 일정. 1기 예정은 1월부터 3월분을 4월 25일까지, 1기 확정은 1월부터 6월분을 7월 25일까지, 2기 예정은 7월부터 9월분을 10월 25일까지, 2기 확정은 7월부터 12월분을 다음 해 1월 25일까지 신고해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>예정은 4월·10월, 확정은 7월·다음 해 1월이에요.</figcaption>
 </figure>
 
@@ -360,7 +360,7 @@ localSources:
 ## 부가세 예정신고 안하면
 
 <figure class="shot">
-  <a href="/images/articles/vat-preliminary-return-card-4.webp" class="shot__zoom"><img src="/images/articles/vat-preliminary-return-card-4.webp" width="800" height="419" alt="부가세 예정신고를 하지 않았을 때 가산세. 무신고가산세는 일반적으로 납부세액의 20%이고 부정행위는 40%예요. 납부지연가산세는 내지 않은 세액에 하루 0.022%예요. 확정신고 기한까지 그 내용을 신고하면 무신고가산세의 50%를 줄여 줘요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/vat-preliminary-return-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/vat-preliminary-return-card-4.webp" width="800" height="419"><img src="/images/articles/vat-preliminary-return-card-4-m.webp" width="600" height="754" alt="부가세 예정신고를 하지 않았을 때 가산세. 무신고가산세는 일반적으로 납부세액의 20%이고 부정행위는 40%예요. 납부지연가산세는 내지 않은 세액에 하루 0.022%예요. 확정신고 기한까지 그 내용을 신고하면 무신고가산세의 50%를 줄여 줘요." loading="lazy" decoding="async"></picture></a>
   <figcaption>놓쳤더라도 확정신고 기한까지 신고하면 무신고가산세가 절반으로 줄어요.</figcaption>
 </figure>
 

@@ -168,7 +168,7 @@ localSources:
 손해보험협회와 생명보험협회는 금액에 따라 내는 서류를 표준으로 정해 뒀어요. 금액은 **같은 진료 건의 영수증 금액**이 기준이에요.
 
 <figure class="shot">
-  <a href="/images/articles/silson-insurance-claim-card-1.webp" class="shot__zoom"><img src="/images/articles/silson-insurance-claim-card-1.webp" width="800" height="455" alt="실손보험 통원 진료비 금액별 청구 서류. 3만원 이하는 보험금청구서와 병원영수증, 3만원 초과 10만원 이하는 위 서류에 질병분류기호가 적힌 처방전(무료)을 더하고, 10만원 초과는 필요하면 진단서, 통원확인서, 진료확인서, 소견서 등을 더 내요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson-insurance-claim-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson-insurance-claim-card-1.webp" width="800" height="455"><img src="/images/articles/silson-insurance-claim-card-1-m.webp" width="600" height="805" alt="실손보험 통원 진료비 금액별 청구 서류. 3만원 이하는 보험금청구서와 병원영수증, 3만원 초과 10만원 이하는 위 서류에 질병분류기호가 적힌 처방전(무료)을 더하고, 10만원 초과는 필요하면 진단서, 통원확인서, 진료확인서, 소견서 등을 더 내요." loading="lazy" decoding="async"></picture></a>
   <figcaption>보험금청구서와 신분증 사본은 어느 경우든 기본이에요.</figcaption>
 </figure>
 
@@ -206,7 +206,7 @@ localSources:
 - 일부 병원은 **앱이나 홈페이지**에서 영수증과 세부내역서를 내려받게 해 줘요
 
 <figure class="shot">
-  <a href="/images/articles/silson-insurance-claim-card-2.webp" class="shot__zoom"><img src="/images/articles/silson-insurance-claim-card-2.webp" width="800" height="419" alt="실손보험 청구 서류 발급비. 보건복지부 기준에 따라 일반진단서는 2만원, 입퇴원확인서·통원확인서·진료확인서는 3천원까지 받을 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson-insurance-claim-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson-insurance-claim-card-2.webp" width="800" height="419"><img src="/images/articles/silson-insurance-claim-card-2-m.webp" width="600" height="537" alt="실손보험 청구 서류 발급비. 보건복지부 기준에 따라 일반진단서는 2만원, 입퇴원확인서·통원확인서·진료확인서는 3천원까지 받을 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>병원은 발급비를 잘 보이는 곳에 게시해야 해요.</figcaption>
 </figure>
 
@@ -231,7 +231,7 @@ localSources:
 - 2단계는 2025년 10월 25일부터 동네 의원과 약국까지 넓혔어요
 
 <figure class="shot">
-  <a href="/images/articles/silson-insurance-claim-card-3.webp" class="shot__zoom"><img src="/images/articles/silson-insurance-claim-card-3.webp" width="800" height="362" alt="실손24로 청구하는 순서. 본인인증을 하고(회원가입 없이도 가능), 보험 계약과 병원, 진료일을 고른 뒤 전송하면 영수증·세부내역서·처방전이 전자로 보험사에 넘어가요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson-insurance-claim-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson-insurance-claim-card-3.webp" width="800" height="362"><img src="/images/articles/silson-insurance-claim-card-3-m.webp" width="600" height="709" alt="실손24로 청구하는 순서. 본인인증을 하고(회원가입 없이도 가능), 보험 계약과 병원, 진료일을 고른 뒤 전송하면 영수증·세부내역서·처방전이 전자로 보험사에 넘어가요." loading="lazy" decoding="async"></picture></a>
   <figcaption>병원·약국이 참여했을 때만 서류 없이 청구돼요.</figcaption>
 </figure>
 
@@ -260,7 +260,7 @@ localSources:
 다만 통원 1회마다 **공제금액**을 빼고 줘요. 진료비가 공제금액보다 적으면 받는 돈이 없어요.
 
 <figure class="shot">
-  <a href="/images/articles/silson-insurance-claim-card-4.webp" class="shot__zoom"><img src="/images/articles/silson-insurance-claim-card-4.webp" width="800" height="526" alt="실손보험 세대별 통원 1회 공제금액. 3세대(2017년 4월부터 판매)는 최소 1만원에서 2만원, 처방조제 8천원이에요. 4세대(2021년 7월부터 판매)는 급여 최소 1만원(의원·병원), 최소 2만원(상급·종합병원), 비급여 최소 3만원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson-insurance-claim-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson-insurance-claim-card-4.webp" width="800" height="526"><img src="/images/articles/silson-insurance-claim-card-4-m.webp" width="600" height="882" alt="실손보험 세대별 통원 1회 공제금액. 3세대(2017년 4월부터 판매)는 최소 1만원에서 2만원, 처방조제 8천원이에요. 4세대(2021년 7월부터 판매)는 급여 최소 1만원(의원·병원), 최소 2만원(상급·종합병원), 비급여 최소 3만원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>진료비가 공제금액보다 적으면 받는 돈이 없어요.</figcaption>
 </figure>
 

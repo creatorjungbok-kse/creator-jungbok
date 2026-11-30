@@ -103,7 +103,7 @@ AI 영상 퀄리티가 확 올라갔다는 말과 함께 요즘 시댄스가 자
 ### 시댄스 버전별 길이와 화질
 
 <figure class="shot">
-  <a href="/images/articles/seedance-card-1.webp" class="shot__zoom"><img src="/images/articles/seedance-card-1.webp" width="800" height="455" alt="시댄스 버전별 차이. 시댄스 2.0은 480p에서 4K, 4초에서 15초, 2.0 패스트와 미니는 480p에서 720p, 4초에서 15초, 시댄스 2.5는 1080p까지 4초에서 30초예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/seedance-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/seedance-card-1.webp" width="800" height="455"><img src="/images/articles/seedance-card-1-m.webp" width="600" height="693" alt="시댄스 버전별 차이. 시댄스 2.0은 480p에서 4K, 4초에서 15초, 2.0 패스트와 미니는 480p에서 720p, 4초에서 15초, 시댄스 2.5는 1080p까지 4초에서 30초예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>시댄스 2.5는 힉스필드 플러스 이상에서 쓸 수 있어요.</figcaption>
 </figure>
 
@@ -116,7 +116,7 @@ AI 영상 퀄리티가 확 올라갔다는 말과 함께 요즘 시댄스가 자
 ### 시댄스 2.0 참고 자료 넣기
 
 <figure class="shot">
-  <a href="/images/articles/seedance-card-2.webp" class="shot__zoom"><img src="/images/articles/seedance-card-2.webp" width="800" height="419" alt="시댄스 2.0 참고 자료. 한 번에 이미지는 9장, 영상은 3개, 오디오는 3개까지 넣을 수 있고 영상과 오디오는 각각 15초까지예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/seedance-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/seedance-card-2.webp" width="800" height="419"><img src="/images/articles/seedance-card-2-m.webp" width="600" height="693" alt="시댄스 2.0 참고 자료. 한 번에 이미지는 9장, 영상은 3개, 오디오는 3개까지 넣을 수 있고 영상과 오디오는 각각 15초까지예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>소리와 입모양 맞춤도 한 번에 만들어져요.</figcaption>
 </figure>
 
@@ -125,7 +125,7 @@ AI 영상 퀄리티가 확 올라갔다는 말과 함께 요즘 시댄스가 자
 ## 시댄스 힉스필드에서 쓰는 법
 
 <figure class="shot">
-  <a href="/images/articles/seedance-card-3.webp" class="shot__zoom"><img src="/images/articles/seedance-card-3.webp" width="800" height="774" alt="힉스필드에서 시댄스 쓰는 법. 1 Video 메뉴에서 시댄스를 골라요. 2 이미지 1장과 짧은 프롬프트로 720p부터 만들어요. 3 영상을 끝까지 보고 한 번에 하나씩만 고쳐요. 4 마음에 들면 같은 프롬프트로 1080p나 4K로 올려요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/seedance-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/seedance-card-3.webp" width="800" height="774"><img src="/images/articles/seedance-card-3-m.webp" width="600" height="989" alt="힉스필드에서 시댄스 쓰는 법. 1 Video 메뉴에서 시댄스를 골라요. 2 이미지 1장과 짧은 프롬프트로 720p부터 만들어요. 3 영상을 끝까지 보고 한 번에 하나씩만 고쳐요. 4 마음에 들면 같은 프롬프트로 1080p나 4K로 올려요." loading="lazy" decoding="async"></picture></a>
   <figcaption>생성 버튼에 이번에 쓸 크레딧이 표시돼요.</figcaption>
 </figure>
 
@@ -139,7 +139,7 @@ AI 영상 퀄리티가 확 올라갔다는 말과 함께 요즘 시댄스가 자
 ## 시댄스 퀄리티 높이는 프롬프트 순서
 
 <figure class="shot">
-  <a href="/images/articles/seedance-card-4.webp" class="shot__zoom"><img src="/images/articles/seedance-card-4.webp" width="800" height="570" alt="시댄스 프롬프트 순서. 주인공과 행동, 배경과 조명, 카메라 움직임, 분위기 순서로 쓰면 원하는 영상이 더 잘 나와요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/seedance-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/seedance-card-4.webp" width="800" height="570"><img src="/images/articles/seedance-card-4-m.webp" width="600" height="656" alt="시댄스 프롬프트 순서. 주인공과 행동, 배경과 조명, 카메라 움직임, 분위기 순서로 쓰면 원하는 영상이 더 잘 나와요." loading="lazy" decoding="async"></picture></a>
   <figcaption>이 순서만 지켜도 다시 뽑는 횟수가 줄어요.</figcaption>
 </figure>
 

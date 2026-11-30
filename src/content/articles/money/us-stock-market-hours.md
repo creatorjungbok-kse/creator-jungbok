@@ -121,7 +121,7 @@ localSources:
 ## 미장 개장시간 한국시간 기준
 
 <figure class="shot">
-  <a href="/images/articles/us-stock-market-hours-card-1.webp" class="shot__zoom"><img src="/images/articles/us-stock-market-hours-card-1.webp" width="800" height="419" alt="미장 정규장 한국시간. 2026년 11월 2일 장부터 썸머타임이 아니어서 정규장은 한국시간 밤 23:30에 열려 다음 날 새벽 06:00에 닫혀요. 썸머타임 기간에는 1시간 빨라져 22:30에 열려요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/us-stock-market-hours-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/us-stock-market-hours-card-1.webp" width="800" height="419"><img src="/images/articles/us-stock-market-hours-card-1-m.webp" width="600" height="693" alt="미장 정규장 한국시간. 2026년 11월 2일 장부터 썸머타임이 아니어서 정규장은 한국시간 밤 23:30에 열려 다음 날 새벽 06:00에 닫혀요. 썸머타임 기간에는 1시간 빨라져 22:30에 열려요." loading="lazy" decoding="async"></picture></a>
   <figcaption>썸머타임이 11월 1일에 끝나서 10월보다 1시간 늦어졌어요.</figcaption>
 </figure>
 
@@ -175,7 +175,7 @@ localSources:
 ### 미장 개장시간 주말과 일요일
 
 <figure class="shot">
-  <a href="/images/articles/us-stock-market-hours-card-3.webp" class="shot__zoom"><img src="/images/articles/us-stock-market-hours-card-3.webp" width="800" height="433" alt="미장 주말과 일요일(한국시간). 토요일 새벽은 미국 금요일 장이라 열려요(새벽 6시 마감). 월요일 밤은 미국 월요일 장이라 열려요. 토요일 밤과 일요일 밤은 미국 토요일, 일요일이라 쉬어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/us-stock-market-hours-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/us-stock-market-hours-card-3.webp" width="800" height="433"><img src="/images/articles/us-stock-market-hours-card-3-m.webp" width="600" height="737" alt="미장 주말과 일요일(한국시간). 토요일 새벽은 미국 금요일 장이라 열려요(새벽 6시 마감). 월요일 밤은 미국 월요일 장이라 열려요. 토요일 밤과 일요일 밤은 미국 토요일, 일요일이라 쉬어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>한국 토요일 오전 10시부터 월요일 낮 주간거래 전까지는 거래가 안 돼요.</figcaption>
 </figure>
 
@@ -186,7 +186,7 @@ localSources:
 ## 미장 프리장 시간과 애프터장 시간
 
 <figure class="shot">
-  <a href="/images/articles/us-stock-market-hours-card-2.webp" class="shot__zoom"><img src="/images/articles/us-stock-market-hours-card-2.webp" width="800" height="362" alt="미장 하루 거래 흐름(한국시간, 썸머타임 아닐 때). 프리장은 18:00부터 23:30까지, 정규장은 23:30부터 다음 날 06:00까지, 애프터장은 06:00부터 10:00까지예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/us-stock-market-hours-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/us-stock-market-hours-card-2.webp" width="800" height="362"><img src="/images/articles/us-stock-market-hours-card-2-m.webp" width="600" height="878" alt="미장 하루 거래 흐름(한국시간, 썸머타임 아닐 때). 프리장은 18:00부터 23:30까지, 정규장은 23:30부터 다음 날 06:00까지, 애프터장은 06:00부터 10:00까지예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>프리장은 저녁 6시, 애프터장은 오전 10시에 끝나요.</figcaption>
 </figure>
 

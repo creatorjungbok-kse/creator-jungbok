@@ -141,7 +141,7 @@ localSources:
 ### 사업주가 더 내는 부분
 
 <figure class="shot">
-  <a href="/images/articles/social-insurance-calculator-card-3.webp" class="shot__zoom"><img src="/images/articles/social-insurance-calculator-card-3.webp" width="800" height="509" alt="사업주만 내는 고용보험 고용안정·직업능력개발 보험료율. 상시근로자 150명 미만은 0.25%, 150명 이상 우선지원대상기업은 0.45%, 150명 이상 1,000명 미만은 0.65%, 1,000명 이상과 국가·지방자치단체는 0.85%예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/social-insurance-calculator-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/social-insurance-calculator-card-3.webp" width="800" height="509"><img src="/images/articles/social-insurance-calculator-card-3-m.webp" width="600" height="759" alt="사업주만 내는 고용보험 고용안정·직업능력개발 보험료율. 상시근로자 150명 미만은 0.25%, 150명 이상 우선지원대상기업은 0.45%, 150명 이상 1,000명 미만은 0.65%, 1,000명 이상과 국가·지방자치단체는 0.85%예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>우선지원기업과 1,000명 미만은 150명 이상 회사 기준이에요.</figcaption>
 </figure>
 
@@ -164,7 +164,7 @@ localSources:
 ### 월 300만원일 때 공제 내역
 
 <figure class="shot">
-  <a href="/images/articles/social-insurance-calculator-card-1.webp" class="shot__zoom"><img src="/images/articles/social-insurance-calculator-card-1.webp" width="800" height="601" alt="2026년 7월 이후 150명 미만 회사 기준으로 월 보수 300만원인 근로자의 4대보험 공제 내역. 국민연금 4.75%는 142,500원, 건강보험 3.595%는 107,850원, 장기요양 건강보험료의 13.14%는 14,170원, 고용보험 0.9%는 27,000원이고, 근로자 공제 합계는 10원 미만을 버린 291,520원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/social-insurance-calculator-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/social-insurance-calculator-card-1.webp" width="800" height="601"><img src="/images/articles/social-insurance-calculator-card-1-m.webp" width="600" height="1066" alt="2026년 7월 이후 150명 미만 회사 기준으로 월 보수 300만원인 근로자의 4대보험 공제 내역. 국민연금 4.75%는 142,500원, 건강보험 3.595%는 107,850원, 장기요양 건강보험료의 13.14%는 14,170원, 고용보험 0.9%는 27,000원이고, 근로자 공제 합계는 10원 미만을 버린 291,520원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>월 300만원이면 네 가지를 합쳐 291,520원이 공제돼요.</figcaption>
 </figure>
 
@@ -173,7 +173,7 @@ localSources:
 ### 시급으로 4대보험 계산하는 법
 
 <figure class="shot">
-  <a href="/images/articles/social-insurance-calculator-card-2.webp" class="shot__zoom"><img src="/images/articles/social-insurance-calculator-card-2.webp" width="800" height="391" alt="시급으로 4대보험 계산하기. 2026년 최저시급 10,320원에 한 달 209시간을 곱하면 월 환산 2,156,880원이에요. 이 금액을 계산기에 넣으면 근로자 4대보험 공제 예상액은 209,530원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/social-insurance-calculator-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/social-insurance-calculator-card-2.webp" width="800" height="391"><img src="/images/articles/social-insurance-calculator-card-2-m.webp" width="600" height="816" alt="시급으로 4대보험 계산하기. 2026년 최저시급 10,320원에 한 달 209시간을 곱하면 월 환산 2,156,880원이에요. 이 금액을 계산기에 넣으면 근로자 4대보험 공제 예상액은 209,530원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>주 40시간 일하고 주휴수당을 받으면 한 달은 209시간으로 봐요.</figcaption>
 </figure>
 
@@ -213,7 +213,7 @@ localSources:
 ## 4대보험 급여명세서 금액과 다를 수 있는 이유
 
 <figure class="shot">
-  <a href="/images/articles/social-insurance-calculator-card-4.webp" class="shot__zoom"><img src="/images/articles/social-insurance-calculator-card-4.webp" width="800" height="570" alt="계산기 금액과 급여명세서 금액이 다를 수 있는 네 가지 이유. 국민연금은 기준소득월액을 7월부터 1년간 쓰는 등 신고된 금액을 기준으로 하고, 식대 같은 비과세 급여는 보통 빠지지만 건강보험은 일부 예외가 있으며, 만 60세 이상은 보통 국민연금이 제외되고 65세 이후 입사는 실업급여 몫이 제외되고, 두루누리 지원과 보험료 감면은 계산기에 반영하지 않았어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/social-insurance-calculator-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/social-insurance-calculator-card-4.webp" width="800" height="570"><img src="/images/articles/social-insurance-calculator-card-4-m.webp" width="600" height="809" alt="계산기 금액과 급여명세서 금액이 다를 수 있는 네 가지 이유. 국민연금은 기준소득월액을 7월부터 1년간 쓰는 등 신고된 금액을 기준으로 하고, 식대 같은 비과세 급여는 보통 빠지지만 건강보험은 일부 예외가 있으며, 만 60세 이상은 보통 국민연금이 제외되고 65세 이후 입사는 실업급여 몫이 제외되고, 두루누리 지원과 보험료 감면은 계산기에 반영하지 않았어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>신고 금액, 비과세 급여, 나이, 감면 여부에 따라 달라져요.</figcaption>
 </figure>
 

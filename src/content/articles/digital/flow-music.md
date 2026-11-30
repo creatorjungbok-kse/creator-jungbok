@@ -116,7 +116,7 @@ localSources:
 ## 구글 플로우 뮤직으로 AI 노래 만드는 방법
 
 <figure class="shot">
-  <a href="/images/articles/flow-music-card-1.webp" class="shot__zoom"><img src="/images/articles/flow-music-card-1.webp" width="800" height="774" alt="구글 플로우 뮤직으로 노래 만드는 법. 1 flowmusic.app에 구글 계정으로 로그인해요. 2 왼쪽 New session을 눌러요. 3 장르, 목소리, 주제를 넣어 원하는 노래를 설명해요. 4 Send를 누르고 만들어진 노래를 Play로 들어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/flow-music-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/flow-music-card-1.webp" width="800" height="774"><img src="/images/articles/flow-music-card-1-m.webp" width="600" height="939" alt="구글 플로우 뮤직으로 노래 만드는 법. 1 flowmusic.app에 구글 계정으로 로그인해요. 2 왼쪽 New session을 눌러요. 3 장르, 목소리, 주제를 넣어 원하는 노래를 설명해요. 4 Send를 누르고 만들어진 노래를 Play로 들어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>녹음, 음원, 이미지를 넣어 만들 수도 있어요.</figcaption>
 </figure>
 
@@ -137,7 +137,7 @@ localSources:
 ## 구글 플로우 뮤직 노래 저장하는 법
 
 <figure class="shot">
-  <a href="/images/articles/flow-music-card-3.webp" class="shot__zoom"><img src="/images/articles/flow-music-card-3.webp" width="800" height="774" alt="구글 플로우 뮤직 노래 저장하는 법. 1 왼쪽 Songs를 눌러요. 2 노래 옆 More를 눌러요. 3 Download를 눌러요. 4 MP3, WAV, M4A 중 형식을 골라요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/flow-music-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/flow-music-card-3.webp" width="800" height="774"><img src="/images/articles/flow-music-card-3-m.webp" width="600" height="939" alt="구글 플로우 뮤직 노래 저장하는 법. 1 왼쪽 Songs를 눌러요. 2 노래 옆 More를 눌러요. 3 Download를 눌러요. 4 MP3, WAV, M4A 중 형식을 골라요." loading="lazy" decoding="async"></picture></a>
   <figcaption>여러 곡을 고르면 zip 파일로 한 번에 받아요.</figcaption>
 </figure>
 
@@ -151,7 +151,7 @@ localSources:
 ## 구글 플로우 뮤직 요금제
 
 <figure class="shot">
-  <a href="/images/articles/flow-music-card-2.webp" class="shot__zoom"><img src="/images/articles/flow-music-card-2.webp" width="800" height="528" alt="구글 플로우 뮤직 요금제. 무료는 매일 크레딧이 충전되고 0달러예요. 월간 결제 기준 Starter는 월 3,000크레딧에 8달러, Plus는 월 10,000크레딧에 24달러, Member는 월 30,000크레딧에 64달러예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/flow-music-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/flow-music-card-2.webp" width="800" height="528"><img src="/images/articles/flow-music-card-2-m.webp" width="600" height="849" alt="구글 플로우 뮤직 요금제. 무료는 매일 크레딧이 충전되고 0달러예요. 월간 결제 기준 Starter는 월 3,000크레딧에 8달러, Plus는 월 10,000크레딧에 24달러, Member는 월 30,000크레딧에 64달러예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>연간 결제는 월 6달러, 18달러, 48달러예요.</figcaption>
 </figure>
 
@@ -167,7 +167,7 @@ localSources:
 ### 구글 AI 요금제에 들어 있어요
 
 <figure class="shot">
-  <a href="/images/articles/flow-music-card-4.webp" class="shot__zoom"><img src="/images/articles/flow-music-card-4.webp" width="800" height="456" alt="구글 AI 요금제에 플로우 뮤직이 들어 있어요. 월 7,500원 AI Plus에는 플로우 뮤직 Starter 혜택으로 월 3,000크레딧이, 월 29,000원 AI Pro에는 플로우 뮤직 Plus 혜택으로 월 10,000크레딧이 들어 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/flow-music-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/flow-music-card-4.webp" width="800" height="456"><img src="/images/articles/flow-music-card-4-m.webp" width="600" height="881" alt="구글 AI 요금제에 플로우 뮤직이 들어 있어요. 월 7,500원 AI Plus에는 플로우 뮤직 Starter 혜택으로 월 3,000크레딧이, 월 29,000원 AI Pro에는 플로우 뮤직 Plus 혜택으로 월 10,000크레딧이 들어 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>AI Ultra에는 Member 혜택이 들어 있어요.</figcaption>
 </figure>
 

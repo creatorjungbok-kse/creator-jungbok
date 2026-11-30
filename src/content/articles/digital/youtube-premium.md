@@ -115,7 +115,7 @@ localSources:
 ## 유튜브 프리미엄 가격
 
 <figure class="shot">
-  <a href="/images/articles/youtube-premium-card-1.webp" class="shot__zoom"><img src="/images/articles/youtube-premium-card-1.webp" width="800" height="455" alt="유튜브 프리미엄 가격. 웹이나 안드로이드에서 결제하면 프리미엄은 월 14,900원, 뮤직 프리미엄은 월 11,990원, 프리미엄 라이트는 월 8,500원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/youtube-premium-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/youtube-premium-card-1.webp" width="800" height="455"><img src="/images/articles/youtube-premium-card-1-m.webp" width="600" height="693" alt="유튜브 프리미엄 가격. 웹이나 안드로이드에서 결제하면 프리미엄은 월 14,900원, 뮤직 프리미엄은 월 11,990원, 프리미엄 라이트는 월 8,500원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>아이폰 앱에서 결제하면 가격이 다를 수 있어요.</figcaption>
 </figure>
 
@@ -132,7 +132,7 @@ localSources:
 ## 유튜브 프리미엄 라이트 차이
 
 <figure class="shot">
-  <a href="/images/articles/youtube-premium-card-2.webp" class="shot__zoom"><img src="/images/articles/youtube-premium-card-2.webp" width="800" height="487" alt="유튜브 프리미엄 라이트로 되는 것과 안 되는 것. 대부분의 영상은 광고 없이 보고 백그라운드 재생과 오프라인 저장이 돼요. 유튜브 뮤직, 쇼츠와 음악 영상의 광고 제거는 안 돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/youtube-premium-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/youtube-premium-card-2.webp" width="800" height="487"><img src="/images/articles/youtube-premium-card-2-m.webp" width="600" height="864" alt="유튜브 프리미엄 라이트로 되는 것과 안 되는 것. 대부분의 영상은 광고 없이 보고 백그라운드 재생과 오프라인 저장이 돼요. 유튜브 뮤직, 쇼츠와 음악 영상의 광고 제거는 안 돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>검색하거나 둘러볼 때는 광고가 보일 수 있어요.</figcaption>
 </figure>
 
@@ -151,7 +151,7 @@ localSources:
 ## 유튜브 프리미엄 가족 요금제
 
 <figure class="shot">
-  <a href="/images/articles/youtube-premium-card-3.webp" class="shot__zoom"><img src="/images/articles/youtube-premium-card-3.webp" width="800" height="570" alt="한국에서 안 되는 유튜브 프리미엄 요금제. 가족 요금제는 한국에 없고 학생 요금제와 연간 선불 요금제도 한국은 대상 국가에서 빠져 있어요. 싸게 쓰려면 라이트가 가장 쉬워요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/youtube-premium-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/youtube-premium-card-3.webp" width="800" height="570"><img src="/images/articles/youtube-premium-card-3-m.webp" width="600" height="794" alt="한국에서 안 되는 유튜브 프리미엄 요금제. 가족 요금제는 한국에 없고 학생 요금제와 연간 선불 요금제도 한국은 대상 국가에서 빠져 있어요. 싸게 쓰려면 라이트가 가장 쉬워요." loading="lazy" decoding="async"></picture></a>
   <figcaption>요금제는 youtube.com/paid_memberships에서 바꿔요.</figcaption>
 </figure>
 
@@ -171,7 +171,7 @@ localSources:
 ## 유튜브 프리미엄 해지하는 법
 
 <figure class="shot">
-  <a href="/images/articles/youtube-premium-card-4.webp" class="shot__zoom"><img src="/images/articles/youtube-premium-card-4.webp" width="800" height="774" alt="유튜브 프리미엄 해지하는 법. 1 프로필 사진을 눌러요. 2 유료 멤버십으로 가요. 3 멤버십을 고르고 계속을 눌러요. 4 해지 사유를 고르고 해지를 눌러요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/youtube-premium-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/youtube-premium-card-4.webp" width="800" height="774"><img src="/images/articles/youtube-premium-card-4-m.webp" width="600" height="939" alt="유튜브 프리미엄 해지하는 법. 1 프로필 사진을 눌러요. 2 유료 멤버십으로 가요. 3 멤버십을 고르고 계속을 눌러요. 4 해지 사유를 고르고 해지를 눌러요." loading="lazy" decoding="async"></picture></a>
   <figcaption>아이폰 앱으로 가입했다면 애플 구독에서 해지해요.</figcaption>
 </figure>
 

@@ -99,7 +99,7 @@ AI로 숏폼 영상을 만들어 보고 싶은데, 툴이 너무 많아서 어�
 ## 클링 AI 무료 크레딧 받는 법
 
 <figure class="shot">
-  <a href="/images/articles/kling-ai-card-1.webp" class="shot__zoom"><img src="/images/articles/kling-ai-card-1.webp" width="800" height="419" alt="클링 AI 크레딧 기준. 로그인 크레딧은 매일 첫 로그인 때 주고 자정에 초기화돼요. 구독 크레딧은 받은 날부터 1개월, 따로 산 크레딧은 2년 동안 쓸 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/kling-ai-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/kling-ai-card-1.webp" width="800" height="419"><img src="/images/articles/kling-ai-card-1-m.webp" width="600" height="693" alt="클링 AI 크레딧 기준. 로그인 크레딧은 매일 첫 로그인 때 주고 자정에 초기화돼요. 구독 크레딧은 받은 날부터 1개월, 따로 산 크레딧은 2년 동안 쓸 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>생성이 실패하면 쓴 크레딧은 돌려줘요.</figcaption>
 </figure>
 
@@ -117,7 +117,7 @@ AI로 숏폼 영상을 만들어 보고 싶은데, 툴이 너무 많아서 어�
 ## 클링 AI 사용법 이미지로 숏폼 만들기
 
 <figure class="shot">
-  <a href="/images/articles/kling-ai-card-2.webp" class="shot__zoom"><img src="/images/articles/kling-ai-card-2.webp" width="800" height="362" alt="클링으로 숏폼 만드는 흐름. 챗GPT 같은 AI로 이미지를 만들고, 클링에 올려 이미지로 영상을 고르고, 움직임을 자세히 프롬프트로 쓰고, 영상을 받아 편집 앱으로 옮겨요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/kling-ai-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/kling-ai-card-2.webp" width="800" height="362"><img src="/images/articles/kling-ai-card-2-m.webp" width="600" height="878" alt="클링으로 숏폼 만드는 흐름. 챗GPT 같은 AI로 이미지를 만들고, 클링에 올려 이미지로 영상을 고르고, 움직임을 자세히 프롬프트로 쓰고, 영상을 받아 편집 앱으로 옮겨요." loading="lazy" decoding="async"></picture></a>
   <figcaption>이미지를 먼저 잘 만들면 영상 퀄리티도 올라가요.</figcaption>
 </figure>
 
@@ -133,7 +133,7 @@ AI로 숏폼 영상을 만들어 보고 싶은데, 툴이 너무 많아서 어�
 ## 클링 AI 프롬프트 잘 쓰는 법
 
 <figure class="shot">
-  <a href="/images/articles/kling-ai-card-4.webp" class="shot__zoom"><img src="/images/articles/kling-ai-card-4.webp" width="800" height="570" alt="클링 프롬프트 잘 쓰는 법. 누가 무엇을 하는지 먼저 쓰고, 카메라 움직임과 속도, 분위기를 적고, 한 장면에는 동작을 하나만 넣어 보세요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/kling-ai-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/kling-ai-card-4.webp" width="800" height="570"><img src="/images/articles/kling-ai-card-4-m.webp" width="600" height="656" alt="클링 프롬프트 잘 쓰는 법. 누가 무엇을 하는지 먼저 쓰고, 카메라 움직임과 속도, 분위기를 적고, 한 장면에는 동작을 하나만 넣어 보세요." loading="lazy" decoding="async"></picture></a>
   <figcaption>짧은 영상일수록 동작을 단순하게 잡는 게 좋아요.</figcaption>
 </figure>
 
@@ -147,7 +147,7 @@ AI로 숏폼 영상을 만들어 보고 싶은데, 툴이 너무 많아서 어�
 ## 클링 AI 무료와 유료 차이
 
 <figure class="shot">
-  <a href="/images/articles/kling-ai-card-3.webp" class="shot__zoom"><img src="/images/articles/kling-ai-card-3.webp" width="800" height="496" alt="클링 무료와 유료 차이. 무료는 매일 로그인 크레딧으로 기본 화질 영상을 만들고 워터마크가 붙으며 대기 시간이 있어요. 유료 멤버십은 매달 크레딧이 충전되고 1080p 영상, 워터마크 제거, 빠른 생성과 영상 연장을 쓸 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/kling-ai-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/kling-ai-card-3.webp" width="800" height="496"><img src="/images/articles/kling-ai-card-3-m.webp" width="600" height="946" alt="클링 무료와 유료 차이. 무료는 매일 로그인 크레딧으로 기본 화질 영상을 만들고 워터마크가 붙으며 대기 시간이 있어요. 유료 멤버십은 매달 크레딧이 충전되고 1080p 영상, 워터마크 제거, 빠른 생성과 영상 연장을 쓸 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>멤버십은 스탠다드, 프로, 프리미어 등으로 나뉘어요.</figcaption>
 </figure>
 

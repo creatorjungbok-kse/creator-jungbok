@@ -133,7 +133,7 @@ localSources:
 ## 가족관계증명서 인터넷 발급 방법
 
 <figure class="shot">
-  <a href="/images/articles/family-relation-certificate-card-1.webp" class="shot__zoom"><img src="/images/articles/family-relation-certificate-card-1.webp" width="800" height="774" alt="가족관계증명서 인터넷 무료 발급 4단계. 1단계 전자가족관계등록시스템에서 증명서 발급, 가족관계증명서를 누른다. 2단계 공동인증서, 금융인증서, 간편인증으로 본인 확인을 한다. 3단계 발급대상자(본인, 배우자, 부모, 자녀)와 증명서 구분(일반, 상세, 특정)을 고른다. 4단계 받는 방법(직접 인쇄 또는 전자문서지갑)을 고르고 발급한다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/family-relation-certificate-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/family-relation-certificate-card-1.webp" width="800" height="774"><img src="/images/articles/family-relation-certificate-card-1-m.webp" width="600" height="981" alt="가족관계증명서 인터넷 무료 발급 4단계. 1단계 전자가족관계등록시스템에서 증명서 발급, 가족관계증명서를 누른다. 2단계 공동인증서, 금융인증서, 간편인증으로 본인 확인을 한다. 3단계 발급대상자(본인, 배우자, 부모, 자녀)와 증명서 구분(일반, 상세, 특정)을 고른다. 4단계 받는 방법(직접 인쇄 또는 전자문서지갑)을 고르고 발급한다." loading="lazy" decoding="async"></picture></a>
   <figcaption>네 단계면 끝나요. 직접 인쇄는 PC에서만 돼요.</figcaption>
 </figure>
 
@@ -160,7 +160,7 @@ localSources:
 ## 가족관계증명서 발급 비용과 시간
 
 <figure class="shot">
-  <a href="/images/articles/family-relation-certificate-card-2.webp" class="shot__zoom"><img src="/images/articles/family-relation-certificate-card-2.webp" width="800" height="455" alt="가족관계증명서 발급 비용, 1통 기준. 인터넷(PC·모바일)은 본인, 배우자, 부모, 자녀 증명서를 무료로 뗀다. 무인발급기는 지문으로 확인한 본인 것만 500원이다. 주민센터나 시구청 방문은 본인, 배우자, 직계혈족까지 1,000원이다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/family-relation-certificate-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/family-relation-certificate-card-2.webp" width="800" height="455"><img src="/images/articles/family-relation-certificate-card-2-m.webp" width="600" height="768" alt="가족관계증명서 발급 비용, 1통 기준. 인터넷(PC·모바일)은 본인, 배우자, 부모, 자녀 증명서를 무료로 뗀다. 무인발급기는 지문으로 확인한 본인 것만 500원이다. 주민센터나 시구청 방문은 본인, 배우자, 직계혈족까지 1,000원이다." loading="lazy" decoding="async"></picture></a>
   <figcaption>방문할 때는 신분증을 꼭 챙기세요.</figcaption>
 </figure>
 
@@ -203,7 +203,7 @@ localSources:
 ### 가족관계증명서 형제 나오게 하는 법
 
 <figure class="shot">
-  <a href="/images/articles/family-relation-certificate-card-3.webp" class="shot__zoom"><img src="/images/articles/family-relation-certificate-card-3.webp" width="800" height="362" alt="가족관계증명서에 형제자매가 나오게 하는 법. 1 내 인증서로 로그인해 본인 확인을 한다. 2 발급대상자에서 가족을 고르고 부 또는 모를 선택한다. 3 부나 모의 증명서에 자녀로 나와 형제자매가 함께 표시된다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/family-relation-certificate-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/family-relation-certificate-card-3.webp" width="800" height="362"><img src="/images/articles/family-relation-certificate-card-3-m.webp" width="600" height="770" alt="가족관계증명서에 형제자매가 나오게 하는 법. 1 내 인증서로 로그인해 본인 확인을 한다. 2 발급대상자에서 가족을 고르고 부 또는 모를 선택한다. 3 부나 모의 증명서에 자녀로 나와 형제자매가 함께 표시된다." loading="lazy" decoding="async"></picture></a>
   <figcaption>할아버지·할머니도 부나 모의 증명서로 보여 줘요.</figcaption>
 </figure>
 
@@ -224,7 +224,7 @@ localSources:
 ## 가족관계증명서 제출용 열람용 받는 방법
 
 <figure class="shot">
-  <a href="/images/articles/family-relation-certificate-card-4.webp" class="shot__zoom"><img src="/images/articles/family-relation-certificate-card-4.webp" width="800" height="496" alt="가족관계증명서 제출용과 열람용 비교. 제출용은 PC에서 직접 인쇄한 종이 증명서와 정부24 앱 전자문서지갑의 제출 기능으로 내는 공식 전자증명서다. 전자문서지갑은 발급일부터 90일 동안 제출할 수 있다. 열람용은 지갑에서 내려받은 파일과 화면 캡처로 제출용으로 못 쓰고, 팩스로 받는 서비스는 없다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/family-relation-certificate-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/family-relation-certificate-card-4.webp" width="800" height="496"><img src="/images/articles/family-relation-certificate-card-4-m.webp" width="600" height="1007" alt="가족관계증명서 제출용과 열람용 비교. 제출용은 PC에서 직접 인쇄한 종이 증명서와 정부24 앱 전자문서지갑의 제출 기능으로 내는 공식 전자증명서다. 전자문서지갑은 발급일부터 90일 동안 제출할 수 있다. 열람용은 지갑에서 내려받은 파일과 화면 캡처로 제출용으로 못 쓰고, 팩스로 받는 서비스는 없다." loading="lazy" decoding="async"></picture></a>
   <figcaption>내려받은 파일을 그대로 내면 안 돼요.</figcaption>
 </figure>
 

@@ -131,7 +131,7 @@ localSources:
 ## 퇴직금 중간정산 조건
 
 <figure class="shot">
-  <a href="/images/articles/severance-interim-settlement-card-1.webp" class="shot__zoom"><img src="/images/articles/severance-interim-settlement-card-1.webp" width="800" height="362" alt="퇴직금 중간정산 조건 3가지. 주택 구입, 전세금, 의료비, 개인회생 등 법이 정한 사유에 해당하고, 근로자가 요구해야 하며 회사가 일방적으로 정산하면 중간정산으로 보지 않고, 회사가 승낙해야 해요. 사유가 있어도 회사가 반드시 승낙할 의무는 없어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/severance-interim-settlement-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-interim-settlement-card-1.webp" width="800" height="362"><img src="/images/articles/severance-interim-settlement-card-1-m.webp" width="600" height="709" alt="퇴직금 중간정산 조건 3가지. 주택 구입, 전세금, 의료비, 개인회생 등 법이 정한 사유에 해당하고, 근로자가 요구해야 하며 회사가 일방적으로 정산하면 중간정산으로 보지 않고, 회사가 승낙해야 해요. 사유가 있어도 회사가 반드시 승낙할 의무는 없어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>사유가 있어도 회사가 승낙해야 받을 수 있어요.</figcaption>
 </figure>
 
@@ -174,7 +174,7 @@ localSources:
 ### 퇴직금 중간정산 의료비
 
 <figure class="shot">
-  <a href="/images/articles/severance-interim-settlement-card-2.webp" class="shot__zoom"><img src="/images/articles/severance-interim-settlement-card-2.webp" width="800" height="455" alt="퇴직금 중간정산 의료비 기준 예시. 의료비가 직전 연도 임금총액의 12.5%를 넘어야 해서, 임금총액이 3,000만원이면 375만원, 4,000만원이면 500만원, 5,000만원이면 625만원을 넘게 부담해야 해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/severance-interim-settlement-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-interim-settlement-card-2.webp" width="800" height="455"><img src="/images/articles/severance-interim-settlement-card-2-m.webp" width="600" height="754" alt="퇴직금 중간정산 의료비 기준 예시. 의료비가 직전 연도 임금총액의 12.5%를 넘어야 해서, 임금총액이 3,000만원이면 375만원, 4,000만원이면 500만원, 5,000만원이면 625만원을 넘게 부담해야 해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>6개월 이상 요양이 필요하다는 진단서나 소견서도 있어야 해요.</figcaption>
 </figure>
 
@@ -189,7 +189,7 @@ localSources:
 ## 퇴직금 중간정산 신청 방법
 
 <figure class="shot">
-  <a href="/images/articles/severance-interim-settlement-card-3.webp" class="shot__zoom"><img src="/images/articles/severance-interim-settlement-card-3.webp" width="800" height="774" alt="퇴직금 중간정산 신청 방법 4단계. 1단계 내 상황이 법정 사유에 해당하는지 확인해요. 2단계 인사팀에 회사 양식으로 중간정산 신청서를 내요. 3단계 사유별 증명 서류를 함께 내요. 4단계 회사가 승낙하면 정산금을 받아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/severance-interim-settlement-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-interim-settlement-card-3.webp" width="800" height="774"><img src="/images/articles/severance-interim-settlement-card-3-m.webp" width="600" height="878" alt="퇴직금 중간정산 신청 방법 4단계. 1단계 내 상황이 법정 사유에 해당하는지 확인해요. 2단계 인사팀에 회사 양식으로 중간정산 신청서를 내요. 3단계 사유별 증명 서류를 함께 내요. 4단계 회사가 승낙하면 정산금을 받아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>회사 양식으로 신청하고 사유별 서류를 함께 내요.</figcaption>
 </figure>
 
@@ -223,7 +223,7 @@ localSources:
 ### 회사가 퇴직연금이라면 DC형 중도인출
 
 <figure class="shot">
-  <a href="/images/articles/severance-interim-settlement-card-4.webp" class="shot__zoom"><img src="/images/articles/severance-interim-settlement-card-4.webp" width="800" height="496" alt="퇴직금 중간정산과 DC형 퇴직연금 중도인출 비교. 퇴직금 중간정산은 회사가 승낙해야 지급하고 주택 구입·전세보증금, 6개월 이상 요양 의료비, 5년 안 파산·개인회생, 재난, 임금피크제·근로시간 단축이 사유예요. DC형 중도인출은 퇴직연금을 맡은 금융회사가 회사 승인 없이 지급하고 주택 구입·전세보증금, 의료비, 파산·개인회생, 재난에 더해 고용노동부 고시에서 정한 사유의 퇴직연금 담보대출 상환이 되지만 임금피크제·근로시간 단축은 해당하지 않아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/severance-interim-settlement-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-interim-settlement-card-4.webp" width="800" height="496"><img src="/images/articles/severance-interim-settlement-card-4-m.webp" width="600" height="1007" alt="퇴직금 중간정산과 DC형 퇴직연금 중도인출 비교. 퇴직금 중간정산은 회사가 승낙해야 지급하고 주택 구입·전세보증금, 6개월 이상 요양 의료비, 5년 안 파산·개인회생, 재난, 임금피크제·근로시간 단축이 사유예요. DC형 중도인출은 퇴직연금을 맡은 금융회사가 회사 승인 없이 지급하고 주택 구입·전세보증금, 의료비, 파산·개인회생, 재난에 더해 고용노동부 고시에서 정한 사유의 퇴직연금 담보대출 상환이 되지만 임금피크제·근로시간 단축은 해당하지 않아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>DC형은 회사 승인 없이 금융회사에 신청해요.</figcaption>
 </figure>
 

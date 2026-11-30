@@ -117,7 +117,7 @@ localSources:
 ## 퍼플렉시티 AI 1년 무료로 쓰는 법
 
 <figure class="shot">
-  <a href="/images/articles/perplexity-card-2.webp" class="shot__zoom"><img src="/images/articles/perplexity-card-2.webp" width="800" height="570" alt="퍼플렉시티 무료로 쓰는 법. 무료 플랜은 기간 제한이 없어서 1년 넘게도 무료로 쓸 수 있고, 프로 검색은 하루 3번이에요. SKT 1년 무료 프로 이벤트는 종료됐고, 학생은 교육용 프로를 월 10달러에 쓸 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/perplexity-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/perplexity-card-2.webp" width="800" height="570"><img src="/images/articles/perplexity-card-2-m.webp" width="600" height="748" alt="퍼플렉시티 무료로 쓰는 법. 무료 플랜은 기간 제한이 없어서 1년 넘게도 무료로 쓸 수 있고, 프로 검색은 하루 3번이에요. SKT 1년 무료 프로 이벤트는 종료됐고, 학생은 교육용 프로를 월 10달러에 쓸 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>2026년 11월 24일 기준이에요.</figcaption>
 </figure>
 
@@ -136,7 +136,7 @@ localSources:
 ## 퍼플렉시티 요금제와 가격
 
 <figure class="shot">
-  <a href="/images/articles/perplexity-card-1.webp" class="shot__zoom"><img src="/images/articles/perplexity-card-1.webp" width="800" height="528" alt="퍼플렉시티 요금제. 무료는 프로 검색 하루 3번에 0달러, 프로는 연간 결제 기준 월 17달러, 맥스는 연간 결제 기준 월 167달러, 학생 인증을 하면 교육용 프로가 월 10달러예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/perplexity-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/perplexity-card-1.webp" width="800" height="528"><img src="/images/articles/perplexity-card-1-m.webp" width="600" height="849" alt="퍼플렉시티 요금제. 무료는 프로 검색 하루 3번에 0달러, 프로는 연간 결제 기준 월 17달러, 맥스는 연간 결제 기준 월 167달러, 학생 인증을 하면 교육용 프로가 월 10달러예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>월 결제 가격은 결제 화면에서 확인하세요.</figcaption>
 </figure>
 
@@ -158,7 +158,7 @@ localSources:
 구독은 설정의 Subscription에서 **Upgrade Plan**을 눌러 결제하면 돼요. 해지는 아래 순서로 해요.
 
 <figure class="shot">
-  <a href="/images/articles/perplexity-card-3.webp" class="shot__zoom"><img src="/images/articles/perplexity-card-3.webp" width="800" height="774" alt="퍼플렉시티 구독 해지하는 법. 1 Settings를 열어요. 2 아래로 내려 Subscription을 찾아요. 3 Manage Subscription을 눌러요. 4 Cancel subscription을 누르면 해지돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/perplexity-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/perplexity-card-3.webp" width="800" height="774"><img src="/images/articles/perplexity-card-3-m.webp" width="600" height="989" alt="퍼플렉시티 구독 해지하는 법. 1 Settings를 열어요. 2 아래로 내려 Subscription을 찾아요. 3 Manage Subscription을 눌러요. 4 Cancel subscription을 누르면 해지돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>앱에서 결제했다면 앱스토어나 구글 플레이에서 해지해요.</figcaption>
 </figure>
 
@@ -172,7 +172,7 @@ localSources:
 ### 퍼플렉시티 환불 기준
 
 <figure class="shot">
-  <a href="/images/articles/perplexity-card-4.webp" class="shot__zoom"><img src="/images/articles/perplexity-card-4.webp" width="800" height="419" alt="퍼플렉시티 환불 기준. 한국은 월 결제와 연 결제 모두 결제 후 7일 안에 환불을 요청할 수 있고, 환불은 계정당 한 번만 돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/perplexity-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/perplexity-card-4.webp" width="800" height="419"><img src="/images/articles/perplexity-card-4-m.webp" width="600" height="537" alt="퍼플렉시티 환불 기준. 한국은 월 결제와 연 결제 모두 결제 후 7일 안에 환불을 요청할 수 있고, 환불은 계정당 한 번만 돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>요청할 때 한국에서 결제했다고 꼭 적어 주세요.</figcaption>
 </figure>
 

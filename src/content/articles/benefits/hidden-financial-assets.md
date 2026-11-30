@@ -144,7 +144,7 @@ localSources:
 ## 휴면예금 찾기 전에 볼 숨은 금융자산 규모
 
 <figure class="shot">
-  <a href="/images/articles/hidden-financial-assets-card-1.webp" class="shot__zoom"><img src="/images/articles/hidden-financial-assets-card-1.webp" width="800" height="601" alt="숨은 금융자산 종류별 금액. 2025년 6월 말 기준 모두 18.4조원이고 예·적금 7조 5,209억원, 보험금 5조 8,506억원, 카드포인트 2조 9,060억원, 증권(투자자예탁금) 2조 686억원, 신탁 1,021억원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/hidden-financial-assets-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/hidden-financial-assets-card-1.webp" width="800" height="601"><img src="/images/articles/hidden-financial-assets-card-1-m.webp" width="600" height="1005" alt="숨은 금융자산 종류별 금액. 2025년 6월 말 기준 모두 18.4조원이고 예·적금 7조 5,209억원, 보험금 5조 8,506억원, 카드포인트 2조 9,060억원, 증권(투자자예탁금) 2조 686억원, 신탁 1,021억원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>예·적금이 가장 많고 보험금이 그다음이에요.</figcaption>
 </figure>
 
@@ -164,7 +164,7 @@ localSources:
 </figure>
 
 <figure class="shot">
-  <a href="/images/articles/hidden-financial-assets-card-2.webp" class="shot__zoom"><img src="/images/articles/hidden-financial-assets-card-2.webp" width="800" height="496" alt="휴면예금 지급신청 방법 비교. 온라인은 휴면예금찾아줌 웹사이트나 서민금융 잇다 앱에서 2천만원 이하 본인 명의 휴면예금을 신청하고 정상 접수되면 당일 입금돼요. 방문은 휴면예금이 있던 금융회사 영업점이나 서민금융통합지원센터에서 지급신청서를 쓰고 상속인과 대리인도 신청할 수 있어요. 필요한 서류는 서민금융콜센터 1397에 물어봐요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/hidden-financial-assets-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/hidden-financial-assets-card-2.webp" width="800" height="496"><img src="/images/articles/hidden-financial-assets-card-2-m.webp" width="600" height="946" alt="휴면예금 지급신청 방법 비교. 온라인은 휴면예금찾아줌 웹사이트나 서민금융 잇다 앱에서 2천만원 이하 본인 명의 휴면예금을 신청하고 정상 접수되면 당일 입금돼요. 방문은 휴면예금이 있던 금융회사 영업점이나 서민금융통합지원센터에서 지급신청서를 쓰고 상속인과 대리인도 신청할 수 있어요. 필요한 서류는 서민금융콜센터 1397에 물어봐요." loading="lazy" decoding="async"></picture></a>
   <figcaption>본인 명의 2천만원 이하라면 온라인이 제일 빨라요.</figcaption>
 </figure>
 
@@ -195,7 +195,7 @@ localSources:
 ## 숨은 보험금 찾기
 
 <figure class="shot">
-  <a href="/images/articles/hidden-financial-assets-card-3.webp" class="shot__zoom"><img src="/images/articles/hidden-financial-assets-card-3.webp" width="800" height="419" alt="숨은 보험금 규모. 2025년 말 기준 약 10조 3천억원이 남아 있어요. 2025년에는 80만 건이 환급됐고 청구 건당 평균 404만원이었어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/hidden-financial-assets-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/hidden-financial-assets-card-3.webp" width="800" height="419"><img src="/images/articles/hidden-financial-assets-card-3-m.webp" width="600" height="537" alt="숨은 보험금 규모. 2025년 말 기준 약 10조 3천억원이 남아 있어요. 2025년에는 80만 건이 환급됐고 청구 건당 평균 404만원이었어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>한 번 청구하면 평균 404만원을 돌려받았어요.</figcaption>
 </figure>
 
@@ -241,7 +241,7 @@ localSources:
 </div>
 
 <figure class="shot">
-  <a href="/images/articles/hidden-financial-assets-card-4.webp" class="shot__zoom"><img src="/images/articles/hidden-financial-assets-card-4.webp" width="800" height="774" alt="스마트초이스 통신 미환급금 조회 4단계. 1단계 이름과 주민등록번호를 넣고 해지한 통신사를 고르는데 회원가입은 필요 없어요. 2단계 개인정보 수집·이용에 동의하고 조회하는데 오전 9시부터 오후 8시까지만 되고 공휴일은 쉬어요. 3단계 미환급액이 있으면 회원가입 후 본인 명의 은행계좌로 환급을 신청해요. 4단계 환급신청 결과 조회에서 결과를 확인해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/hidden-financial-assets-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/hidden-financial-assets-card-4.webp" width="800" height="774"><img src="/images/articles/hidden-financial-assets-card-4-m.webp" width="600" height="962" alt="스마트초이스 통신 미환급금 조회 4단계. 1단계 이름과 주민등록번호를 넣고 해지한 통신사를 고르는데 회원가입은 필요 없어요. 2단계 개인정보 수집·이용에 동의하고 조회하는데 오전 9시부터 오후 8시까지만 되고 공휴일은 쉬어요. 3단계 미환급액이 있으면 회원가입 후 본인 명의 은행계좌로 환급을 신청해요. 4단계 환급신청 결과 조회에서 결과를 확인해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>조회는 회원가입 없이, 환급 신청할 때만 가입해요.</figcaption>
 </figure>
 

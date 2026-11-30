@@ -134,7 +134,7 @@ localSources:
 ## 독감 무료접종 대상
 
 <figure class="shot">
-  <a href="/images/articles/flu-vaccination-card-1.webp" class="shot__zoom"><img src="/images/articles/flu-vaccination-card-1.webp" width="800" height="487" alt="2026-2027절기 독감 무료접종 대상. 국가 무료 대상은 1961년 12월 31일 이전에 태어난 65세 이상 어르신, 생후 6개월부터 14세 어린이, 임신 주수와 관계없이 임신이 확인된 임신부예요. 임신부가 아닌 15세부터 64세는 국가 무료 대상이 아니고, 장애인도 나이 기준이 적용되며, 지자체 자체 지원은 보건소에 확인해야 해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/flu-vaccination-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/flu-vaccination-card-1.webp" width="800" height="487"><img src="/images/articles/flu-vaccination-card-1-m.webp" width="600" height="864" alt="2026-2027절기 독감 무료접종 대상. 국가 무료 대상은 1961년 12월 31일 이전에 태어난 65세 이상 어르신, 생후 6개월부터 14세 어린이, 임신 주수와 관계없이 임신이 확인된 임신부예요. 임신부가 아닌 15세부터 64세는 국가 무료 대상이 아니고, 장애인도 나이 기준이 적용되며, 지자체 자체 지원은 보건소에 확인해야 해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>어르신, 어린이, 임신부 세 그룹이 국가 무료 대상이에요.</figcaption>
 </figure>
 
@@ -175,7 +175,7 @@ localSources:
 ## 독감 무료접종 시기 내 나이는 언제부터 맞나
 
 <figure class="shot">
-  <a href="/images/articles/flu-vaccination-card-2.webp" class="shot__zoom"><img src="/images/articles/flu-vaccination-card-2.webp" width="800" height="528" alt="독감 무료접종 연령별 시작일. 75세 이상(1951년 12월 31일 이전 출생)은 2026년 10월 6일(화), 70세부터 74세(1952년 1월 1일부터 1956년 12월 31일 출생)는 10월 12일(월), 65세부터 69세(1957년 1월 1일부터 1961년 12월 31일 출생)는 10월 15일(목), 어린이(2012년 1월 1일부터 2026년 8월 31일 출생)와 임신부는 9월 21일(월)부터 맞아요. 끝나는 날은 모두 2027년 4월 30일이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/flu-vaccination-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/flu-vaccination-card-2.webp" width="800" height="528"><img src="/images/articles/flu-vaccination-card-2-m.webp" width="600" height="910" alt="독감 무료접종 연령별 시작일. 75세 이상(1951년 12월 31일 이전 출생)은 2026년 10월 6일(화), 70세부터 74세(1952년 1월 1일부터 1956년 12월 31일 출생)는 10월 12일(월), 65세부터 69세(1957년 1월 1일부터 1961년 12월 31일 출생)는 10월 15일(목), 어린이(2012년 1월 1일부터 2026년 8월 31일 출생)와 임신부는 9월 21일(월)부터 맞아요. 끝나는 날은 모두 2027년 4월 30일이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>시작일은 달라도 끝나는 날은 모두 2027년 4월 30일이에요.</figcaption>
 </figure>
 
@@ -198,7 +198,7 @@ localSources:
 ## 독감 무료접종과 코로나19 접종도 같이 시작
 
 <figure class="shot">
-  <a href="/images/articles/flu-vaccination-card-3.webp" class="shot__zoom"><img src="/images/articles/flu-vaccination-card-3.webp" width="800" height="496" alt="65세 이상 독감과 코로나19 접종 시작일 비교. 독감은 75세 이상 10월 6일(화), 70세부터 74세 10월 12일(월), 65세부터 69세 10월 15일(목)부터 2027년 4월 30일까지예요. 코로나19는 XFG 백신으로 70세 이상 10월 12일(월), 65세부터 69세 10월 15일(목)부터이고, 질병관리청은 한 번 방문해 두 백신을 같은 날 맞기를 권고해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/flu-vaccination-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/flu-vaccination-card-3.webp" width="800" height="496"><img src="/images/articles/flu-vaccination-card-3-m.webp" width="600" height="1007" alt="65세 이상 독감과 코로나19 접종 시작일 비교. 독감은 75세 이상 10월 6일(화), 70세부터 74세 10월 12일(월), 65세부터 69세 10월 15일(목)부터 2027년 4월 30일까지예요. 코로나19는 XFG 백신으로 70세 이상 10월 12일(월), 65세부터 69세 10월 15일(목)부터이고, 질병관리청은 한 번 방문해 두 백신을 같은 날 맞기를 권고해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>65세 이상은 독감과 코로나19 백신을 한 번에 맞을 수 있어요.</figcaption>
 </figure>
 
@@ -228,7 +228,7 @@ localSources:
 ### 무료 접종 병원 찾는 순서
 
 <figure class="shot">
-  <a href="/images/articles/flu-vaccination-card-4.webp" class="shot__zoom"><img src="/images/articles/flu-vaccination-card-4.webp" width="800" height="913" alt="독감 무료접종 병원 찾는 다섯 단계. 1단계 예방접종도우미(nip.kdca.go.kr)에 로그인 없이 접속, 2단계 예방접종 관리에서 위탁의료기관 찾기와 인플루엔자 예방접종 선택, 3단계 어린이, 어르신, 임신부 중 대상 고르기, 4단계 지역을 고르고 검색해 병·의원 이름, 전화번호, 주소 확인, 5단계 방문 전 해당 의료기관이나 보건소에 접종 가능 여부 확인." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/flu-vaccination-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/flu-vaccination-card-4.webp" width="800" height="913"><img src="/images/articles/flu-vaccination-card-4-m.webp" width="600" height="1109" alt="독감 무료접종 병원 찾는 다섯 단계. 1단계 예방접종도우미(nip.kdca.go.kr)에 로그인 없이 접속, 2단계 예방접종 관리에서 위탁의료기관 찾기와 인플루엔자 예방접종 선택, 3단계 어린이, 어르신, 임신부 중 대상 고르기, 4단계 지역을 고르고 검색해 병·의원 이름, 전화번호, 주소 확인, 5단계 방문 전 해당 의료기관이나 보건소에 접종 가능 여부 확인." loading="lazy" decoding="async"></picture></a>
   <figcaption>예방접종도우미에서 찾고, 방문 전에 한 번 더 확인해요.</figcaption>
 </figure>
 

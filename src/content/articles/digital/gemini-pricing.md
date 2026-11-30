@@ -175,7 +175,7 @@ localSources:
 ## 제미나이 무료 유료 차이
 
 <figure class="shot">
-  <a href="/images/articles/gemini-pricing-card-1.webp" class="shot__zoom"><img src="/images/articles/gemini-pricing-card-1.webp" width="800" height="528" alt="제미나이 요금제별 모델과 월 가격. 무료는 Flash-Lite 모델로 0원, Plus는 Flash 모델로 월 7,500원부터, Pro는 Gemini 4 Argon으로 월 29,000원, Ultra는 Gemini 4 Argon을 가장 높은 수준으로 쓰고 월 119,000원부터예요. 2026년 10월 31일 한국 공식 페이지 기준이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/gemini-pricing-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/gemini-pricing-card-1.webp" width="800" height="528"><img src="/images/articles/gemini-pricing-card-1-m.webp" width="600" height="849" alt="제미나이 요금제별 모델과 월 가격. 무료는 Flash-Lite 모델로 0원, Plus는 Flash 모델로 월 7,500원부터, Pro는 Gemini 4 Argon으로 월 29,000원, Ultra는 Gemini 4 Argon을 가장 높은 수준으로 쓰고 월 119,000원부터예요. 2026년 10월 31일 한국 공식 페이지 기준이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>Gemini 4 Argon은 Pro부터 들어 있어요.</figcaption>
 </figure>
 
@@ -201,7 +201,7 @@ localSources:
 ### 어떤 경우에 어떤 요금제가 맞나
 
 <figure class="shot">
-  <a href="/images/articles/gemini-pricing-card-4.webp" class="shot__zoom"><img src="/images/articles/gemini-pricing-card-4.webp" width="800" height="774" alt="제미나이 요금제 고르는 법. 가끔 질문하고 이미지 생성, Deep Research 정도만 쓰면 무료. 무료 답변이 아쉽고 사진·파일 저장공간도 늘리고 싶으면 Plus. 매일 많이 쓰고 Gemini 4 Argon과 Gmail·Docs 연동이 필요하면 Pro. 동영상 생성이나 개발 도구를 대량으로 쓰고 Pro 한도로 모자라면 Ultra." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/gemini-pricing-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/gemini-pricing-card-4.webp" width="800" height="774"><img src="/images/articles/gemini-pricing-card-4-m.webp" width="600" height="1046" alt="제미나이 요금제 고르는 법. 가끔 질문하고 이미지 생성, Deep Research 정도만 쓰면 무료. 무료 답변이 아쉽고 사진·파일 저장공간도 늘리고 싶으면 Plus. 매일 많이 쓰고 Gemini 4 Argon과 Gmail·Docs 연동이 필요하면 Pro. 동영상 생성이나 개발 도구를 대량으로 쓰고 Pro 한도로 모자라면 Ultra." loading="lazy" decoding="async"></picture></a>
   <figcaption>한도에 자주 걸릴 때 한 단계씩 올려도 늦지 않아요.</figcaption>
 </figure>
 
@@ -224,7 +224,7 @@ localSources:
 | Google AI Ultra 20배 | 300,000원 | 30TB |
 
 <figure class="shot">
-  <a href="/images/articles/gemini-pricing-card-2.webp" class="shot__zoom"><img src="/images/articles/gemini-pricing-card-2.webp" width="800" height="419" alt="Google AI Pro 연간 결제. 연 290,000원으로 월 29,000원씩 12개월 내는 것보다 58,000원 적어요. 연간 40% 할인가 174,000원은 2026년 10월 31일까지였어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/gemini-pricing-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/gemini-pricing-card-2.webp" width="800" height="419"><img src="/images/articles/gemini-pricing-card-2-m.webp" width="600" height="693" alt="Google AI Pro 연간 결제. 연 290,000원으로 월 29,000원씩 12개월 내는 것보다 58,000원 적어요. 연간 40% 할인가 174,000원은 2026년 10월 31일까지였어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>새 할인이 있는지는 가입 화면 가격으로 확인하세요.</figcaption>
 </figure>
 
@@ -249,7 +249,7 @@ Pro에는 그 밖에도 Gemini 3.1 Pro와 Deep Research 확장 이용, Gemini의
 ### Pro와 Ultra의 차이
 
 <figure class="shot">
-  <a href="/images/articles/gemini-pricing-card-3.webp" class="shot__zoom"><img src="/images/articles/gemini-pricing-card-3.webp" width="800" height="536" alt="제미나이 Pro와 Ultra 차이. Pro는 월 29,000원에 Gemini 4 Argon 확장된 수준, 저장공간 5TB, 월 Google Flow 크레딧 1,000개예요. Ultra는 월 119,000원 또는 300,000원이고 Pro보다 5배 또는 20배 높은 사용량 한도, 저장공간 20TB 또는 30TB, 월 Flow 크레딧 10,000개 또는 25,000개, Project Genie가 들어 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/gemini-pricing-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/gemini-pricing-card-3.webp" width="800" height="536"><img src="/images/articles/gemini-pricing-card-3-m.webp" width="600" height="1070" alt="제미나이 Pro와 Ultra 차이. Pro는 월 29,000원에 Gemini 4 Argon 확장된 수준, 저장공간 5TB, 월 Google Flow 크레딧 1,000개예요. Ultra는 월 119,000원 또는 300,000원이고 Pro보다 5배 또는 20배 높은 사용량 한도, 저장공간 20TB 또는 30TB, 월 Flow 크레딧 10,000개 또는 25,000개, Project Genie가 들어 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>Ultra 5배는 월 119,000원, 20배는 월 300,000원이에요.</figcaption>
 </figure>
 

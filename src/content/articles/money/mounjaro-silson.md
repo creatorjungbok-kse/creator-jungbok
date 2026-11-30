@@ -171,7 +171,7 @@ localSources:
 ## 마운자로 실비 적용 기준
 
 <figure class="shot">
-  <a href="/images/articles/mounjaro-silson-card-1.webp" class="shot__zoom"><img src="/images/articles/mounjaro-silson-card-1.webp" width="800" height="526" alt="마운자로 실비 적용 기준. 제2형 당뇨병 치료 목적이면 혈당 조절 목적 처방으로 보상 가능성이 있고, 실손 세대·특약과 통원 한도 안에서 비급여 보장을 확인하며, 보험사가 당화혈색소 등 검사 결과를 요구해 심사가 까다로워요. 비만·체중 관리 목적이면 비만 관련 의료비는 보상하지 않는 게 일반적이라 어렵고, 진단 코드를 바꾸는 허위 기재는 보험사기이며, 비급여라 비용을 직접 부담해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/mounjaro-silson-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/mounjaro-silson-card-1.webp" width="800" height="526"><img src="/images/articles/mounjaro-silson-card-1-m.webp" width="600" height="946" alt="마운자로 실비 적용 기준. 제2형 당뇨병 치료 목적이면 혈당 조절 목적 처방으로 보상 가능성이 있고, 실손 세대·특약과 통원 한도 안에서 비급여 보장을 확인하며, 보험사가 당화혈색소 등 검사 결과를 요구해 심사가 까다로워요. 비만·체중 관리 목적이면 비만 관련 의료비는 보상하지 않는 게 일반적이라 어렵고, 진단 코드를 바꾸는 허위 기재는 보험사기이며, 비급여라 비용을 직접 부담해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>같은 약이라도 왜 처방받았는지에 따라 달라져요.</figcaption>
 </figure>
 
@@ -201,7 +201,7 @@ localSources:
 ## 마운자로 보험적용 급여 여부
 
 <figure class="shot">
-  <a href="/images/articles/mounjaro-silson-card-2.webp" class="shot__zoom"><img src="/images/articles/mounjaro-silson-card-2.webp" width="800" height="419" alt="마운자로 급여 여부와 가격. 2026년 11월 7일 기준 건강보험 급여가 되지 않는 비급여 약이고 당뇨병 치료 목적이어도 마찬가지예요. 2025년 8월 출시 당시 가장 낮은 용량 2.5mg 한 달 분이 약 29만원에서 35만원에 판매됐다고 보도됐어요. 급여 등재 가격 협상은 2026년 5월에 결렬됐고 다시 결정을 신청한 상태라고 보도됐어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/mounjaro-silson-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/mounjaro-silson-card-2.webp" width="800" height="419"><img src="/images/articles/mounjaro-silson-card-2-m.webp" width="600" height="693" alt="마운자로 급여 여부와 가격. 2026년 11월 7일 기준 건강보험 급여가 되지 않는 비급여 약이고 당뇨병 치료 목적이어도 마찬가지예요. 2025년 8월 출시 당시 가장 낮은 용량 2.5mg 한 달 분이 약 29만원에서 35만원에 판매됐다고 보도됐어요. 급여 등재 가격 협상은 2026년 5월에 결렬됐고 다시 결정을 신청한 상태라고 보도됐어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>용량이 올라가면 더 비싸질 수 있어요.</figcaption>
 </figure>
 
@@ -218,7 +218,7 @@ localSources:
 ## 마운자로 실손보험 청구 받는 법
 
 <figure class="shot">
-  <a href="/images/articles/mounjaro-silson-card-3.webp" class="shot__zoom"><img src="/images/articles/mounjaro-silson-card-3.webp" width="800" height="657" alt="마운자로 실비 청구 서류. 제2형 당뇨병 치료 목적일 때 질병코드가 적힌 진단서, 처방전, 진료비 세부내역서, 약제비 영수증을 내고 보험사가 요청하면 의사 소견서도 내요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/mounjaro-silson-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/mounjaro-silson-card-3.webp" width="800" height="657"><img src="/images/articles/mounjaro-silson-card-3-m.webp" width="600" height="770" alt="마운자로 실비 청구 서류. 제2형 당뇨병 치료 목적일 때 질병코드가 적힌 진단서, 처방전, 진료비 세부내역서, 약제비 영수증을 내고 보험사가 요청하면 의사 소견서도 내요." loading="lazy" decoding="async"></picture></a>
   <figcaption>보험사가 당화혈색소 같은 검사 결과를 더 달라고 하기도 해요.</figcaption>
 </figure>
 
@@ -247,7 +247,7 @@ localSources:
 ## 마운자로 실비 청구 주의할 점
 
 <figure class="shot">
-  <a href="/images/articles/mounjaro-silson-card-4.webp" class="shot__zoom"><img src="/images/articles/mounjaro-silson-card-4.webp" width="800" height="396" alt="마운자로 실손 청구 건수. 대형 손해보험사 4곳의 청구 건수가 2025년 8월 24건에서 2026년 2월 3,264건으로 약 136배 늘었다고 보도됐어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/mounjaro-silson-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/mounjaro-silson-card-4.webp" width="800" height="396"><img src="/images/articles/mounjaro-silson-card-4-m.webp" width="600" height="461" alt="마운자로 실손 청구 건수. 대형 손해보험사 4곳의 청구 건수가 2025년 8월 24건에서 2026년 2월 3,264건으로 약 136배 늘었다고 보도됐어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>약 136배 늘면서 보험사와 금융감독원이 단속을 강화했어요.</figcaption>
 </figure>
 

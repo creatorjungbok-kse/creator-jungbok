@@ -105,7 +105,7 @@ localSources:
 ## 인스타 릴스 만들기 전에 알아 둘 것
 
 <figure class="shot">
-  <a href="/images/articles/instagram-reels-card-1.webp" class="shot__zoom"><img src="/images/articles/instagram-reels-card-1.webp" width="800" height="419" alt="인스타 릴스 지금 기준. 2025년 1월부터 최대 3분까지 올릴 수 있고, 앱에서 바로 75일 뒤까지 예약할 수 있으며, 인스타그램과 에딧 앱 모두 무료예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/instagram-reels-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/instagram-reels-card-1.webp" width="800" height="419"><img src="/images/articles/instagram-reels-card-1-m.webp" width="600" height="693" alt="인스타 릴스 지금 기준. 2025년 1월부터 최대 3분까지 올릴 수 있고, 앱에서 바로 75일 뒤까지 예약할 수 있으며, 인스타그램과 에딧 앱 모두 무료예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>인스타그램 공식 발표와 도움말 기준이에요.</figcaption>
 </figure>
 
@@ -116,7 +116,7 @@ localSources:
 ## 인스타 릴스 만들기 앱에서 하는 법
 
 <figure class="shot">
-  <a href="/images/articles/instagram-reels-card-2.webp" class="shot__zoom"><img src="/images/articles/instagram-reels-card-2.webp" width="800" height="774" alt="인스타 앱에서 릴스 만들기. 1 플러스를 누르고 릴스를 골라요. 2 영상이나 사진을 골라요. 여러 개 골라도 돼요. 3 오디오에서 노래를 검색해 넣어요. 4 문구를 쓰고 공유해요. 예약하려면 고급 설정을 열어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/instagram-reels-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/instagram-reels-card-2.webp" width="800" height="774"><img src="/images/articles/instagram-reels-card-2-m.webp" width="600" height="878" alt="인스타 앱에서 릴스 만들기. 1 플러스를 누르고 릴스를 골라요. 2 영상이나 사진을 골라요. 여러 개 골라도 돼요. 3 오디오에서 노래를 검색해 넣어요. 4 문구를 쓰고 공유해요. 예약하려면 고급 설정을 열어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>메뉴 이름은 앱 버전에 따라 조금 다를 수 있어요.</figcaption>
 </figure>
 
@@ -140,7 +140,7 @@ localSources:
 ## 인스타 릴스 만들기 캡컷 브루로 편집하는 법
 
 <figure class="shot">
-  <a href="/images/articles/instagram-reels-card-3.webp" class="shot__zoom"><img src="/images/articles/instagram-reels-card-3.webp" width="800" height="496" alt="릴스 만드는 두 가지 방법. 처음이라면 인스타 앱에서 설치 없이 노래를 바로 넣고 간단한 자막과 효과를 쓸 수 있어요. 매일 올린다면 캡컷이나 브루로 편집하고 자막을 자동으로 만든 뒤 에딧 앱에서 바로 올리는 방법이 편해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/instagram-reels-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/instagram-reels-card-3.webp" width="800" height="496"><img src="/images/articles/instagram-reels-card-3-m.webp" width="600" height="946" alt="릴스 만드는 두 가지 방법. 처음이라면 인스타 앱에서 설치 없이 노래를 바로 넣고 간단한 자막과 효과를 쓸 수 있어요. 매일 올린다면 캡컷이나 브루로 편집하고 자막을 자동으로 만든 뒤 에딧 앱에서 바로 올리는 방법이 편해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>처음엔 인스타 앱으로 시작해도 충분해요.</figcaption>
 </figure>
 
@@ -172,7 +172,7 @@ localSources:
 ## 인스타 릴스 만들기 안 될 때 확인할 것
 
 <figure class="shot">
-  <a href="/images/articles/instagram-reels-card-4.webp" class="shot__zoom"><img src="/images/articles/instagram-reels-card-4.webp" width="800" height="570" alt="릴스가 안 될 때 확인할 것. 영상 길이가 3분 이하인지, 세로 9대16 비율인지, 예약하려는 계정이 공개 계정인지, 노래가 안 보이면 계정 종류를 확인하세요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/instagram-reels-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/instagram-reels-card-4.webp" width="800" height="570"><img src="/images/articles/instagram-reels-card-4-m.webp" width="600" height="656" alt="릴스가 안 될 때 확인할 것. 영상 길이가 3분 이하인지, 세로 9대16 비율인지, 예약하려는 계정이 공개 계정인지, 노래가 안 보이면 계정 종류를 확인하세요." loading="lazy" decoding="async"></picture></a>
   <figcaption>하나씩 보면 대부분 풀려요.</figcaption>
 </figure>
 

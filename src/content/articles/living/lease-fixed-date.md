@@ -198,7 +198,7 @@ localSources:
 ### 전입신고와 확정일자 차이
 
 <figure class="shot">
-  <a href="/images/articles/lease-fixed-date-card-1.webp" class="shot__zoom"><img src="/images/articles/lease-fixed-date-card-1.webp" width="800" height="536" alt="전입신고와 확정일자 차이. 전입신고는 주민등록을 새 주소로 옮기는 것으로 정부24나 주민센터에서 이사한 날부터 14일 안에 하고 비용은 없으며 입주와 함께 대항력이 생겨요. 확정일자는 계약서에 날짜 도장을 받는 것으로 인터넷등기소나 주민센터에서 하고 정해진 기한은 없으며 방문 600원, 인터넷 500원이고 대항요건과 함께 우선변제권이 생겨요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/lease-fixed-date-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/lease-fixed-date-card-1.webp" width="800" height="536"><img src="/images/articles/lease-fixed-date-card-1-m.webp" width="600" height="1072" alt="전입신고와 확정일자 차이. 전입신고는 주민등록을 새 주소로 옮기는 것으로 정부24나 주민센터에서 이사한 날부터 14일 안에 하고 비용은 없으며 입주와 함께 대항력이 생겨요. 확정일자는 계약서에 날짜 도장을 받는 것으로 인터넷등기소나 주민센터에서 하고 정해진 기한은 없으며 방문 600원, 인터넷 500원이고 대항요건과 함께 우선변제권이 생겨요." loading="lazy" decoding="async"></picture></a>
   <figcaption>두 가지를 모두 갖춰야 우선변제권이 생겨요.</figcaption>
 </figure>
 
@@ -216,7 +216,7 @@ localSources:
 </figure>
 
 <figure class="shot">
-  <a href="/images/articles/lease-fixed-date-card-2.webp" class="shot__zoom"><img src="/images/articles/lease-fixed-date-card-2.webp" width="800" height="913" alt="확정일자 인터넷 신청 순서 5단계. 1 인터넷등기소에 지정 인증서로 로그인, 2 신청 메뉴의 전자확정일자에서 신청서 작성/제출로 들어가기, 3 스캔하거나 찍은 계약서 파일을 올리고 계약 내용 입력, 4 수수료 500원을 내고 제출, 5 신청사건 관리나 신청결과 확인에서 결과 보기." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/lease-fixed-date-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/lease-fixed-date-card-2.webp" width="800" height="913"><img src="/images/articles/lease-fixed-date-card-2-m.webp" width="600" height="1131" alt="확정일자 인터넷 신청 순서 5단계. 1 인터넷등기소에 지정 인증서로 로그인, 2 신청 메뉴의 전자확정일자에서 신청서 작성/제출로 들어가기, 3 스캔하거나 찍은 계약서 파일을 올리고 계약 내용 입력, 4 수수료 500원을 내고 제출, 5 신청사건 관리나 신청결과 확인에서 결과 보기." loading="lazy" decoding="async"></picture></a>
   <figcaption>로그인부터 결과 확인까지 다섯 단계예요.</figcaption>
 </figure>
 
@@ -239,7 +239,7 @@ localSources:
 ## 확정일자 비용과 동사무소 서류
 
 <figure class="shot">
-  <a href="/images/articles/lease-fixed-date-card-3.webp" class="shot__zoom"><img src="/images/articles/lease-fixed-date-card-3.webp" width="800" height="528" alt="확정일자 비용. 주민센터(읍·면사무소, 동 주민센터, 시·군·구 출장소) 방문 1건 600원, 지방법원·지원과 등기소 방문 1건 600원, 대법원 인터넷등기소 1건 500원, 부동산거래 전자계약시스템은 면제예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/lease-fixed-date-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/lease-fixed-date-card-3.webp" width="800" height="528"><img src="/images/articles/lease-fixed-date-card-3-m.webp" width="600" height="849" alt="확정일자 비용. 주민센터(읍·면사무소, 동 주민센터, 시·군·구 출장소) 방문 1건 600원, 지방법원·지원과 등기소 방문 1건 600원, 대법원 인터넷등기소 1건 500원, 부동산거래 전자계약시스템은 면제예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>방문 신청은 계약서가 4장을 넘으면 4장마다 100원이 붙어요.</figcaption>
 </figure>
 
@@ -295,7 +295,7 @@ localSources:
 ## 확정일자 받을 때 순서와 과태료 확인할 것
 
 <figure class="shot">
-  <a href="/images/articles/lease-fixed-date-card-4.webp" class="shot__zoom"><img src="/images/articles/lease-fixed-date-card-4.webp" width="800" height="362" alt="확정일자 우선변제가 시작되는 순서. 확정일자는 이사 전이나 당일에 받고, 입주해서 집을 넘겨받고, 전입신고로 주민등록을 옮기면 다음 날 0시부터 우선변제권이 생겨요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/lease-fixed-date-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/lease-fixed-date-card-4.webp" width="800" height="362"><img src="/images/articles/lease-fixed-date-card-4-m.webp" width="600" height="939" alt="확정일자 우선변제가 시작되는 순서. 확정일자는 이사 전이나 당일에 받고, 입주해서 집을 넘겨받고, 전입신고로 주민등록을 옮기면 다음 날 0시부터 우선변제권이 생겨요." loading="lazy" decoding="async"></picture></a>
   <figcaption>확정일자를 일찍 받아도 시작은 전입신고 다음 날 0시예요.</figcaption>
 </figure>
 

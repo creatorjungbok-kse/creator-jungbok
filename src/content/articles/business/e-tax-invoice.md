@@ -193,7 +193,7 @@ localSources:
 ### 발행 일자와 기간
 
 <figure class="shot">
-  <a href="/images/articles/e-tax-invoice-card-1.webp" class="shot__zoom"><img src="/images/articles/e-tax-invoice-card-1.webp" width="800" height="362" alt="전자세금계산서 발행 기한 3단계. 원칙은 재화·용역을 공급한 공급시기에 발급하고, 월합계·기간합계는 공급일이 속한 달의 다음 달 10일까지 발급해요. 국세청 전송은 발급일 다음 날까지인데 홈택스에서 발급하면 자동으로 전송돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/e-tax-invoice-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/e-tax-invoice-card-1.webp" width="800" height="362"><img src="/images/articles/e-tax-invoice-card-1-m.webp" width="600" height="709" alt="전자세금계산서 발행 기한 3단계. 원칙은 재화·용역을 공급한 공급시기에 발급하고, 월합계·기간합계는 공급일이 속한 달의 다음 달 10일까지 발급해요. 국세청 전송은 발급일 다음 날까지인데 홈택스에서 발급하면 자동으로 전송돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>홈택스에서 발급하면 국세청 전송은 자동이에요.</figcaption>
 </figure>
 
@@ -213,7 +213,7 @@ localSources:
 ## 전자세금계산서 인증서와 보안카드
 
 <figure class="shot">
-  <a href="/images/articles/e-tax-invoice-card-2.webp" class="shot__zoom"><img src="/images/articles/e-tax-invoice-card-2.webp" width="800" height="528" alt="전자세금계산서 전자서명 수단 4가지. 전자세금계산서용 공동인증서는 은행 등 인증기관에서 받고 유료예요. 사업자 범용 공동인증서도 인증기관에서 받고 유료예요. 사업자용 간편인증은 홈택스에서 고르고 2026년 4월부터 홈택스 발급에 쓰여요. 보안카드는 세무서에 가서 신청하고 홈택스와 ARS에서만 써요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/e-tax-invoice-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/e-tax-invoice-card-2.webp" width="800" height="528"><img src="/images/articles/e-tax-invoice-card-2-m.webp" width="600" height="932" alt="전자세금계산서 전자서명 수단 4가지. 전자세금계산서용 공동인증서는 은행 등 인증기관에서 받고 유료예요. 사업자 범용 공동인증서도 인증기관에서 받고 유료예요. 사업자용 간편인증은 홈택스에서 고르고 2026년 4월부터 홈택스 발급에 쓰여요. 보안카드는 세무서에 가서 신청하고 홈택스와 ARS에서만 써요." loading="lazy" decoding="async"></picture></a>
   <figcaption>개인 은행 거래용 공동인증서로는 발급이 안 돼요.</figcaption>
 </figure>
 
@@ -265,7 +265,7 @@ localSources:
 ### 작은 개인사업자라면 세액공제
 
 <figure class="shot">
-  <a href="/images/articles/e-tax-invoice-card-4.webp" class="shot__zoom"><img src="/images/articles/e-tax-invoice-card-4.webp" width="800" height="419" alt="전자세금계산서 발급 세액공제. 직전 연도 사업장별 공급가액이 3억원 미만인 개인사업자와 그해 새로 개업한 개인사업자가 발급하고 기한 안에 전송하면 건당 200원, 연 100만원 한도로 공제받아요. 2027년 12월 31일 발급분까지이고 공제액은 납부할 세액을 넘지 않아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/e-tax-invoice-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/e-tax-invoice-card-4.webp" width="800" height="419"><img src="/images/articles/e-tax-invoice-card-4-m.webp" width="600" height="693" alt="전자세금계산서 발급 세액공제. 직전 연도 사업장별 공급가액이 3억원 미만인 개인사업자와 그해 새로 개업한 개인사업자가 발급하고 기한 안에 전송하면 건당 200원, 연 100만원 한도로 공제받아요. 2027년 12월 31일 발급분까지이고 공제액은 납부할 세액을 넘지 않아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>부가세 신고 때 발급세액공제신고서를 같이 내요.</figcaption>
 </figure>
 
@@ -325,7 +325,7 @@ localSources:
 ### 늦거나 안 하면 가산세
 
 <figure class="shot">
-  <a href="/images/articles/e-tax-invoice-card-3.webp" class="shot__zoom"><img src="/images/articles/e-tax-invoice-card-3.webp" width="800" height="565" alt="세금계산서 가산세율. 공급가액 기준으로 확정신고기한까지도 발급하지 않은 미발급은 2%, 발급시기는 지났지만 확정신고기한까지 발급한 지연발급은 1%, 전자 의무자가 종이 등 전자 외 방법으로 발급하면 1%, 확정신고기한까지도 전송하지 않은 미전송은 0.5%, 확정신고기한까지 전송한 지연전송은 0.3%예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/e-tax-invoice-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/e-tax-invoice-card-3.webp" width="800" height="565"><img src="/images/articles/e-tax-invoice-card-3-m.webp" width="600" height="816" alt="세금계산서 가산세율. 공급가액 기준으로 확정신고기한까지도 발급하지 않은 미발급은 2%, 발급시기는 지났지만 확정신고기한까지 발급한 지연발급은 1%, 전자 의무자가 종이 등 전자 외 방법으로 발급하면 1%, 확정신고기한까지도 전송하지 않은 미전송은 0.5%, 확정신고기한까지 전송한 지연전송은 0.3%예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>아예 안 하면 가산세가 두 배로 커져요.</figcaption>
 </figure>
 

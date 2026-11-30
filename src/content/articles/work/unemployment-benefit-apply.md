@@ -114,7 +114,7 @@ localSources:
 ## 실업급여 신청 순서
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-apply-card-1.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-apply-card-1.webp" width="800" height="913" alt="실업급여 신청 순서. 1단계 회사가 피보험자격 상실신고와 이직확인서를 제출하도록 요청, 2단계 고용24에서 구직 등록, 3단계 고용24 온라인 교육이고 못 들으면 센터 현장 교육, 4단계 신분증을 들고 거주지 관할 고용센터에 방문해 수급자격 인정 신청, 5단계 1주에서 4주마다 실업인정을 받으면 보통 다음 날 입금돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-benefit-apply-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-apply-card-1.webp" width="800" height="913"><img src="/images/articles/unemployment-benefit-apply-card-1-m.webp" width="600" height="1215" alt="실업급여 신청 순서. 1단계 회사가 피보험자격 상실신고와 이직확인서를 제출하도록 요청, 2단계 고용24에서 구직 등록, 3단계 고용24 온라인 교육이고 못 들으면 센터 현장 교육, 4단계 신분증을 들고 거주지 관할 고용센터에 방문해 수급자격 인정 신청, 5단계 1주에서 4주마다 실업인정을 받으면 보통 다음 날 입금돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>고용센터에 꼭 가야 하는 건 수급자격 인정 신청이에요.</figcaption>
 </figure>
 
@@ -151,7 +151,7 @@ localSources:
 ## 실업급여 준비물
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-apply-card-2.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-apply-card-2.webp" width="800" height="657" alt="실업급여 준비물. 신분증을 들고 본인이 직접 신청하고, 실업급여를 받을 계좌번호를 챙겨요. 고용24 구직 등록은 미리 하고 온라인 교육도 가능하면 미리 들어요. 스스로 그만뒀지만 정당한 사유가 있으면 사업주 확인서 같은 증빙이 더 필요할 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-benefit-apply-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-apply-card-2.webp" width="800" height="657"><img src="/images/articles/unemployment-benefit-apply-card-2-m.webp" width="600" height="770" alt="실업급여 준비물. 신분증을 들고 본인이 직접 신청하고, 실업급여를 받을 계좌번호를 챙겨요. 고용24 구직 등록은 미리 하고 온라인 교육도 가능하면 미리 들어요. 스스로 그만뒀지만 정당한 사유가 있으면 사업주 확인서 같은 증빙이 더 필요할 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>대부분은 신분증 하나면 충분해요.</figcaption>
 </figure>
 
@@ -195,7 +195,7 @@ localSources:
 ## 실업급여 온라인·모바일 신청 범위
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-apply-card-3.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-apply-card-3.webp" width="800" height="541" alt="상용근로자 기준 실업급여에서 온라인으로 되는 것과 방문해야 하는 것. 온라인·모바일로는 구직 등록, 수급자격 신청자 온라인 교육, 요건을 갖춘 경우 신청서 미리 제출, 출석 차수가 아닌 실업인정을 해요. 고용센터 방문이 필수인 것은 신분증을 지참한 수급자격 인정 신청과 1차·4차·8차 같은 출석 차수 실업인정이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-benefit-apply-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-apply-card-3.webp" width="800" height="541"><img src="/images/articles/unemployment-benefit-apply-card-3-m.webp" width="600" height="925" alt="상용근로자 기준 실업급여에서 온라인으로 되는 것과 방문해야 하는 것. 온라인·모바일로는 구직 등록, 수급자격 신청자 온라인 교육, 요건을 갖춘 경우 신청서 미리 제출, 출석 차수가 아닌 실업인정을 해요. 고용센터 방문이 필수인 것은 신분증을 지참한 수급자격 인정 신청과 1차·4차·8차 같은 출석 차수 실업인정이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>온라인으로 준비하고, 신청은 한 번 방문해요.</figcaption>
 </figure>
 
@@ -244,7 +244,7 @@ localSources:
 ## 실업급여 신청기간은 1년
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-apply-card-4.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-apply-card-4.webp" width="800" height="419" alt="실업급여 신청기간. 마지막 근무일 다음 날부터 1년이 지나면 받을 일수가 남아 있어도 더 받을 수 없어요. 실업 신고 뒤 7일은 대기기간이라 지급되지 않아요. 임신·출산·질병·부상 등으로 수급기간 연기 신고를 하면 늘어난 기간까지 합쳐 최대 4년이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-benefit-apply-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-apply-card-4.webp" width="800" height="419"><img src="/images/articles/unemployment-benefit-apply-card-4-m.webp" width="600" height="693" alt="실업급여 신청기간. 마지막 근무일 다음 날부터 1년이 지나면 받을 일수가 남아 있어도 더 받을 수 없어요. 실업 신고 뒤 7일은 대기기간이라 지급되지 않아요. 임신·출산·질병·부상 등으로 수급기간 연기 신고를 하면 늘어난 기간까지 합쳐 최대 4년이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>퇴사하자마자 시작하는 게 가장 큰 차이를 만들어요.</figcaption>
 </figure>
 

@@ -116,7 +116,7 @@ localSources:
 ## 힉스필드 무료로 쓸 수 있는 것
 
 <figure class="shot">
-  <a href="/images/articles/higgsfield-card-1.webp" class="shot__zoom"><img src="/images/articles/higgsfield-card-1.webp" width="800" height="496" alt="힉스필드 무료와 유료 차이. 무료는 가입하면 바로 쓰지만 매달 주는 크레딧이 없고 워터마크가 붙을 수 있으며 한 번에 1개씩만 만들어요. 유료는 구독 플랜으로 매달 크레딧이 충전되고 워터마크 없이 저장하며 더 많은 모델을 쓸 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/higgsfield-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/higgsfield-card-1.webp" width="800" height="496"><img src="/images/articles/higgsfield-card-1-m.webp" width="600" height="946" alt="힉스필드 무료와 유료 차이. 무료는 가입하면 바로 쓰지만 매달 주는 크레딧이 없고 워터마크가 붙을 수 있으며 한 번에 1개씩만 만들어요. 유료는 구독 플랜으로 매달 크레딧이 충전되고 워터마크 없이 저장하며 더 많은 모델을 쓸 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>무료로 열린 모델도 크레딧은 차감돼요.</figcaption>
 </figure>
 
@@ -138,7 +138,7 @@ localSources:
 ## 힉스필드 요금제 가격
 
 <figure class="shot">
-  <a href="/images/articles/higgsfield-card-5.webp" class="shot__zoom"><img src="/images/articles/higgsfield-card-5.webp" width="800" height="455" alt="힉스필드 요금제 가격. 월간 결제 정가 기준으로 스타터는 월 270크레딧에 월 19달러, 플러스는 월 1,200크레딧에 월 59달러, 울트라는 월 3,000크레딧에 월 129달러예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/higgsfield-card-5.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/higgsfield-card-5.webp" width="800" height="455"><img src="/images/articles/higgsfield-card-5-m.webp" width="600" height="693" alt="힉스필드 요금제 가격. 월간 결제 정가 기준으로 스타터는 월 270크레딧에 월 19달러, 플러스는 월 1,200크레딧에 월 59달러, 울트라는 월 3,000크레딧에 월 129달러예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>연간 결제나 할인 행사 때는 더 싸져요.</figcaption>
 </figure>
 
@@ -161,7 +161,7 @@ localSources:
 ## 힉스필드 크레딧 아끼는 법
 
 <figure class="shot">
-  <a href="/images/articles/higgsfield-card-2.webp" class="shot__zoom"><img src="/images/articles/higgsfield-card-2.webp" width="800" height="570" alt="힉스필드 크레딧 아끼는 법. 작은 화질로 먼저 테스트하고, 프롬프트를 주인공 행동 배경 카메라 분위기 순서로 쓰고, 다시 만들 때는 한 번에 하나씩만 바꾸고, 생성 버튼에 표시된 크레딧을 확인하세요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/higgsfield-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/higgsfield-card-2.webp" width="800" height="570"><img src="/images/articles/higgsfield-card-2-m.webp" width="600" height="656" alt="힉스필드 크레딧 아끼는 법. 작은 화질로 먼저 테스트하고, 프롬프트를 주인공 행동 배경 카메라 분위기 순서로 쓰고, 다시 만들 때는 한 번에 하나씩만 바꾸고, 생성 버튼에 표시된 크레딧을 확인하세요." loading="lazy" decoding="async"></picture></a>
   <figcaption>생성 버튼에 이번에 쓸 크레딧이 표시돼요.</figcaption>
 </figure>
 
@@ -177,7 +177,7 @@ localSources:
 ## 힉스필드 구독취소 방법
 
 <figure class="shot">
-  <a href="/images/articles/higgsfield-card-3.webp" class="shot__zoom"><img src="/images/articles/higgsfield-card-3.webp" width="800" height="774" alt="힉스필드 구독취소 방법. 1 프로필 사진을 눌러 Manage Account를 골라요. 2 Subscription을 열고 Plan Settings까지 내려요. 3 Manage Subscription에서 Show를 눌러요. 4 Cancel Subscription을 누르면 자동 결제가 꺼져요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/higgsfield-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/higgsfield-card-3.webp" width="800" height="774"><img src="/images/articles/higgsfield-card-3-m.webp" width="600" height="927" alt="힉스필드 구독취소 방법. 1 프로필 사진을 눌러 Manage Account를 골라요. 2 Subscription을 열고 Plan Settings까지 내려요. 3 Manage Subscription에서 Show를 눌러요. 4 Cancel Subscription을 누르면 자동 결제가 꺼져요." loading="lazy" decoding="async"></picture></a>
   <figcaption>취소해도 남은 기간까지는 계속 쓸 수 있어요.</figcaption>
 </figure>
 
@@ -191,7 +191,7 @@ localSources:
 ### 구독취소하면 남은 크레딧은
 
 <figure class="shot">
-  <a href="/images/articles/higgsfield-card-4.webp" class="shot__zoom"><img src="/images/articles/higgsfield-card-4.webp" width="800" height="455" alt="구독취소 뒤 크레딧. 구독 크레딧은 결제 기간이 끝나면 사라지고, 따로 산 크레딧 팩은 무료 모델에서 90일까지, 프로모션 크레딧은 만료일까지 쓸 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/higgsfield-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/higgsfield-card-4.webp" width="800" height="455"><img src="/images/articles/higgsfield-card-4-m.webp" width="600" height="693" alt="구독취소 뒤 크레딧. 구독 크레딧은 결제 기간이 끝나면 사라지고, 따로 산 크레딧 팩은 무료 모델에서 90일까지, 프로모션 크레딧은 만료일까지 쓸 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>취소 전에 남은 구독 크레딧을 먼저 쓰세요.</figcaption>
 </figure>
 

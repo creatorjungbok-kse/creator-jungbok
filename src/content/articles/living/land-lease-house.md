@@ -168,7 +168,7 @@ localSources:
 ## 토지임대부 주택 분양 고덕강일3단지
 
 <figure class="shot">
-  <a href="/images/articles/land-lease-house-card-1.webp" class="shot__zoom"><img src="/images/articles/land-lease-house-card-1.webp" width="800" height="601" alt="토지임대부 주택 고덕강일3단지. 전용 49㎡는 건물 분양가 2억8천만원부터 3억2천만원, 월 토지임대료 42만6,000원이에요. 전용 59㎡는 3억4천만원부터 3억9천만원, 월 토지임대료 51만1,500원이에요. 전체 1,305가구 중 사전청약 당첨자 몫 592가구를 뺀 713가구를 이번에 새로 뽑아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/land-lease-house-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/land-lease-house-card-1.webp" width="800" height="601"><img src="/images/articles/land-lease-house-card-1-m.webp" width="600" height="1066" alt="토지임대부 주택 고덕강일3단지. 전용 49㎡는 건물 분양가 2억8천만원부터 3억2천만원, 월 토지임대료 42만6,000원이에요. 전용 59㎡는 3억4천만원부터 3억9천만원, 월 토지임대료 51만1,500원이에요. 전체 1,305가구 중 사전청약 당첨자 몫 592가구를 뺀 713가구를 이번에 새로 뽑아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>49㎡는 3억2천만원, 59㎡는 3억9천만원까지 있어요.</figcaption>
 </figure>
 
@@ -193,7 +193,7 @@ localSources:
 ## 토지임대부 주택 장단점
 
 <figure class="shot">
-  <a href="/images/articles/land-lease-house-card-2.webp" class="shot__zoom"><img src="/images/articles/land-lease-house-card-2.webp" width="800" height="541" alt="토지임대부 주택 장단점. 좋은 점은 땅값이 빠져 분양가가 주변 시세보다 크게 낮고, 재계약하면 최대 80년까지 살 수 있고, 10년이 지나면 시장에서 팔고 차익을 가질 수 있다는 것이에요. 아쉬운 점은 분양가와 별도로 매달 토지임대료를 내야 하고, 토지임대료가 2년마다 조정될 수 있고, 5년은 직접 살아야 하며 10년 안에는 공공에 되팔아야 하고, 대출 한도가 일반 아파트보다 작을 수 있다는 것이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/land-lease-house-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/land-lease-house-card-2.webp" width="800" height="541"><img src="/images/articles/land-lease-house-card-2-m.webp" width="600" height="970" alt="토지임대부 주택 장단점. 좋은 점은 땅값이 빠져 분양가가 주변 시세보다 크게 낮고, 재계약하면 최대 80년까지 살 수 있고, 10년이 지나면 시장에서 팔고 차익을 가질 수 있다는 것이에요. 아쉬운 점은 분양가와 별도로 매달 토지임대료를 내야 하고, 토지임대료가 2년마다 조정될 수 있고, 5년은 직접 살아야 하며 10년 안에는 공공에 되팔아야 하고, 대출 한도가 일반 아파트보다 작을 수 있다는 것이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>싼 분양가 대신 매달 임대료와 10년 제한이 따라와요.</figcaption>
 </figure>
 
@@ -208,7 +208,7 @@ localSources:
 ## 토지임대부 주택 매매와 시세차익
 
 <figure class="shot">
-  <a href="/images/articles/land-lease-house-card-3.webp" class="shot__zoom"><img src="/images/articles/land-lease-house-card-3.webp" width="800" height="362" alt="토지임대부 주택 파는 시점별 받는 금액. 5년 안에는 SH·LH 같은 공공에 되팔고 낸 돈에 1년 정기예금 이자를 더해 받아요. 5년부터 10년까지는 공공에 되팔고 낸 돈에 시세차익의 70%를 더해 받아요. 10년 뒤에는 시장에서 자유롭게 팔고 시장 가격을 받아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/land-lease-house-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/land-lease-house-card-3.webp" width="800" height="362"><img src="/images/articles/land-lease-house-card-3-m.webp" width="600" height="770" alt="토지임대부 주택 파는 시점별 받는 금액. 5년 안에는 SH·LH 같은 공공에 되팔고 낸 돈에 1년 정기예금 이자를 더해 받아요. 5년부터 10년까지는 공공에 되팔고 낸 돈에 시세차익의 70%를 더해 받아요. 10년 뒤에는 시장에서 자유롭게 팔고 시장 가격을 받아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>10년이 지나야 일반 아파트처럼 팔 수 있어요.</figcaption>
 </figure>
 
@@ -223,7 +223,7 @@ localSources:
 ### 토지임대부 주택 강남 시세차익 사례
 
 <figure class="shot">
-  <a href="/images/articles/land-lease-house-card-4.webp" class="shot__zoom"><img src="/images/articles/land-lease-house-card-4.webp" width="800" height="453" alt="강남 세곡 토지임대부 주택 84㎡ 시세 변화. 분양 당시 약 2억2천만원에 월 토지임대료 약 35만원이었고, 2020년 거래 사례는 약 11억3천만원, 2021년 호가는 약 13억5천만원이었어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/land-lease-house-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/land-lease-house-card-4.webp" width="800" height="453"><img src="/images/articles/land-lease-house-card-4-m.webp" width="600" height="617" alt="강남 세곡 토지임대부 주택 84㎡ 시세 변화. 분양 당시 약 2억2천만원에 월 토지임대료 약 35만원이었고, 2020년 거래 사례는 약 11억3천만원, 2021년 호가는 약 13억5천만원이었어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>지금 분양하는 주택은 10년 전매제한이 있어서 똑같이 보기 어려워요.</figcaption>
 </figure>
 

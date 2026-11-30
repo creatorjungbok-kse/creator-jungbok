@@ -111,7 +111,7 @@ localSources:
 ## 사진 고화질 변환 무료 사이트 업스케일 미디어
 
 <figure class="shot">
-  <a href="/images/articles/photo-upscale-card-1.webp" class="shot__zoom"><img src="/images/articles/photo-upscale-card-1.webp" width="800" height="419" alt="업스케일 미디어 지금 기준. 가입 없이 하루 1장 무료로 쓸 수 있고, 2배 4배 8배 중에 골라 키우며, 무료로 받아도 워터마크가 없어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/photo-upscale-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/photo-upscale-card-1.webp" width="800" height="419"><img src="/images/articles/photo-upscale-card-1-m.webp" width="600" height="693" alt="업스케일 미디어 지금 기준. 가입 없이 하루 1장 무료로 쓸 수 있고, 2배 4배 8배 중에 골라 키우며, 무료로 받아도 워터마크가 없어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>upscale.media 공식 페이지 기준이에요.</figcaption>
 </figure>
 
@@ -122,7 +122,7 @@ localSources:
 ## 사진 고화질 변환 전에 알아 둘 크기 제한
 
 <figure class="shot">
-  <a href="/images/articles/photo-upscale-card-2.webp" class="shot__zoom"><img src="/images/articles/photo-upscale-card-2.webp" width="800" height="496" alt="업스케일 미디어 원본 사진 최대 크기. 비회원은 2배일 때 5,000×5,000, 4배일 때 2,500×2,500, 8배일 때 1,250×1,250까지 올릴 수 있어요. 로그인하면 2배 10,000×10,000, 4배 5,000×5,000, 8배 2,500×2,500까지 돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/photo-upscale-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/photo-upscale-card-2.webp" width="800" height="496"><img src="/images/articles/photo-upscale-card-2-m.webp" width="600" height="946" alt="업스케일 미디어 원본 사진 최대 크기. 비회원은 2배일 때 5,000×5,000, 4배일 때 2,500×2,500, 8배일 때 1,250×1,250까지 올릴 수 있어요. 로그인하면 2배 10,000×10,000, 4배 5,000×5,000, 8배 2,500×2,500까지 돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>배율을 높일수록 올릴 수 있는 원본 크기는 작아져요.</figcaption>
 </figure>
 
@@ -135,7 +135,7 @@ localSources:
 ## 사진 고화질 변환 PC에서 하는 법
 
 <figure class="shot">
-  <a href="/images/articles/photo-upscale-card-3.webp" class="shot__zoom"><img src="/images/articles/photo-upscale-card-3.webp" width="800" height="774" alt="사진 고화질 변환 PC 순서. 1 upscale.media에 접속해요. 2 Upload Image를 눌러 사진을 골라요. 3 2배 4배 8배 중 배율을 골라요. 4 Download Image를 눌러 저장해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/photo-upscale-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/photo-upscale-card-3.webp" width="800" height="774"><img src="/images/articles/photo-upscale-card-3-m.webp" width="600" height="878" alt="사진 고화질 변환 PC 순서. 1 upscale.media에 접속해요. 2 Upload Image를 눌러 사진을 골라요. 3 2배 4배 8배 중 배율을 골라요. 4 Download Image를 눌러 저장해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>사진을 끌어다 놓아도 올라가요.</figcaption>
 </figure>
 
@@ -167,7 +167,7 @@ localSources:
 ## 사진 고화질 변환 결과가 별로일 때 확인할 것
 
 <figure class="shot">
-  <a href="/images/articles/photo-upscale-card-4.webp" class="shot__zoom"><img src="/images/articles/photo-upscale-card-4.webp" width="800" height="570" alt="결과가 별로일 때 확인할 것. 원본이 너무 작거나 크지 않은지 보고, 배율을 한 단계 낮춰 보고, Enhance Quality를 켜고 비교하고, 캡처본 말고 원본 파일로 다시 올려 보세요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/photo-upscale-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/photo-upscale-card-4.webp" width="800" height="570"><img src="/images/articles/photo-upscale-card-4-m.webp" width="600" height="809" alt="결과가 별로일 때 확인할 것. 원본이 너무 작거나 크지 않은지 보고, 배율을 한 단계 낮춰 보고, Enhance Quality를 켜고 비교하고, 캡처본 말고 원본 파일로 다시 올려 보세요." loading="lazy" decoding="async"></picture></a>
   <figcaption>캡처본보다 원본 파일이 결과가 좋아요.</figcaption>
 </figure>
 

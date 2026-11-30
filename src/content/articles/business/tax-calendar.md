@@ -176,7 +176,7 @@ localSources:
 ## 개인사업자 세금 종류
 
 <figure class="shot">
-  <a href="/images/articles/tax-calendar-card-1.webp" class="shot__zoom"><img src="/images/articles/tax-calendar-card-1.webp" width="800" height="675" alt="개인사업자 세금 종류와 기한. 부가가치세는 과세사업자가 일반과세자 기준 1월·7월 25일에 확정신고해요. 종합소득세는 사업소득이 있는 개인이 다음 해 5월 31일까지, 개인지방소득세는 종합소득세와 같은 기한이에요. 종합소득세 중간예납은 11월 30일까지 고지서로 내요. 원천세는 직원·프리랜서에게 돈을 준 달의 다음 달 10일, 면세사업자 사업장현황신고는 다음 해 2월 10일까지예요. 기한이 토요일·일요일·공휴일이면 그다음 날까지예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/tax-calendar-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/tax-calendar-card-1.webp" width="800" height="675"><img src="/images/articles/tax-calendar-card-1-m.webp" width="600" height="1161" alt="개인사업자 세금 종류와 기한. 부가가치세는 과세사업자가 일반과세자 기준 1월·7월 25일에 확정신고해요. 종합소득세는 사업소득이 있는 개인이 다음 해 5월 31일까지, 개인지방소득세는 종합소득세와 같은 기한이에요. 종합소득세 중간예납은 11월 30일까지 고지서로 내요. 원천세는 직원·프리랜서에게 돈을 준 달의 다음 달 10일, 면세사업자 사업장현황신고는 다음 해 2월 10일까지예요. 기한이 토요일·일요일·공휴일이면 그다음 날까지예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>기한이 주말이나 공휴일이면 그다음 날까지예요.</figcaption>
 </figure>
 
@@ -218,7 +218,7 @@ localSources:
 ### 개인사업자 종합소득세 중간예납
 
 <figure class="shot">
-  <a href="/images/articles/tax-calendar-card-2.webp" class="shot__zoom"><img src="/images/articles/tax-calendar-card-2.webp" width="800" height="444" alt="종합소득세 중간예납 2026. 납부기한은 11월 30일 월요일이고 고지서는 11월 초에 나와요. 세액은 중간예납기준액, 곧 직전 연도 종합소득세 납부세액의 절반이에요. 50만원 미만이면 내지 않아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/tax-calendar-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/tax-calendar-card-2.webp" width="800" height="444"><img src="/images/articles/tax-calendar-card-2-m.webp" width="600" height="754" alt="종합소득세 중간예납 2026. 납부기한은 11월 30일 월요일이고 고지서는 11월 초에 나와요. 세액은 중간예납기준액, 곧 직전 연도 종합소득세 납부세액의 절반이에요. 50만원 미만이면 내지 않아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>1천만원을 넘어 나눠 냈다면 나머지는 2027년 2월 1일까지예요.</figcaption>
 </figure>
 
@@ -231,7 +231,7 @@ localSources:
 ## 부가세 신고 기간은 유형마다 달라요
 
 <figure class="shot">
-  <a href="/images/articles/tax-calendar-card-3.webp" class="shot__zoom"><img src="/images/articles/tax-calendar-card-3.webp" width="800" height="362" alt="개인 일반과세자 부가세 1년 흐름. 1월 25일 2기 확정신고, 4월 25일 고지세액 납부, 7월 25일 1기 확정신고, 10월 25일 고지세액 납부. 예정신고 대상 법인은 4월과 10월에 예정신고·납부를 해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/tax-calendar-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/tax-calendar-card-3.webp" width="800" height="362"><img src="/images/articles/tax-calendar-card-3-m.webp" width="600" height="939" alt="개인 일반과세자 부가세 1년 흐름. 1월 25일 2기 확정신고, 4월 25일 고지세액 납부, 7월 25일 1기 확정신고, 10월 25일 고지세액 납부. 예정신고 대상 법인은 4월과 10월에 예정신고·납부를 해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>4월·10월에는 보통 고지된 세액만 내요.</figcaption>
 </figure>
 
@@ -266,7 +266,7 @@ localSources:
 ## 개인사업자 세금 비율
 
 <figure class="shot">
-  <a href="/images/articles/tax-calendar-card-4.webp" class="shot__zoom"><img src="/images/articles/tax-calendar-card-4.webp" width="800" height="391" alt="종합소득세 계산 예시. 과세표준 3,000만원에 세율 15%를 곱하고 누진공제 126만원을 빼면 산출세액은 324만원이에요. 여기에 개인지방소득세가 그 10%만큼 더 붙어요. 세액공제·감면 전 금액이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/tax-calendar-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/tax-calendar-card-4.webp" width="800" height="391"><img src="/images/articles/tax-calendar-card-4-m.webp" width="600" height="755" alt="종합소득세 계산 예시. 과세표준 3,000만원에 세율 15%를 곱하고 누진공제 126만원을 빼면 산출세액은 324만원이에요. 여기에 개인지방소득세가 그 10%만큼 더 붙어요. 세액공제·감면 전 금액이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>과세표준 × 세율 − 누진공제로 빠르게 계산해요.</figcaption>
 </figure>
 

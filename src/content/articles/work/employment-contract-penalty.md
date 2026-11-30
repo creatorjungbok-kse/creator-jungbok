@@ -151,7 +151,7 @@ localSources:
 근로계약서를 안 쓰거나 핵심 근로조건을 서면으로 주지 않으면 회사(사업주)는 **500만원 이하 벌금** 대상이에요. 기간제·단시간 근로자라면 기간제법상 서면명시 위반으로 과태료 기준도 붙어요.
 
 <figure class="shot">
-  <a href="/images/articles/employment-contract-penalty-card-1.webp" class="shot__zoom"><img src="/images/articles/employment-contract-penalty-card-1.webp" width="800" height="419" alt="근로계약서 미작성 처벌 기준. 근로조건을 서면으로 주지 않으면 회사는 500만원 이하 벌금 대상이고, 기간제·단시간 근로자의 서면명시 위반은 500만원 이하 과태료 대상이에요. 근로감독관 집무규정 조치기준상 먼저 14일 이내 시정기간을 줘요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/employment-contract-penalty-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/employment-contract-penalty-card-1.webp" width="800" height="419"><img src="/images/articles/employment-contract-penalty-card-1-m.webp" width="600" height="730" alt="근로계약서 미작성 처벌 기준. 근로조건을 서면으로 주지 않으면 회사는 500만원 이하 벌금 대상이고, 기간제·단시간 근로자의 서면명시 위반은 500만원 이하 과태료 대상이에요. 근로감독관 집무규정 조치기준상 먼저 14일 이내 시정기간을 줘요." loading="lazy" decoding="async"></picture></a>
   <figcaption>의무는 회사에 있어서 근로자는 처벌받지 않아요.</figcaption>
 </figure>
 
@@ -179,7 +179,7 @@ localSources:
 모든 근로자에게 공통인 근로기준법 기준이에요. 회사는 근로계약을 맺을 때 아래 내용을 알려야 하고, 카드에 있는 네 가지는 서면으로 줘야 해요.
 
 <figure class="shot">
-  <a href="/images/articles/employment-contract-penalty-card-2.webp" class="shot__zoom"><img src="/images/articles/employment-contract-penalty-card-2.webp" width="800" height="570" alt="근로계약서에 서면으로 꼭 적어 줘야 하는 항목. 임금의 구성항목·계산방법·지급방법, 소정근로시간, 휴일(주휴일), 연차유급휴가예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/employment-contract-penalty-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/employment-contract-penalty-card-2.webp" width="800" height="570"><img src="/images/articles/employment-contract-penalty-card-2-m.webp" width="600" height="702" alt="근로계약서에 서면으로 꼭 적어 줘야 하는 항목. 임금의 구성항목·계산방법·지급방법, 소정근로시간, 휴일(주휴일), 연차유급휴가예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>계약 내용을 바꿀 때도 서면으로 줘야 해요.</figcaption>
 </figure>
 
@@ -231,7 +231,7 @@ localSources:
 근로계약서를 못 받았다면 사업장 관할 **지방고용노동관서에 진정**을 내요. 노동포털에서 온라인으로 내거나 직접 가면 돼요.
 
 <figure class="shot">
-  <a href="/images/articles/employment-contract-penalty-card-3.webp" class="shot__zoom"><img src="/images/articles/employment-contract-penalty-card-3.webp" width="800" height="362" alt="근로계약서 미작성 신고 흐름. 출퇴근 기록, 임금 통장 내역, 시급·근무시간을 주고받은 메시지 같은 자료를 모으고, 노동포털 온라인이나 방문으로 사업장 관할 지방고용노동관서에 진정을 내면 노동청이 사실관계를 확인해 판단해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/employment-contract-penalty-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/employment-contract-penalty-card-3.webp" width="800" height="362"><img src="/images/articles/employment-contract-penalty-card-3-m.webp" width="600" height="770" alt="근로계약서 미작성 신고 흐름. 출퇴근 기록, 임금 통장 내역, 시급·근무시간을 주고받은 메시지 같은 자료를 모으고, 노동포털 온라인이나 방문으로 사업장 관할 지방고용노동관서에 진정을 내면 노동청이 사실관계를 확인해 판단해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>상담은 고용노동부 고객상담센터 1350에서 받아요.</figcaption>
 </figure>
 
@@ -286,7 +286,7 @@ localSources:
 "중도 퇴사하면 위약금 OO만원"처럼 근로계약을 안 지킬 때 낼 위약금이나 손해배상액을 미리 정하는 계약은 할 수 없어요. 어기면 이것도 500만원 이하 벌금 대상이에요.
 
 <figure class="shot">
-  <a href="/images/articles/employment-contract-penalty-card-4.webp" class="shot__zoom"><img src="/images/articles/employment-contract-penalty-card-4.webp" width="800" height="433" alt="근로계약서 위약금 조항 기준. 실제로 생긴 손해를 회사가 따로 청구하는 건 다른 문제예요. 중도 퇴사하면 위약금 얼마처럼 근로계약을 지키지 않을 때 낼 위약금이나 손해배상액을 미리 정하는 계약은 할 수 없고, 어기면 500만원 이하 벌금 대상이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/employment-contract-penalty-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/employment-contract-penalty-card-4.webp" width="800" height="433"><img src="/images/articles/employment-contract-penalty-card-4-m.webp" width="600" height="674" alt="근로계약서 위약금 조항 기준. 실제로 생긴 손해를 회사가 따로 청구하는 건 다른 문제예요. 중도 퇴사하면 위약금 얼마처럼 근로계약을 지키지 않을 때 낼 위약금이나 손해배상액을 미리 정하는 계약은 할 수 없고, 어기면 500만원 이하 벌금 대상이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>위약 예정 위반은 시정기간 없이 바로 범죄인지 대상이에요.</figcaption>
 </figure>
 

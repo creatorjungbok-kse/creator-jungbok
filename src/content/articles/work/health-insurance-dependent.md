@@ -168,7 +168,7 @@ localSources:
 ## 건강보험 피부양자 조건
 
 <figure class="shot">
-  <a href="/images/articles/health-insurance-dependent-card-1.webp" class="shot__zoom"><img src="/images/articles/health-insurance-dependent-card-1.webp" width="800" height="419" alt="건강보험 피부양자 기준 숫자. 모든 소득 합계가 연 2천만원 이하여야 한다. 사업자등록이 없고 사업소득이 연 500만원 이하이면 사업소득이 없는 것으로 본다. 형제·자매를 뺀 가족은 재산세 과세표준 합계 5억4천만원 이하여야 한다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/health-insurance-dependent-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/health-insurance-dependent-card-1.webp" width="800" height="419"><img src="/images/articles/health-insurance-dependent-card-1-m.webp" width="600" height="754" alt="건강보험 피부양자 기준 숫자. 모든 소득 합계가 연 2천만원 이하여야 한다. 사업자등록이 없고 사업소득이 연 500만원 이하이면 사업소득이 없는 것으로 본다. 형제·자매를 뺀 가족은 재산세 과세표준 합계 5억4천만원 이하여야 한다." loading="lazy" decoding="async"></picture></a>
   <figcaption>셋 중 하나라도 못 갖추면 피부양자가 될 수 없어요.</figcaption>
 </figure>
 
@@ -204,7 +204,7 @@ localSources:
 ### 피부양자 재산 조건
 
 <figure class="shot">
-  <a href="/images/articles/health-insurance-dependent-card-2.webp" class="shot__zoom"><img src="/images/articles/health-insurance-dependent-card-2.webp" width="800" height="455" alt="건강보험 피부양자 재산 기준, 재산세 과세표준 합계. 형제·자매를 뺀 가족은 5억4천만원 이하다. 형제·자매를 뺀 가족이 5억4천만원 초과 9억원 이하이면 연간 소득 합계 1천만원 이하일 때만 인정된다. 형제·자매는 1억8천만원 이하다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/health-insurance-dependent-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/health-insurance-dependent-card-2.webp" width="800" height="455"><img src="/images/articles/health-insurance-dependent-card-2-m.webp" width="600" height="922" alt="건강보험 피부양자 재산 기준, 재산세 과세표준 합계. 형제·자매를 뺀 가족은 5억4천만원 이하다. 형제·자매를 뺀 가족이 5억4천만원 초과 9억원 이하이면 연간 소득 합계 1천만원 이하일 때만 인정된다. 형제·자매는 1억8천만원 이하다." loading="lazy" decoding="async"></picture></a>
   <figcaption>과세표준은 공시가격이 아니라 재산세 고지서에 적힌 금액이에요.</figcaption>
 </figure>
 
@@ -251,7 +251,7 @@ localSources:
 ## 건강보험 피부양자 등록 방법
 
 <figure class="shot">
-  <a href="/images/articles/health-insurance-dependent-card-3.webp" class="shot__zoom"><img src="/images/articles/health-insurance-dependent-card-3.webp" width="800" height="913" alt="건강보험 피부양자 등록 방법 5단계. 1 공단 피부양자 취득 가능 여부 조회로 조건을 점검한다. 2 직장가입자가 건강보험 홈페이지나 The건강보험 앱에 로그인한다. 3 피부양자 자격취득 및 상실신고 메뉴에서 신고한다. 4 관계가 확인되지 않으면 가족관계증명서를 첨부한다. 5 공단이 확인한 뒤 등록되고, 기준에 맞지 않으면 반려될 수 있다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/health-insurance-dependent-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/health-insurance-dependent-card-3.webp" width="800" height="913"><img src="/images/articles/health-insurance-dependent-card-3-m.webp" width="600" height="1193" alt="건강보험 피부양자 등록 방법 5단계. 1 공단 피부양자 취득 가능 여부 조회로 조건을 점검한다. 2 직장가입자가 건강보험 홈페이지나 The건강보험 앱에 로그인한다. 3 피부양자 자격취득 및 상실신고 메뉴에서 신고한다. 4 관계가 확인되지 않으면 가족관계증명서를 첨부한다. 5 공단이 확인한 뒤 등록되고, 기준에 맞지 않으면 반려될 수 있다." loading="lazy" decoding="async"></picture></a>
   <figcaption>자격취득일부터 14일 안에 신고하는 게 원칙이에요.</figcaption>
 </figure>
 
@@ -315,7 +315,7 @@ localSources:
 ## 건강보험 피부양자 자격 상실 기준
 
 <figure class="shot">
-  <a href="/images/articles/health-insurance-dependent-card-4.webp" class="shot__zoom"><img src="/images/articles/health-insurance-dependent-card-4.webp" width="800" height="657" alt="건강보험 피부양자 탈락 점검 목록. 공적연금을 받기 시작하거나 수령액이 늘었을 때, 사업자등록을 했을 때, 주택을 세놓아 임대소득이 생겼을 때, 배우자에게 소득이 생겼을 때, 재산세 과세표준이 올랐을 때 요건을 다시 확인한다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/health-insurance-dependent-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/health-insurance-dependent-card-4.webp" width="800" height="657"><img src="/images/articles/health-insurance-dependent-card-4-m.webp" width="600" height="831" alt="건강보험 피부양자 탈락 점검 목록. 공적연금을 받기 시작하거나 수령액이 늘었을 때, 사업자등록을 했을 때, 주택을 세놓아 임대소득이 생겼을 때, 배우자에게 소득이 생겼을 때, 재산세 과세표준이 올랐을 때 요건을 다시 확인한다." loading="lazy" decoding="async"></picture></a>
   <figcaption>매년 11월 새 자료가 반영될 때 바뀌는 경우가 많아요.</figcaption>
 </figure>
 

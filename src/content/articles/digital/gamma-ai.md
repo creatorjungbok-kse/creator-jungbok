@@ -125,7 +125,7 @@ localSources:
 ## 감마 AI PPT 저장하는 법
 
 <figure class="shot">
-  <a href="/images/articles/gamma-ai-card-2.webp" class="shot__zoom"><img src="/images/articles/gamma-ai-card-2.webp" width="800" height="774" alt="감마 PPT 저장하는 법. 1 오른쪽 위 Share나 점 3개 메뉴를 눌러요. 2 Export를 눌러요. 3 PPTX, PDF, 구글 슬라이드 중 형식을 골라요. 4 내려받아 파워포인트에서 열어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/gamma-ai-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/gamma-ai-card-2.webp" width="800" height="774"><img src="/images/articles/gamma-ai-card-2-m.webp" width="600" height="878" alt="감마 PPT 저장하는 법. 1 오른쪽 위 Share나 점 3개 메뉴를 눌러요. 2 Export를 눌러요. 3 PPTX, PDF, 구글 슬라이드 중 형식을 골라요. 4 내려받아 파워포인트에서 열어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>앱에서는 PDF, 파워포인트, PNG만 돼요.</figcaption>
 </figure>
 
@@ -139,7 +139,7 @@ localSources:
 ## 감마 AI 무료와 유료 차이
 
 <figure class="shot">
-  <a href="/images/articles/gamma-ai-card-1.webp" class="shot__zoom"><img src="/images/articles/gamma-ai-card-1.webp" width="800" height="496" alt="감마 무료와 유료 차이. 무료는 가입하면 400크레딧을 한 번 주고 PDF나 PPT로 저장하면 감마 배지가 붙으며 크레딧을 더 살 수 없어요. 유료 플러스 프로 울트라는 매달 크레딧이 충전되고 배지 없이 저장하며 크레딧을 더 살 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/gamma-ai-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/gamma-ai-card-1.webp" width="800" height="496"><img src="/images/articles/gamma-ai-card-1-m.webp" width="600" height="946" alt="감마 무료와 유료 차이. 무료는 가입하면 400크레딧을 한 번 주고 PDF나 PPT로 저장하면 감마 배지가 붙으며 크레딧을 더 살 수 없어요. 유료 플러스 프로 울트라는 매달 크레딧이 충전되고 배지 없이 저장하며 크레딧을 더 살 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>무료 400크레딧은 매달 다시 채워지지 않아요.</figcaption>
 </figure>
 
@@ -150,7 +150,7 @@ localSources:
 ## 감마 AI 유료 가격과 크레딧
 
 <figure class="shot">
-  <a href="/images/articles/gamma-ai-card-3.webp" class="shot__zoom"><img src="/images/articles/gamma-ai-card-3.webp" width="800" height="455" alt="감마 AI 유료 가격. 연간 결제 기준으로 플러스는 월 1,500크레딧에 월 10달러, 프로는 월 4,000크레딧에 월 20달러, 울트라는 월 20,000크레딧에 월 99달러예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/gamma-ai-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/gamma-ai-card-3.webp" width="800" height="455"><img src="/images/articles/gamma-ai-card-3-m.webp" width="600" height="693" alt="감마 AI 유료 가격. 연간 결제 기준으로 플러스는 월 1,500크레딧에 월 10달러, 프로는 월 4,000크레딧에 월 20달러, 울트라는 월 20,000크레딧에 월 99달러예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>월간 결제는 플러스 13달러, 프로 28달러, 울트라 110달러예요.</figcaption>
 </figure>
 
@@ -169,7 +169,7 @@ localSources:
 ## 감마 AI 구독 취소 방법
 
 <figure class="shot">
-  <a href="/images/articles/gamma-ai-card-4.webp" class="shot__zoom"><img src="/images/articles/gamma-ai-card-4.webp" width="800" height="774" alt="감마 구독 취소하는 법. 1 왼쪽 Settings를 눌러요. 폰은 메뉴를 먼저 눌러요. 2 위쪽에서 플랜을 확인해요. Free면 구독이 없는 거예요. 3 Billing을 열어요. 4 맨 아래 Cancel subscription을 눌러요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/gamma-ai-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/gamma-ai-card-4.webp" width="800" height="774"><img src="/images/articles/gamma-ai-card-4-m.webp" width="600" height="878" alt="감마 구독 취소하는 법. 1 왼쪽 Settings를 눌러요. 폰은 메뉴를 먼저 눌러요. 2 위쪽에서 플랜을 확인해요. Free면 구독이 없는 거예요. 3 Billing을 열어요. 4 맨 아래 Cancel subscription을 눌러요." loading="lazy" decoding="async"></picture></a>
   <figcaption>갱신일 30일 전에는 취소해야 다음 결제를 막을 수 있어요.</figcaption>
 </figure>
 

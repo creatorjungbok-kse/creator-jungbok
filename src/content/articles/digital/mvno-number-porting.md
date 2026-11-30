@@ -164,7 +164,7 @@ U+유모바일은 바꾼 달 요금을 바꾸기 전과 후에 쓴 날짜만큼 
 ## 알뜰폰 번호이동 셀프개통 순서
 
 <figure class="shot">
-  <a href="/images/articles/mvno-number-porting-card-1.webp" class="shot__zoom"><img src="/images/articles/mvno-number-porting-card-1.webp" width="800" height="913" alt="알뜰폰 번호이동 셀프개통 순서. 1 가입 유형에서 번호이동을 고르고 요금제 선택, 2 본인 인증 뒤 번호이동 사전동의와 기존 통신사 ARS나 문자 인증, 3 유심 일련번호와 본인 명의 카드나 계좌 입력, 4 개통 요청 뒤 결과 화면이 나올 때까지 창 닫지 않기, 5 개통이 끝난 뒤 유심을 휴대폰에 꽂기. 회사마다 조금 달라요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/mvno-number-porting-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/mvno-number-porting-card-1.webp" width="800" height="913"><img src="/images/articles/mvno-number-porting-card-1-m.webp" width="600" height="1151" alt="알뜰폰 번호이동 셀프개통 순서. 1 가입 유형에서 번호이동을 고르고 요금제 선택, 2 본인 인증 뒤 번호이동 사전동의와 기존 통신사 ARS나 문자 인증, 3 유심 일련번호와 본인 명의 카드나 계좌 입력, 4 개통 요청 뒤 결과 화면이 나올 때까지 창 닫지 않기, 5 개통이 끝난 뒤 유심을 휴대폰에 꽂기. 회사마다 조금 달라요." loading="lazy" decoding="async"></picture></a>
   <figcaption>셀프개통은 대부분 이 순서로 진행돼요.</figcaption>
 </figure>
 
@@ -179,7 +179,7 @@ U+유모바일은 바꾼 달 요금을 바꾸기 전과 후에 쓴 날짜만큼 
 ## 알뜰폰 번호이동 유심과 eSIM 준비
 
 <figure class="shot">
-  <a href="/images/articles/mvno-number-porting-card-2.webp" class="shot__zoom"><img src="/images/articles/mvno-number-porting-card-2.webp" width="800" height="455" alt="알뜰폰 유심과 eSIM 비용 예시. 알뜰폰허브의 한 요금제 상세 화면(10월 25일) 기준으로 일반 유심 0원, NFC 유심 7,700원, eSIM 2,750원이에요. 회사와 요금제마다 달라요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/mvno-number-porting-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/mvno-number-porting-card-2.webp" width="800" height="455"><img src="/images/articles/mvno-number-porting-card-2-m.webp" width="600" height="754" alt="알뜰폰 유심과 eSIM 비용 예시. 알뜰폰허브의 한 요금제 상세 화면(10월 25일) 기준으로 일반 유심 0원, NFC 유심 7,700원, eSIM 2,750원이에요. 회사와 요금제마다 달라요." loading="lazy" decoding="async"></picture></a>
   <figcaption>한 요금제의 예시예요. 회사와 요금제마다 달라요.</figcaption>
 </figure>
 
@@ -192,7 +192,7 @@ eSIM은 실물 유심 없이 휴대폰 안의 칩에 가입 정보를 내려받�
 ## 알뜰폰 번호이동 안 될 때 확인할 것
 
 <figure class="shot">
-  <a href="/images/articles/mvno-number-porting-card-3.webp" class="shot__zoom"><img src="/images/articles/mvno-number-porting-card-3.webp" width="800" height="419" alt="알뜰폰 번호이동 숫자 3가지. 번호이동은 10시부터 20시까지 되고 일요일과 명절 당일은 쉬어요. 번호이동·신규가입·명의변경일로부터 3개월 동안 다시 번호이동이 제한돼요. 번호이동 수수료는 800원이고 부가세 표기는 통신사마다 달라요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/mvno-number-porting-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/mvno-number-porting-card-3.webp" width="800" height="419"><img src="/images/articles/mvno-number-porting-card-3-m.webp" width="600" height="754" alt="알뜰폰 번호이동 숫자 3가지. 번호이동은 10시부터 20시까지 되고 일요일과 명절 당일은 쉬어요. 번호이동·신규가입·명의변경일로부터 3개월 동안 다시 번호이동이 제한돼요. 번호이동 수수료는 800원이고 부가세 표기는 통신사마다 달라요." loading="lazy" decoding="async"></picture></a>
   <figcaption>시간과 3개월 제한부터 확인하세요.</figcaption>
 </figure>
 
@@ -211,7 +211,7 @@ eSIM은 실물 유심 없이 휴대폰 안의 칩에 가입 정보를 내려받�
 ### 기존 통신사 비용
 
 <figure class="shot">
-  <a href="/images/articles/mvno-number-porting-card-4.webp" class="shot__zoom"><img src="/images/articles/mvno-number-porting-card-4.webp" width="800" height="570" alt="번호이동 전에 기존 통신사에서 정리할 것. 남은 휴대폰 할부금을 한 번에 낼지 나눠 낼지 고르고, 약정 중 해지면 할인반환금이 생길 수 있고, 이번 달 쓴 요금과 미납금을 정리하고, 명의도용방지서비스 가입 여부를 확인해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/mvno-number-porting-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/mvno-number-porting-card-4.webp" width="800" height="570"><img src="/images/articles/mvno-number-porting-card-4-m.webp" width="600" height="748" alt="번호이동 전에 기존 통신사에서 정리할 것. 남은 휴대폰 할부금을 한 번에 낼지 나눠 낼지 고르고, 약정 중 해지면 할인반환금이 생길 수 있고, 이번 달 쓴 요금과 미납금을 정리하고, 명의도용방지서비스 가입 여부를 확인해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>약정이 끝난 뒤 옮기면 반환금 걱정이 줄어요.</figcaption>
 </figure>
 

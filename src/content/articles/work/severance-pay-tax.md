@@ -158,7 +158,7 @@ localSources:
 ### 근속연수에 따라 달라지는 세금
 
 <figure class="shot">
-  <a href="/images/articles/severance-pay-tax-card-1.webp" class="shot__zoom"><img src="/images/articles/severance-pay-tax-card-1.webp" width="800" height="509" alt="퇴직금 5,000만원을 받을 때 근속연수별 세금 비율. 퇴직소득세와 지방소득세를 더한 세금은 3년 근무 4,138,200원으로 8.3%, 5년 근무 2,358,120원으로 4.7%, 10년 근무 748,000원으로 1.5%, 20년 근무는 0원이다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/severance-pay-tax-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-pay-tax-card-1.webp" width="800" height="509"><img src="/images/articles/severance-pay-tax-card-1-m.webp" width="600" height="759" alt="퇴직금 5,000만원을 받을 때 근속연수별 세금 비율. 퇴직소득세와 지방소득세를 더한 세금은 3년 근무 4,138,200원으로 8.3%, 5년 근무 2,358,120원으로 4.7%, 10년 근무 748,000원으로 1.5%, 20년 근무는 0원이다." loading="lazy" decoding="async"></picture></a>
   <figcaption>같은 5,000만원이라도 오래 일할수록 세금이 크게 줄어요.</figcaption>
 </figure>
 
@@ -204,7 +204,7 @@ localSources:
 ## 퇴직금 퇴직소득세 계산 순서
 
 <figure class="shot">
-  <a href="/images/articles/severance-pay-tax-card-2.webp" class="shot__zoom"><img src="/images/articles/severance-pay-tax-card-2.webp" width="800" height="913" alt="퇴직소득세 계산 순서 예시. 10년 근무하고 퇴직금 5,000만원을 받으면 1 근속연수공제 1,500만원을 빼고, 2 근속연수로 나누고 12를 곱한 환산급여는 4,200만원, 3 환산급여공제 2,840만원을 빼면 과세표준 1,360만원, 4 세율 6%를 곱해 81.6만원, 5 12로 나누고 10년을 곱해 퇴직소득세 68만원에 지방소득세 6.8만원을 더하면 74.8만원이다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/severance-pay-tax-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-pay-tax-card-2.webp" width="800" height="913"><img src="/images/articles/severance-pay-tax-card-2-m.webp" width="600" height="1210" alt="퇴직소득세 계산 순서 예시. 10년 근무하고 퇴직금 5,000만원을 받으면 1 근속연수공제 1,500만원을 빼고, 2 근속연수로 나누고 12를 곱한 환산급여는 4,200만원, 3 환산급여공제 2,840만원을 빼면 과세표준 1,360만원, 4 세율 6%를 곱해 81.6만원, 5 12로 나누고 10년을 곱해 퇴직소득세 68만원에 지방소득세 6.8만원을 더하면 74.8만원이다." loading="lazy" decoding="async"></picture></a>
   <figcaption>세금은 74.8만원(약 1.5%), 세후 퇴직금은 약 4,925만원이에요.</figcaption>
 </figure>
 
@@ -245,7 +245,7 @@ localSources:
 ## 퇴직금 일시금과 IRP 세금 떼는 시점
 
 <figure class="shot">
-  <a href="/images/articles/severance-pay-tax-card-3.webp" class="shot__zoom"><img src="/images/articles/severance-pay-tax-card-3.webp" width="800" height="456" alt="퇴직금 일시금과 IRP 세금 차이. 일시금은 회사가 퇴직금을 줄 때 퇴직소득세와 지방소득세를 떼고 주며, 받은 날부터 60일 안에 IRP에 넣으면 뗀 세금을 돌려받는다. IRP 등 연금계좌로 받으면 연금 외로 꺼내기 전까지 세금을 떼지 않고, 연금으로 나눠 받으면 수령 기간에 따라 세금이 30%부터 50%까지 줄어든다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/severance-pay-tax-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-pay-tax-card-3.webp" width="800" height="456"><img src="/images/articles/severance-pay-tax-card-3-m.webp" width="600" height="881" alt="퇴직금 일시금과 IRP 세금 차이. 일시금은 회사가 퇴직금을 줄 때 퇴직소득세와 지방소득세를 떼고 주며, 받은 날부터 60일 안에 IRP에 넣으면 뗀 세금을 돌려받는다. IRP 등 연금계좌로 받으면 연금 외로 꺼내기 전까지 세금을 떼지 않고, 연금으로 나눠 받으면 수령 기간에 따라 세금이 30%부터 50%까지 줄어든다." loading="lazy" decoding="async"></picture></a>
   <figcaption>IRP는 세금을 없애는 게 아니라 꺼낼 때까지 미뤄 줘요.</figcaption>
 </figure>
 
@@ -258,7 +258,7 @@ IRP 같은 연금계좌로 받으면 연금 외로 꺼내기 전까지는 세금
 ### 이미 뗀 퇴직금 세금 환급받는 법
 
 <figure class="shot">
-  <a href="/images/articles/severance-pay-tax-card-4.webp" class="shot__zoom"><img src="/images/articles/severance-pay-tax-card-4.webp" width="800" height="387" alt="이미 뗀 퇴직금 세금을 IRP로 환급받는 순서. 1 퇴사일이 아니라 실제로 받은 날부터 60일 안인지 확인한다. 2 IRP 계좌가 없으면 은행·증권사 앱에서 만든다. 3 IRP에 넣으면서 금융회사에 과세이연계좌신고서를 낸다. 4 금융회사가 신고서를 회사에 보내고 회사가 뗀 세금을 IRP 계좌로 환급한다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/severance-pay-tax-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-pay-tax-card-4.webp" width="800" height="387"><img src="/images/articles/severance-pay-tax-card-4-m.webp" width="600" height="939" alt="이미 뗀 퇴직금 세금을 IRP로 환급받는 순서. 1 퇴사일이 아니라 실제로 받은 날부터 60일 안인지 확인한다. 2 IRP 계좌가 없으면 은행·증권사 앱에서 만든다. 3 IRP에 넣으면서 금융회사에 과세이연계좌신고서를 낸다. 4 금융회사가 신고서를 회사에 보내고 회사가 뗀 세금을 IRP 계좌로 환급한다." loading="lazy" decoding="async"></picture></a>
   <figcaption>환급금은 내 통장이 아니라 IRP 계좌로 들어와요.</figcaption>
 </figure>
 

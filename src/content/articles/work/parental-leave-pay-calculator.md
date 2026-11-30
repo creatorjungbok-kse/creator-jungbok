@@ -114,7 +114,7 @@ localSources:
 ## 2026년 육아휴직급여 월별 지급액
 
 <figure class="shot">
-  <a href="/images/articles/parental-leave-pay-calculator-card-1.webp" class="shot__zoom"><img src="/images/articles/parental-leave-pay-calculator-card-1.webp" width="800" height="528" alt="2026년 육아휴직급여 구간별 지급 기준. 처음 3개월은 월 통상임금의 100%에 상한 250만원이고 한부모는 300만원이에요. 4개월째부터 6개월째는 100%에 상한 200만원, 7개월째부터는 80%에 상한 160만원이에요. 모든 구간에서 한 달 하한은 70만원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/parental-leave-pay-calculator-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/parental-leave-pay-calculator-card-1.webp" width="800" height="528"><img src="/images/articles/parental-leave-pay-calculator-card-1-m.webp" width="600" height="994" alt="2026년 육아휴직급여 구간별 지급 기준. 처음 3개월은 월 통상임금의 100%에 상한 250만원이고 한부모는 300만원이에요. 4개월째부터 6개월째는 100%에 상한 200만원, 7개월째부터는 80%에 상한 160만원이에요. 모든 구간에서 한 달 하한은 70만원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>몇 개월째인지에 따라 지급률과 상한이 달라져요.</figcaption>
 </figure>
 
@@ -156,7 +156,7 @@ localSources:
 자녀가 태어난 뒤 **18개월이 되기 전에 부모가 모두 육아휴직을 시작하면**, 각자 첫 6개월은 통상임금의 100%를 받고 상한도 올라가요. 꼭 같은 기간에 함께 쉬지 않고 차례로 써도 돼요.
 
 <figure class="shot">
-  <a href="/images/articles/parental-leave-pay-calculator-card-2.webp" class="shot__zoom"><img src="/images/articles/parental-leave-pay-calculator-card-2.webp" width="800" height="621" alt="6+6 부모육아휴직제 개월째별 상한. 통상임금의 100%를 주고, 상한은 1개월째와 2개월째 250만원, 3개월째 300만원, 4개월째 350만원, 5개월째 400만원, 6개월째 450만원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/parental-leave-pay-calculator-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/parental-leave-pay-calculator-card-2.webp" width="800" height="621"><img src="/images/articles/parental-leave-pay-calculator-card-2-m.webp" width="600" height="972" alt="6+6 부모육아휴직제 개월째별 상한. 통상임금의 100%를 주고, 상한은 1개월째와 2개월째 250만원, 3개월째 300만원, 4개월째 350만원, 5개월째 400만원, 6개월째 450만원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>적용 개월 수는 두 사람 중 짧게 쓴 쪽에 맞춰져요.</figcaption>
 </figure>
 
@@ -193,7 +193,7 @@ localSources:
 ### 마지막 달은 날수에 비례해요
 
 <figure class="shot">
-  <a href="/images/articles/parental-leave-pay-calculator-card-3.webp" class="shot__zoom"><img src="/images/articles/parental-leave-pay-calculator-card-3.webp" width="800" height="391" alt="다 채우지 못한 마지막 달 계산 예시. 통상임금 300만원으로 3월 1일부터 10일까지 쉬었다면 한 달 금액 2,500,000원에 10을 곱하고 31로 나눠 806,450원이에요. 그 구간이 시작하는 달의 날수로 나누고 10원 미만은 버려요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/parental-leave-pay-calculator-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/parental-leave-pay-calculator-card-3.webp" width="800" height="391"><img src="/images/articles/parental-leave-pay-calculator-card-3-m.webp" width="600" height="755" alt="다 채우지 못한 마지막 달 계산 예시. 통상임금 300만원으로 3월 1일부터 10일까지 쉬었다면 한 달 금액 2,500,000원에 10을 곱하고 31로 나눠 806,450원이에요. 그 구간이 시작하는 달의 날수로 나누고 10원 미만은 버려요." loading="lazy" decoding="async"></picture></a>
   <figcaption>계산기 결과는 고용24 모의계산을 재현한 예상값이에요.</figcaption>
 </figure>
 
@@ -232,7 +232,7 @@ localSources:
 ### 신청 방법과 기한
 
 <figure class="shot">
-  <a href="/images/articles/parental-leave-pay-calculator-card-4.webp" class="shot__zoom"><img src="/images/articles/parental-leave-pay-calculator-card-4.webp" width="800" height="774" alt="육아휴직급여 신청 순서. 먼저 피보험 단위기간 180일과 30일 이상 사용 같은 조건을 확인해요. 육아휴직을 시작하면 시작일 기준 월 통상임금으로 계산하고, 1개월이 지난 뒤 고용24나 고용센터에서 매달 또는 몇 달 치를 모아 신청해요. 육아휴직이 끝난 날부터 12개월 안에 신청하지 않으면 받을 수 없어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/parental-leave-pay-calculator-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/parental-leave-pay-calculator-card-4.webp" width="800" height="774"><img src="/images/articles/parental-leave-pay-calculator-card-4-m.webp" width="600" height="1004" alt="육아휴직급여 신청 순서. 먼저 피보험 단위기간 180일과 30일 이상 사용 같은 조건을 확인해요. 육아휴직을 시작하면 시작일 기준 월 통상임금으로 계산하고, 1개월이 지난 뒤 고용24나 고용센터에서 매달 또는 몇 달 치를 모아 신청해요. 육아휴직이 끝난 날부터 12개월 안에 신청하지 않으면 받을 수 없어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>휴직이 끝난 날부터 12개월이라는 기한만은 꼭 챙기세요.</figcaption>
 </figure>
 

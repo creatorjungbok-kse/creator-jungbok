@@ -139,7 +139,7 @@ localSources:
 ## 조기재취업수당 조건
 
 <figure class="shot">
-  <a href="/images/articles/early-reemployment-allowance-card-1.webp" class="shot__zoom"><img src="/images/articles/early-reemployment-allowance-card-1.webp" width="800" height="570" alt="조기재취업수당 조건 4가지 체크리스트. 실업 신고일부터 14일이 지난 뒤 재취업하고, 재취업 전날 기준 소정급여일수를 절반 이상 남기고(정확히 절반도 포함), 재취업 후 12개월 이상 계속 고용되거나 사업을 하고, 예전 회사 재입사나 미리 약속한 채용 같은 제외 대상이 아니어야 해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/early-reemployment-allowance-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/early-reemployment-allowance-card-1.webp" width="800" height="570"><img src="/images/articles/early-reemployment-allowance-card-1-m.webp" width="600" height="901" alt="조기재취업수당 조건 4가지 체크리스트. 실업 신고일부터 14일이 지난 뒤 재취업하고, 재취업 전날 기준 소정급여일수를 절반 이상 남기고(정확히 절반도 포함), 재취업 후 12개월 이상 계속 고용되거나 사업을 하고, 예전 회사 재입사나 미리 약속한 채용 같은 제외 대상이 아니어야 해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>네 가지를 모두 갖춰야 받을 수 있어요.</figcaption>
 </figure>
 
@@ -166,7 +166,7 @@ localSources:
 ## 조기재취업수당 월급 기준
 
 <figure class="shot">
-  <a href="/images/articles/early-reemployment-allowance-card-2.webp" class="shot__zoom"><img src="/images/articles/early-reemployment-allowance-card-2.webp" width="800" height="496" alt="조기재취업수당 지급 제외 월급 기준 비교. 현행 고시는 재취업 후 월평균 임금이 574만원 이상이면 받을 수 없고 지금 적용 중이에요. 개정 예고안은 월 300만원 이상이면 받을 수 없게 하는 내용으로 아직 확정 전이고, 2026년 11월 1일 시행 예정이며 그 뒤 구직급여 수급자격 인정을 신청한 사람부터 적용될 예정이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/early-reemployment-allowance-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/early-reemployment-allowance-card-2.webp" width="800" height="496"><img src="/images/articles/early-reemployment-allowance-card-2-m.webp" width="600" height="983" alt="조기재취업수당 지급 제외 월급 기준 비교. 현행 고시는 재취업 후 월평균 임금이 574만원 이상이면 받을 수 없고 지금 적용 중이에요. 개정 예고안은 월 300만원 이상이면 받을 수 없게 하는 내용으로 아직 확정 전이고, 2026년 11월 1일 시행 예정이며 그 뒤 구직급여 수급자격 인정을 신청한 사람부터 적용될 예정이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>개정안은 최종 고시가 나와야 적용돼요.</figcaption>
 </figure>
 
@@ -187,7 +187,7 @@ localSources:
 ## 조기재취업수당 금액 계산
 
 <figure class="shot">
-  <a href="/images/articles/early-reemployment-allowance-card-3.webp" class="shot__zoom"><img src="/images/articles/early-reemployment-allowance-card-3.webp" width="800" height="391" alt="조기재취업수당 계산 예시. 2026년 상한인 구직급여일액 68,100원에 남은 소정급여일수 140일의 절반인 70일을 곱하면 4,767,000원이에요. 소정급여일수 180일 중 40일을 받고 재취업한 가정이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/early-reemployment-allowance-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/early-reemployment-allowance-card-3.webp" width="800" height="391"><img src="/images/articles/early-reemployment-allowance-card-3-m.webp" width="600" height="793" alt="조기재취업수당 계산 예시. 2026년 상한인 구직급여일액 68,100원에 남은 소정급여일수 140일의 절반인 70일을 곱하면 4,767,000원이에요. 소정급여일수 180일 중 40일을 받고 재취업한 가정이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>남은 일수는 재취업한 날의 전날 기준으로 세요.</figcaption>
 </figure>
 
@@ -209,7 +209,7 @@ localSources:
 ## 조기재취업수당 신청 방법
 
 <figure class="shot">
-  <a href="/images/articles/early-reemployment-allowance-card-4.webp" class="shot__zoom"><img src="/images/articles/early-reemployment-allowance-card-4.webp" width="800" height="774" alt="조기재취업수당 신청 순서 4단계(근로자로 재취업한 경우). 1단계 남은 급여일수가 절반 이상일 때 재취업해요. 2단계 회사를 옮겨도 끊기지 않으면 인정되는 12개월을 근무해요. 3단계 12개월이 지난 뒤 관할 고용센터에 우편·팩스·인터넷·방문으로 청구서를 내요. 4단계 청구 후 1개월 안에 지급받아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/early-reemployment-allowance-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/early-reemployment-allowance-card-4.webp" width="800" height="774"><img src="/images/articles/early-reemployment-allowance-card-4-m.webp" width="600" height="920" alt="조기재취업수당 신청 순서 4단계(근로자로 재취업한 경우). 1단계 남은 급여일수가 절반 이상일 때 재취업해요. 2단계 회사를 옮겨도 끊기지 않으면 인정되는 12개월을 근무해요. 3단계 12개월이 지난 뒤 관할 고용센터에 우편·팩스·인터넷·방문으로 청구서를 내요. 4단계 청구 후 1개월 안에 지급받아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>재취업하고 12개월이 지나야 청구할 수 있어요.</figcaption>
 </figure>
 

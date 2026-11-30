@@ -123,7 +123,7 @@ localSources:
 ## 사업자번호 조회로 확인할 수 있는 것
 
 <figure class="shot">
-  <a href="/images/articles/business-number-lookup-card-1.webp" class="shot__zoom"><img src="/images/articles/business-number-lookup-card-1.webp" width="800" height="541" alt="사업자번호 조회로 알 수 있는 것과 알 수 없는 것. 홈택스 사업자상태 조회로 계속·휴업·폐업 상태, 폐업일자, 일반·간이·면세 같은 과세유형을 알 수 있어요. 상호, 대표자명, 주소는 나오지 않고 상호명으로 번호를 찾을 수도 없어요. 조회 결과는 법적 증빙이 아니고 세무서 처리 전 변경사항은 반영되지 않아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/business-number-lookup-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-number-lookup-card-1.webp" width="800" height="541"><img src="/images/articles/business-number-lookup-card-1-m.webp" width="600" height="988" alt="사업자번호 조회로 알 수 있는 것과 알 수 없는 것. 홈택스 사업자상태 조회로 계속·휴업·폐업 상태, 폐업일자, 일반·간이·면세 같은 과세유형을 알 수 있어요. 상호, 대표자명, 주소는 나오지 않고 상호명으로 번호를 찾을 수도 없어요. 조회 결과는 법적 증빙이 아니고 세무서 처리 전 변경사항은 반영되지 않아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>상태와 과세유형만 보여 주는 조회예요.</figcaption>
 </figure>
 
@@ -151,7 +151,7 @@ localSources:
 ## 사업자번호 조회 방법
 
 <figure class="shot">
-  <a href="/images/articles/business-number-lookup-card-2.webp" class="shot__zoom"><img src="/images/articles/business-number-lookup-card-2.webp" width="800" height="387" alt="사업자번호 조회 순서 네 단계. 1 홈택스에 들어가요, 로그인은 안 해도 돼요. 2 사업자상태 조회 메뉴로 가요, 검색창에 사업자상태를 넣어도 돼요. 3 사업자등록번호 10자리를 넣어요. 4 조회를 누르면 계속·휴업·폐업 상태와 과세유형이 나와요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/business-number-lookup-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-number-lookup-card-2.webp" width="800" height="387"><img src="/images/articles/business-number-lookup-card-2-m.webp" width="600" height="878" alt="사업자번호 조회 순서 네 단계. 1 홈택스에 들어가요, 로그인은 안 해도 돼요. 2 사업자상태 조회 메뉴로 가요, 검색창에 사업자상태를 넣어도 돼요. 3 사업자등록번호 10자리를 넣어요. 4 조회를 누르면 계속·휴업·폐업 상태와 과세유형이 나와요." loading="lazy" decoding="async"></picture></a>
   <figcaption>번호만 넣고 조회를 누르면 바로 결과가 나와요.</figcaption>
 </figure>
 
@@ -206,7 +206,7 @@ localSources:
 ### 사업자번호 조회 사이트 비즈노 더비즈
 
 <figure class="shot">
-  <a href="/images/articles/business-number-lookup-card-3.webp" class="shot__zoom"><img src="/images/articles/business-number-lookup-card-3.webp" width="800" height="455" alt="사업자번호 조회 사이트 비교. 홈택스 사업자상태 조회는 휴업·폐업 여부와 과세유형을 보여 주는 공식 정보라 거래 전 최종 확인에 써요. 비즈노·더비즈 같은 민간 사이트는 상호·주소·전화번호를 볼 수 있지만 공공 자료를 다시 가공한 참고용이에요. 공정거래위원회 통신판매사업자 조회는 온라인 판매자의 상호·대표자를 볼 수 있지만 통신판매업 신고자만 나와요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/business-number-lookup-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-number-lookup-card-3.webp" width="800" height="455"><img src="/images/articles/business-number-lookup-card-3-m.webp" width="600" height="754" alt="사업자번호 조회 사이트 비교. 홈택스 사업자상태 조회는 휴업·폐업 여부와 과세유형을 보여 주는 공식 정보라 거래 전 최종 확인에 써요. 비즈노·더비즈 같은 민간 사이트는 상호·주소·전화번호를 볼 수 있지만 공공 자료를 다시 가공한 참고용이에요. 공정거래위원회 통신판매사업자 조회는 온라인 판매자의 상호·대표자를 볼 수 있지만 통신판매업 신고자만 나와요." loading="lazy" decoding="async"></picture></a>
   <figcaption>민간 사이트는 참고용, 최종 확인은 홈택스예요.</figcaption>
 </figure>
 
@@ -227,7 +227,7 @@ localSources:
 ### 기업이 여러 곳을 확인한다면
 
 <figure class="shot">
-  <a href="/images/articles/business-number-lookup-card-4.webp" class="shot__zoom"><img src="/images/articles/business-number-lookup-card-4.webp" width="800" height="419" alt="공공데이터포털 국세청 사업자등록정보 진위확인 및 상태조회 서비스. 1회 최대 100건, 하루 100만 건까지 조회할 수 있고 국세청 등록정보와 30분 주기로 맞춰져요. 신규 개업자는 반영까지 하루이틀 걸려요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/business-number-lookup-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-number-lookup-card-4.webp" width="800" height="419"><img src="/images/articles/business-number-lookup-card-4-m.webp" width="600" height="693" alt="공공데이터포털 국세청 사업자등록정보 진위확인 및 상태조회 서비스. 1회 최대 100건, 하루 100만 건까지 조회할 수 있고 국세청 등록정보와 30분 주기로 맞춰져요. 신규 개업자는 반영까지 하루이틀 걸려요." loading="lazy" decoding="async"></picture></a>
   <figcaption>거래처가 많은 기업이 시스템에 연동해서 써요.</figcaption>
 </figure>
 

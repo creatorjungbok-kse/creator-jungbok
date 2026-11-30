@@ -140,7 +140,7 @@ localSources:
 ## 주민등록등본 발급 방법 한눈에
 
 <figure class="shot">
-  <a href="/images/articles/resident-registration-copy-card-1.webp" class="shot__zoom"><img src="/images/articles/resident-registration-copy-card-1.webp" width="800" height="455" alt="주민등록등본 발급 방법별 수수료. 정부24 인터넷·모바일은 본인과 세대원만 24시간 무료로 발급하고, 무인민원발급기는 지문이나 모바일 주민등록증으로 본인확인하고 1통 200원이에요. 주민센터·구청 등 방문은 신분증이 필요하고 대리인은 위임장을 가져가며 1통 400원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/resident-registration-copy-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/resident-registration-copy-card-1.webp" width="800" height="455"><img src="/images/articles/resident-registration-copy-card-1-m.webp" width="600" height="693" alt="주민등록등본 발급 방법별 수수료. 정부24 인터넷·모바일은 본인과 세대원만 24시간 무료로 발급하고, 무인민원발급기는 지문이나 모바일 주민등록증으로 본인확인하고 1통 200원이에요. 주민센터·구청 등 방문은 신분증이 필요하고 대리인은 위임장을 가져가며 1통 400원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>무인발급기 수수료는 자치단체 조례에 따라 다를 수 있어요.</figcaption>
 </figure>
 
@@ -160,7 +160,7 @@ localSources:
 ## 주민등록등본 인터넷 발급
 
 <figure class="shot">
-  <a href="/images/articles/resident-registration-copy-card-2.webp" class="shot__zoom"><img src="/images/articles/resident-registration-copy-card-2.webp" width="800" height="774" alt="정부24에서 주민등록등본을 떼는 4단계. 1단계 주민등록표 등본(초본) 발급 메뉴를 열어요. 2단계 정부24에서 본인인증을 해요. 3단계 등본·초본과 제출처가 요구한 포함 항목을 골라요. 4단계 신청하고 프린터가 연결된 PC에서 출력해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/resident-registration-copy-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/resident-registration-copy-card-2.webp" width="800" height="774"><img src="/images/articles/resident-registration-copy-card-2-m.webp" width="600" height="920" alt="정부24에서 주민등록등본을 떼는 4단계. 1단계 주민등록표 등본(초본) 발급 메뉴를 열어요. 2단계 정부24에서 본인인증을 해요. 3단계 등본·초본과 제출처가 요구한 포함 항목을 골라요. 4단계 신청하고 프린터가 연결된 PC에서 출력해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>메뉴를 열고 본인인증, 항목 선택, 출력 순서로 진행해요.</figcaption>
 </figure>
 
@@ -186,7 +186,7 @@ localSources:
 ### 주민등록등본 PDF 저장 방법
 
 <figure class="shot">
-  <a href="/images/articles/resident-registration-copy-card-3.webp" class="shot__zoom"><img src="/images/articles/resident-registration-copy-card-3.webp" width="800" height="362" alt="휴대폰에서 주민등록등본 발급물을 파일로 저장하는 4단계. 1단계 발급물 화면 왼쪽 위의 저장을 눌러요. 2단계 주민등록번호 앞 6자리로 비밀번호가 설정된다는 알림에서 확인을 눌러요. 3단계 원하는 위치에 내려받아요. 4단계 파일을 열 때 생년월일 6자리를 비밀번호로 넣어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/resident-registration-copy-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/resident-registration-copy-card-3.webp" width="800" height="362"><img src="/images/articles/resident-registration-copy-card-3-m.webp" width="600" height="878" alt="휴대폰에서 주민등록등본 발급물을 파일로 저장하는 4단계. 1단계 발급물 화면 왼쪽 위의 저장을 눌러요. 2단계 주민등록번호 앞 6자리로 비밀번호가 설정된다는 알림에서 확인을 눌러요. 3단계 원하는 위치에 내려받아요. 4단계 파일을 열 때 생년월일 6자리를 비밀번호로 넣어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>파일로 내도 되는지는 제출처에 먼저 물어보세요.</figcaption>
 </figure>
 
@@ -232,7 +232,7 @@ localSources:
 ## 주민등록등본 초본 차이
 
 <figure class="shot">
-  <a href="/images/articles/resident-registration-copy-card-4.webp" class="shot__zoom"><img src="/images/articles/resident-registration-copy-card-4.webp" width="800" height="496" alt="주민등록등본과 초본 차이. 등본은 세대별 주민등록표라 한 세대의 모든 구성원이 나오고 세대원 이름, 세대주와의 관계, 동거인을 넣어요. 초본은 한 사람에 관한 기록이라 그 사람의 상세한 주민등록 사항, 과거 주소 변동 사항, 병역 사항이 나와요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/resident-registration-copy-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/resident-registration-copy-card-4.webp" width="800" height="496"><img src="/images/articles/resident-registration-copy-card-4-m.webp" width="600" height="946" alt="주민등록등본과 초본 차이. 등본은 세대별 주민등록표라 한 세대의 모든 구성원이 나오고 세대원 이름, 세대주와의 관계, 동거인을 넣어요. 초본은 한 사람에 관한 기록이라 그 사람의 상세한 주민등록 사항, 과거 주소 변동 사항, 병역 사항이 나와요." loading="lazy" decoding="async"></picture></a>
   <figcaption>세대 구성은 등본, 한 사람의 주소 이력·병역은 초본이에요.</figcaption>
 </figure>
 

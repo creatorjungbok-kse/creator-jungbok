@@ -151,7 +151,7 @@ localSources:
 원천징수영수증은 회사 같은 원천징수의무자가 월급이나 용역비를 주면서 미리 뗀 세금을 적어 주는 서류예요. 직장인은 근로소득 원천징수영수증, 3.3%를 떼고 받는 프리랜서는 사업소득 원천징수영수증이에요.
 
 <figure class="shot">
-  <a href="/images/articles/withholding-receipt-card-1.webp" class="shot__zoom"><img src="/images/articles/withholding-receipt-card-1.webp" width="800" height="528" alt="원천징수영수증 받는 곳 고르기. 회사 직인이 필요하면 다니는 회사나 퇴사한 회사에 요청하고, 국세청 서류도 되면 소득금액증명을 홈택스·정부24·세무서에서 받고, 내 소득만 보면 되면 홈택스나 손택스에서 지급명세서를 조회하고, 이직했다면 전 회사 영수증을 새 회사 연말정산에 내요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/withholding-receipt-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/withholding-receipt-card-1.webp" width="800" height="528"><img src="/images/articles/withholding-receipt-card-1-m.webp" width="600" height="994" alt="원천징수영수증 받는 곳 고르기. 회사 직인이 필요하면 다니는 회사나 퇴사한 회사에 요청하고, 국세청 서류도 되면 소득금액증명을 홈택스·정부24·세무서에서 받고, 내 소득만 보면 되면 홈택스나 손택스에서 지급명세서를 조회하고, 이직했다면 전 회사 영수증을 새 회사 연말정산에 내요." loading="lazy" decoding="async"></picture></a>
   <figcaption>제출처가 원하는 서류부터 확인하고 받는 곳을 골라요.</figcaption>
 </figure>
 
@@ -186,7 +186,7 @@ localSources:
 ### 귀속연도와 종류 고르고 조회
 
 <figure class="shot">
-  <a href="/images/articles/withholding-receipt-card-2.webp" class="shot__zoom"><img src="/images/articles/withholding-receipt-card-2.webp" width="800" height="774" alt="홈택스 원천징수영수증 조회 순서. 1 귀속연도는 돈을 받은 해로 고르기, 2 지급명세서 종류는 직장인은 근로소득, 3.3%를 떼고 받았다면 사업소득 고르기, 3 조회 누르기, 4 결과에서 회사와 제출일자를 확인하고 보기를 눌러 출력." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/withholding-receipt-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/withholding-receipt-card-2.webp" width="800" height="774"><img src="/images/articles/withholding-receipt-card-2-m.webp" width="600" height="981" alt="홈택스 원천징수영수증 조회 순서. 1 귀속연도는 돈을 받은 해로 고르기, 2 지급명세서 종류는 직장인은 근로소득, 3.3%를 떼고 받았다면 사업소득 고르기, 3 조회 누르기, 4 결과에서 회사와 제출일자를 확인하고 보기를 눌러 출력." loading="lazy" decoding="async"></picture></a>
   <figcaption>나의 소득·연말정산 메뉴에서 네 번만 누르면 돼요.</figcaption>
 </figure>
 
@@ -242,7 +242,7 @@ localSources:
 ## 원천징수영수증 발급 회사에 요청할 때
 
 <figure class="shot">
-  <a href="/images/articles/withholding-receipt-card-3.webp" class="shot__zoom"><img src="/images/articles/withholding-receipt-card-3.webp" width="800" height="419" alt="회사의 원천징수영수증 발급 기한. 계속 근무 중이면 다음 해 2월 말일까지, 중간에 퇴사했으면 퇴사한 달의 급여 지급일이 속하는 달의 다음 달 말일까지, 일용근로자는 급여 지급일이 속하는 달의 다음 달 말일까지예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/withholding-receipt-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/withholding-receipt-card-3.webp" width="800" height="419"><img src="/images/articles/withholding-receipt-card-3-m.webp" width="600" height="754" alt="회사의 원천징수영수증 발급 기한. 계속 근무 중이면 다음 해 2월 말일까지, 중간에 퇴사했으면 퇴사한 달의 급여 지급일이 속하는 달의 다음 달 말일까지, 일용근로자는 급여 지급일이 속하는 달의 다음 달 말일까지예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>퇴사한 회사도 이 기한까지 발급해야 해요.</figcaption>
 </figure>
 
@@ -271,7 +271,7 @@ localSources:
 ## 원천징수영수증 발급 대신 소득금액증명
 
 <figure class="shot">
-  <a href="/images/articles/withholding-receipt-card-4.webp" class="shot__zoom"><img src="/images/articles/withholding-receipt-card-4.webp" width="800" height="496" alt="근로소득 원천징수영수증과 소득금액증명 비교. 원천징수영수증은 회사가 발급하고 그 회사에서 받은 소득을 보여 주며 회사에 요청해요. 소득금액증명은 국세청이 발급하고 과세된 소득금액을 보여 주며 무료로 즉시 나오고 온라인은 본인만 신청해요. 둘 다 외부 제출이 가능해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/withholding-receipt-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/withholding-receipt-card-4.webp" width="800" height="496"><img src="/images/articles/withholding-receipt-card-4-m.webp" width="600" height="944" alt="근로소득 원천징수영수증과 소득금액증명 비교. 원천징수영수증은 회사가 발급하고 그 회사에서 받은 소득을 보여 주며 회사에 요청해요. 소득금액증명은 국세청이 발급하고 과세된 소득금액을 보여 주며 무료로 즉시 나오고 온라인은 본인만 신청해요. 둘 다 외부 제출이 가능해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>제출처가 어느 쪽을 인정하는지 먼저 물어보세요.</figcaption>
 </figure>
 

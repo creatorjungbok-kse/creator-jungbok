@@ -129,7 +129,7 @@ changelog:
 ## 클로드 코드 쓸 수 있는 요금제
 
 <figure class="shot">
-  <a href="/images/articles/claude-code-pricing-card-1.webp" class="shot__zoom"><img src="/images/articles/claude-code-pricing-card-1.webp" width="800" height="528" alt="클로드 코드를 쓸 수 있는 요금제. Free 무료 플랜은 안 되고, Pro와 Max 5x, Max 20x 개인 구독과 Team, Enterprise 구독에는 포함돼 있어요. Console(API) 계정은 사용한 만큼 API 요금이 나가요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/claude-code-pricing-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-code-pricing-card-1.webp" width="800" height="528"><img src="/images/articles/claude-code-pricing-card-1-m.webp" width="600" height="849" alt="클로드 코드를 쓸 수 있는 요금제. Free 무료 플랜은 안 되고, Pro와 Max 5x, Max 20x 개인 구독과 Team, Enterprise 구독에는 포함돼 있어요. Console(API) 계정은 사용한 만큼 API 요금이 나가요." loading="lazy" decoding="async"></picture></a>
   <figcaption>무료 플랜에는 클로드 코드가 없어요.</figcaption>
 </figure>
 
@@ -150,7 +150,7 @@ Max는 월간 결제만 있어요. 원화로 실제 빠져나가는 돈은 카�
 ## 클로드 코드 사용량은 채팅과 함께 차감
 
 <figure class="shot">
-  <a href="/images/articles/claude-code-pricing-card-2.webp" class="shot__zoom"><img src="/images/articles/claude-code-pricing-card-2.webp" width="800" height="570" alt="클로드 코드 사용량 규칙 체크리스트. claude.ai 채팅, 데스크톱 앱, 클로드 코드가 같은 사용량 한도를 나눠 쓰고, 5시간마다 세션 한도가 다시 채워져요. Pro와 Max에는 모든 모델에 걸친 주간 한도도 있고, Max 5x와 20x는 5시간 세션당 Pro의 5배, 20배를 써요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/claude-code-pricing-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-code-pricing-card-2.webp" width="800" height="570"><img src="/images/articles/claude-code-pricing-card-2-m.webp" width="600" height="840" alt="클로드 코드 사용량 규칙 체크리스트. claude.ai 채팅, 데스크톱 앱, 클로드 코드가 같은 사용량 한도를 나눠 쓰고, 5시간마다 세션 한도가 다시 채워져요. Pro와 Max에는 모든 모델에 걸친 주간 한도도 있고, Max 5x와 20x는 5시간 세션당 Pro의 5배, 20배를 써요." loading="lazy" decoding="async"></picture></a>
   <figcaption>클로드 코드를 많이 쓰면 채팅으로 쓸 양도 같이 줄어요.</figcaption>
 </figure>
 
@@ -165,7 +165,7 @@ Max는 월간 결제만 있어요. 원화로 실제 빠져나가는 돈은 카�
 ## 클로드 코드 요금제 추천
 
 <figure class="shot">
-  <a href="/images/articles/claude-code-pricing-card-4.webp" class="shot__zoom"><img src="/images/articles/claude-code-pricing-card-4.webp" width="800" height="456" alt="운영자가 써 본 클로드 코드 요금제 추천. Pro 월 20달러는 클로드 코드가 포함돼 있지만 사업·코딩 작업에는 부족했어요. Max 5x 월 100달러는 사업, 코딩 작업에 적당하고 운영자가 지금 쓰는 요금제예요. Max 20x 월 200달러는 써 봤지만 사용량이 남았고, 웬만큼 방대한 작업이 아니라면 Max 5x부터 추천해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/claude-code-pricing-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-code-pricing-card-4.webp" width="800" height="456"><img src="/images/articles/claude-code-pricing-card-4-m.webp" width="600" height="1126" alt="운영자가 써 본 클로드 코드 요금제 추천. Pro 월 20달러는 클로드 코드가 포함돼 있지만 사업·코딩 작업에는 부족했어요. Max 5x 월 100달러는 사업, 코딩 작업에 적당하고 운영자가 지금 쓰는 요금제예요. Max 20x 월 200달러는 써 봤지만 사용량이 남았고, 웬만큼 방대한 작업이 아니라면 Max 5x부터 추천해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>제가 직접 써 보고 정리한 기준이에요.</figcaption>
 </figure>
 
@@ -182,7 +182,7 @@ Max는 월간 결제만 있어요. 원화로 실제 빠져나가는 돈은 카�
 ## 구독으로 클로드 코드 시작하기
 
 <figure class="shot">
-  <a href="/images/articles/claude-code-pricing-card-3.webp" class="shot__zoom"><img src="/images/articles/claude-code-pricing-card-3.webp" width="800" height="774" alt="Pro·Max 구독으로 클로드 코드를 시작하는 4단계. 1단계 터미널에 공식 설치 명령 한 줄을 입력해 설치해요. 2단계 터미널에서 claude를 입력해 실행해요. 3단계 브라우저 창에서 Pro나 Max 구독 계정으로 로그인해요. 4단계 /status로 로그인 상태를, /usage로 사용량을 확인해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/claude-code-pricing-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-code-pricing-card-3.webp" width="800" height="774"><img src="/images/articles/claude-code-pricing-card-3-m.webp" width="600" height="962" alt="Pro·Max 구독으로 클로드 코드를 시작하는 4단계. 1단계 터미널에 공식 설치 명령 한 줄을 입력해 설치해요. 2단계 터미널에서 claude를 입력해 실행해요. 3단계 브라우저 창에서 Pro나 Max 구독 계정으로 로그인해요. 4단계 /status로 로그인 상태를, /usage로 사용량을 확인해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>설치, 실행, 로그인, 확인 네 단계예요.</figcaption>
 </figure>
 

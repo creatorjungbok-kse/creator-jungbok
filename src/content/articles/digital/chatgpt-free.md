@@ -105,7 +105,7 @@ localSources:
 ## 챗GPT 무료로 할 수 있는 것
 
 <figure class="shot">
-  <a href="/images/articles/chatgpt-free-card-1.webp" class="shot__zoom"><img src="/images/articles/chatgpt-free-card-1.webp" width="800" height="419" alt="챗GPT 요금제 지금 기준. 무료는 GPT-6 대화를 쓰지만 업로드 이미지 등 도구는 제한이 있고, 플러스는 월 20달러로 한도가 늘어나며, 프로는 사용량 3단계 중 골라요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/chatgpt-free-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/chatgpt-free-card-1.webp" width="800" height="419"><img src="/images/articles/chatgpt-free-card-1-m.webp" width="600" height="693" alt="챗GPT 요금제 지금 기준. 무료는 GPT-6 대화를 쓰지만 업로드 이미지 등 도구는 제한이 있고, 플러스는 월 20달러로 한도가 늘어나며, 프로는 사용량 3단계 중 골라요." loading="lazy" decoding="async"></picture></a>
   <figcaption>OpenAI 공식 요금 페이지와 도움말 기준이에요.</figcaption>
 </figure>
 
@@ -130,7 +130,7 @@ localSources:
 ## 챗GPT 무료와 유료 차이
 
 <figure class="shot">
-  <a href="/images/articles/chatgpt-free-card-2.webp" class="shot__zoom"><img src="/images/articles/chatgpt-free-card-2.webp" width="800" height="496" alt="챗GPT 무료와 플러스 차이. 무료는 GPT-6 텍스트 대화를 쓰지만 업로드와 이미지, 딥리서치에 제한이 있어요. 플러스는 월 20달러로 고급 추론 모델, 더 정교한 이미지 생성, 프로젝트와 예약 작업을 쓸 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/chatgpt-free-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/chatgpt-free-card-2.webp" width="800" height="496"><img src="/images/articles/chatgpt-free-card-2-m.webp" width="600" height="1007" alt="챗GPT 무료와 플러스 차이. 무료는 GPT-6 텍스트 대화를 쓰지만 업로드와 이미지, 딥리서치에 제한이 있어요. 플러스는 월 20달러로 고급 추론 모델, 더 정교한 이미지 생성, 프로젝트와 예약 작업을 쓸 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>정확한 한도 숫자는 공개돼 있지 않아요.</figcaption>
 </figure>
 
@@ -141,7 +141,7 @@ localSources:
 ### 고 프로 요금제까지 비교
 
 <figure class="shot">
-  <a href="/images/articles/chatgpt-free-card-3.webp" class="shot__zoom"><img src="/images/articles/chatgpt-free-card-3.webp" width="800" height="528" alt="챗GPT 요금제 한눈에. 무료는 가볍게 묻고 답할 때 0원, 고는 무료보다 한도가 조금 더 많고 광고가 있을 수 있어요. 플러스는 일과 공부에 매일 쓸 때 월 20달러, 프로는 하루 종일 일에 쓸 때 사용량 3단계 중 골라요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/chatgpt-free-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/chatgpt-free-card-3.webp" width="800" height="528"><img src="/images/articles/chatgpt-free-card-3-m.webp" width="600" height="962" alt="챗GPT 요금제 한눈에. 무료는 가볍게 묻고 답할 때 0원, 고는 무료보다 한도가 조금 더 많고 광고가 있을 수 있어요. 플러스는 일과 공부에 매일 쓸 때 월 20달러, 프로는 하루 종일 일에 쓸 때 사용량 3단계 중 골라요." loading="lazy" decoding="async"></picture></a>
   <figcaption>고 요금제는 일부 지역에서만 제공돼요.</figcaption>
 </figure>
 
@@ -152,7 +152,7 @@ localSources:
 ## 챗GPT 플러스로 충분한 경우와 부족한 경우
 
 <figure class="shot">
-  <a href="/images/articles/chatgpt-free-card-4.webp" class="shot__zoom"><img src="/images/articles/chatgpt-free-card-4.webp" width="800" height="570" alt="플러스로 부족한 경우. 자료 수집을 길게 할 때, 앱이나 사이트를 만들 때, 하루 종일 일에 쓸 때, 한도가 자주 찰 때는 더 높은 요금제를 생각해 보세요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/chatgpt-free-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/chatgpt-free-card-4.webp" width="800" height="570"><img src="/images/articles/chatgpt-free-card-4-m.webp" width="600" height="656" alt="플러스로 부족한 경우. 자료 수집을 길게 할 때, 앱이나 사이트를 만들 때, 하루 종일 일에 쓸 때, 한도가 자주 찰 때는 더 높은 요금제를 생각해 보세요." loading="lazy" decoding="async"></picture></a>
   <figcaption>아이디어 얻기나 이미지 생성은 플러스로 충분해요.</figcaption>
 </figure>
 

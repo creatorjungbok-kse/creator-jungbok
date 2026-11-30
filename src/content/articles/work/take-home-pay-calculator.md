@@ -103,7 +103,7 @@ localSources:
 ## 월급·연봉별 실수령액 예시
 
 <figure class="shot">
-  <a href="/images/articles/take-home-pay-calculator-card-1.webp" class="shot__zoom"><img src="/images/articles/take-home-pay-calculator-card-1.webp" width="800" height="913" alt="세전 월급 300만원에서 공제가 빠지는 순서. 비과세 없음, 본인 1명, 원천징수 100% 기준으로 세전 월급 3,000,000원에서 4대보험 291,520원, 소득세 74,350원, 지방소득세 7,430원을 빼면 월 실수령액 2,626,700원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/take-home-pay-calculator-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/take-home-pay-calculator-card-1.webp" width="800" height="913"><img src="/images/articles/take-home-pay-calculator-card-1-m.webp" width="600" height="1029" alt="세전 월급 300만원에서 공제가 빠지는 순서. 비과세 없음, 본인 1명, 원천징수 100% 기준으로 세전 월급 3,000,000원에서 4대보험 291,520원, 소득세 74,350원, 지방소득세 7,430원을 빼면 월 실수령액 2,626,700원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>세전 월급 300만원이면 한 달에 2,626,700원을 받아요.</figcaption>
 </figure>
 
@@ -139,7 +139,7 @@ localSources:
 ## 실수령액 계산 때 월급에서 빠지는 6가지
 
 <figure class="shot">
-  <a href="/images/articles/take-home-pay-calculator-card-2.webp" class="shot__zoom"><img src="/images/articles/take-home-pay-calculator-card-2.webp" width="800" height="675" alt="월급에서 빠지는 6가지와 근로자 부담. 국민연금은 기준소득월액(41만원부터 659만원까지)의 4.75%, 건강보험은 보수월액의 3.595%, 장기요양보험은 건강보험료의 13.14%, 고용보험은 보수의 0.9%, 소득세는 근로소득 간이세액표로 과세 대상 급여와 공제대상가족 수에 따라, 지방소득세는 소득세의 10%예요. 4대보험 요율은 2026년 7월 이후 기준이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/take-home-pay-calculator-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/take-home-pay-calculator-card-2.webp" width="800" height="675"><img src="/images/articles/take-home-pay-calculator-card-2-m.webp" width="600" height="1161" alt="월급에서 빠지는 6가지와 근로자 부담. 국민연금은 기준소득월액(41만원부터 659만원까지)의 4.75%, 건강보험은 보수월액의 3.595%, 장기요양보험은 건강보험료의 13.14%, 고용보험은 보수의 0.9%, 소득세는 근로소득 간이세액표로 과세 대상 급여와 공제대상가족 수에 따라, 지방소득세는 소득세의 10%예요. 4대보험 요율은 2026년 7월 이후 기준이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>4대보험 네 가지와 세금 두 가지가 매달 빠져요.</figcaption>
 </figure>
 
@@ -154,7 +154,7 @@ localSources:
 ### 비과세 급여
 
 <figure class="shot">
-  <a href="/images/articles/take-home-pay-calculator-card-3.webp" class="shot__zoom"><img src="/images/articles/take-home-pay-calculator-card-3.webp" width="800" height="496" alt="비과세 식대가 있을 때 실수령액 비교. 세전 월급 300만원, 본인 1명 기준으로 식대가 없으면 월 실수령액이 2,626,700원이고, 300만원 중 20만원이 비과세 식대면 2,665,440원이라 한 달에 38,740원 더 받아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/take-home-pay-calculator-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/take-home-pay-calculator-card-3.webp" width="800" height="496"><img src="/images/articles/take-home-pay-calculator-card-3-m.webp" width="600" height="882" alt="비과세 식대가 있을 때 실수령액 비교. 세전 월급 300만원, 본인 1명 기준으로 식대가 없으면 월 실수령액이 2,626,700원이고, 300만원 중 20만원이 비과세 식대면 2,665,440원이라 한 달에 38,740원 더 받아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>같은 300만원이라도 비과세 식대 20만원이 있으면 38,740원 더 받아요.</figcaption>
 </figure>
 
@@ -197,7 +197,7 @@ localSources:
 ### 원천징수 비율 80·100·120%
 
 <figure class="shot">
-  <a href="/images/articles/take-home-pay-calculator-card-4.webp" class="shot__zoom"><img src="/images/articles/take-home-pay-calculator-card-4.webp" width="800" height="455" alt="원천징수 비율별 소득세 비교. 세전 월급 400만원, 본인 1명 기준으로 80%를 고르면 소득세가 156,760원이고 매달 받는 돈은 늘지만 연말정산 때 더 낼 수 있어요. 신청하지 않은 100%는 195,960원, 120%를 고르면 235,150원으로 매달 더 떼고 연말정산 때 돌려받을 가능성이 커져요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/take-home-pay-calculator-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/take-home-pay-calculator-card-4.webp" width="800" height="455"><img src="/images/articles/take-home-pay-calculator-card-4-m.webp" width="600" height="693" alt="원천징수 비율별 소득세 비교. 세전 월급 400만원, 본인 1명 기준으로 80%를 고르면 소득세가 156,760원이고 매달 받는 돈은 늘지만 연말정산 때 더 낼 수 있어요. 신청하지 않은 100%는 195,960원, 120%를 고르면 235,150원으로 매달 더 떼고 연말정산 때 돌려받을 가능성이 커져요." loading="lazy" decoding="async"></picture></a>
   <figcaption>비율을 바꿔도 1년 세금은 그대로고, 매달 떼는 금액만 달라져요.</figcaption>
 </figure>
 

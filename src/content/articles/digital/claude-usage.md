@@ -133,7 +133,7 @@ changelog:
 ## 클로드 프로젝트로 작업 정리하기
 
 <figure class="shot">
-  <a href="/images/articles/claude-usage-card-1.webp" class="shot__zoom"><img src="/images/articles/claude-usage-card-1.webp" width="800" height="419" alt="클로드 무료로 쓸 때 숫자 세 가지. 무료 플랜은 5시간마다 초기화되는 사용량 한도가 있다. 무료 계정은 프로젝트를 최대 5개까지 만들 수 있다. 프로젝트에 올리는 파일은 한 개에 30MB까지다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/claude-usage-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-usage-card-1.webp" width="800" height="419"><img src="/images/articles/claude-usage-card-1-m.webp" width="600" height="693" alt="클로드 무료로 쓸 때 숫자 세 가지. 무료 플랜은 5시간마다 초기화되는 사용량 한도가 있다. 무료 계정은 프로젝트를 최대 5개까지 만들 수 있다. 프로젝트에 올리는 파일은 한 개에 30MB까지다." loading="lazy" decoding="async"></picture></a>
   <figcaption>파일 수는 정해져 있지 않지만 전체 양에는 한계가 있어요.</figcaption>
 </figure>
 
@@ -142,7 +142,7 @@ changelog:
 프로젝트에 지침과 자료를 넣어 두면 그 안의 모든 대화가 같은 지침과 자료를 참고해요. 무료 계정에서도 되고, 무료는 **최대 5개**까지 만들어져요.
 
 <figure class="shot">
-  <a href="/images/articles/claude-usage-card-2.webp" class="shot__zoom"><img src="/images/articles/claude-usage-card-2.webp" width="800" height="913" alt="claude.ai 웹·데스크톱 기준 클로드 프로젝트 만드는 법. 1 왼쪽 사이드바에서 Projects를 클릭한다. 2 오른쪽 위 + New Project로 새 프로젝트를 만든다. 3 Set project instructions에 기초 지침을 붙여 넣는다. 4 프로젝트 지식에 PDF, DOCX, TXT 같은 자료를 올린다. 5 그 안에서 대화하면 모든 대화가 지침과 자료를 함께 참고한다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/claude-usage-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-usage-card-2.webp" width="800" height="913"><img src="/images/articles/claude-usage-card-2-m.webp" width="600" height="1089" alt="claude.ai 웹·데스크톱 기준 클로드 프로젝트 만드는 법. 1 왼쪽 사이드바에서 Projects를 클릭한다. 2 오른쪽 위 + New Project로 새 프로젝트를 만든다. 3 Set project instructions에 기초 지침을 붙여 넣는다. 4 프로젝트 지식에 PDF, DOCX, TXT 같은 자료를 올린다. 5 그 안에서 대화하면 모든 대화가 지침과 자료를 함께 참고한다." loading="lazy" decoding="async"></picture></a>
   <figcaption>프로젝트를 하나 만들어 지침과 자료를 넣어 두세요.</figcaption>
 </figure>
 
@@ -172,7 +172,7 @@ MD(마크다운) 파일은 제목과 목록 정도만 쓰는 아주 단순한 �
 ### 지침서에 적을 것
 
 <figure class="shot">
-  <a href="/images/articles/claude-usage-card-3.webp" class="shot__zoom"><img src="/images/articles/claude-usage-card-3.webp" width="800" height="455" alt="클로드가 작업을 잊지 않게 하는 기초 지침서 폴더 예시. about-me.md에는 나는 누구인지와 원하는 답변 방식, company.md에는 우리 회사와 브랜드 소개와 하는 일, current-work.md에는 지금 하고 있는 작업과 진행 상황을 적는다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/claude-usage-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-usage-card-3.webp" width="800" height="455"><img src="/images/articles/claude-usage-card-3-m.webp" width="600" height="852" alt="클로드가 작업을 잊지 않게 하는 기초 지침서 폴더 예시. about-me.md에는 나는 누구인지와 원하는 답변 방식, company.md에는 우리 회사와 브랜드 소개와 하는 일, current-work.md에는 지금 하고 있는 작업과 진행 상황을 적는다." loading="lazy" decoding="async"></picture></a>
   <figcaption>작업이 바뀌면 current-work.md만 고치면 돼요.</figcaption>
 </figure>
 
@@ -187,7 +187,7 @@ MD(마크다운) 파일은 제목과 목록 정도만 쓰는 아주 단순한 �
 ### 클로드 앱에서 쓰는 법
 
 <figure class="shot">
-  <a href="/images/articles/claude-usage-card-4.webp" class="shot__zoom"><img src="/images/articles/claude-usage-card-4.webp" width="800" height="496" alt="MD 지침서를 클로드 앱과 클로드 코드에서 쓰는 법 비교. 클로드 앱에서는 MD 내용을 복사해 프로젝트 지침에 붙여 넣고, 모든 대화에 적용할 내용은 설정의 지침에 넣는다. 클로드 코드에서는 CLAUDE.md를 세션 시작 때 자동으로 읽고, /init으로 기본 파일을 만들고, /memory로 열어 고친다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/claude-usage-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-usage-card-4.webp" width="800" height="496"><img src="/images/articles/claude-usage-card-4-m.webp" width="600" height="1044" alt="MD 지침서를 클로드 앱과 클로드 코드에서 쓰는 법 비교. 클로드 앱에서는 MD 내용을 복사해 프로젝트 지침에 붙여 넣고, 모든 대화에 적용할 내용은 설정의 지침에 넣는다. 클로드 코드에서는 CLAUDE.md를 세션 시작 때 자동으로 읽고, /init으로 기본 파일을 만들고, /memory로 열어 고친다." loading="lazy" decoding="async"></picture></a>
   <figcaption>CLAUDE.md는 200줄 이하로 짧게 두는 게 좋아요.</figcaption>
 </figure>
 

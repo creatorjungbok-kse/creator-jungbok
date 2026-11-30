@@ -181,7 +181,7 @@ localSources:
 ### K-apt에서 우리 단지 관리비 조회
 
 <figure class="shot">
-  <a href="/images/articles/apartment-maintenance-fee-card-1.webp" class="shot__zoom"><img src="/images/articles/apartment-maintenance-fee-card-1.webp" width="800" height="387" alt="K-apt에서 우리 단지 관리비 조회하는 4단계. 1단계 로그인 없이 K-apt 접속, 2단계 관리비 메뉴의 우리단지 관리비등 조회, 3단계 단지명·법정동·도로명 중 하나로 단지 검색, 4단계 공개된 단지 전체 월별 관리비 내역 확인. 우리 집 한 세대 금액은 나오지 않아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/apartment-maintenance-fee-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/apartment-maintenance-fee-card-1.webp" width="800" height="387"><img src="/images/articles/apartment-maintenance-fee-card-1-m.webp" width="600" height="939" alt="K-apt에서 우리 단지 관리비 조회하는 4단계. 1단계 로그인 없이 K-apt 접속, 2단계 관리비 메뉴의 우리단지 관리비등 조회, 3단계 단지명·법정동·도로명 중 하나로 단지 검색, 4단계 공개된 단지 전체 월별 관리비 내역 확인. 우리 집 한 세대 금액은 나오지 않아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>K-apt는 단지 전체 금액만 보여 주고, 우리 집 금액은 고지서나 앱에서 봐요.</figcaption>
 </figure>
 
@@ -215,7 +215,7 @@ K-apt **관리비** 메뉴 아래에서 이렇게 비교해 봐요.
 ## 아파트 관리비 납부 방법과 자동이체
 
 <figure class="shot">
-  <a href="/images/articles/apartment-maintenance-fee-card-2.webp" class="shot__zoom"><img src="/images/articles/apartment-maintenance-fee-card-2.webp" width="800" height="528" alt="아파트 관리비 납부 방법 네 가지. 고지서로 내면 은행 창구나 인터넷뱅킹에서 고지서의 납부 계좌나 전자납부번호로 내요. 은행 자동이체는 은행 앱·창구나 관리사무소 신청서로 하고 정해진 출금일에 빠져나가요. 카드 자동납부는 카드사 앱·홈페이지에서 마감일 며칠 전까지 신청해야 그달부터 적용돼요. 관리비 앱 결제는 아파트아이 등 단지가 쓰는 서비스일 때만 돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/apartment-maintenance-fee-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/apartment-maintenance-fee-card-2.webp" width="800" height="528"><img src="/images/articles/apartment-maintenance-fee-card-2-m.webp" width="600" height="849" alt="아파트 관리비 납부 방법 네 가지. 고지서로 내면 은행 창구나 인터넷뱅킹에서 고지서의 납부 계좌나 전자납부번호로 내요. 은행 자동이체는 은행 앱·창구나 관리사무소 신청서로 하고 정해진 출금일에 빠져나가요. 카드 자동납부는 카드사 앱·홈페이지에서 마감일 며칠 전까지 신청해야 그달부터 적용돼요. 관리비 앱 결제는 아파트아이 등 단지가 쓰는 서비스일 때만 돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>카드 자동납부는 마감일 며칠 전까지 신청해야 그달부터 적용돼요.</figcaption>
 </figure>
 
@@ -234,7 +234,7 @@ K-apt **관리비** 메뉴 아래에서 이렇게 비교해 봐요.
 ## 아파트 관리비 카드 납부 신청
 
 <figure class="shot">
-  <a href="/images/articles/apartment-maintenance-fee-card-3.webp" class="shot__zoom"><img src="/images/articles/apartment-maintenance-fee-card-3.webp" width="800" height="496" alt="아파트 관리비 카드 자동납부 카드사별 기준. 신한카드는 납부 마감일 6영업일 전날까지 신청해야 그달부터 적용되고 신한BC, 기프트, 선불, 법인카드는 안 되며, 해지는 마감일 5영업일 전날까지 해야 그달부터 결제가 멈춰요. KB국민카드는 납부 마감일 7영업일 전까지 신청해야 하고 기업카드, 비씨카드, 선불카드는 안 되며, 동·호수를 고지서와 똑같이 넣어야 해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/apartment-maintenance-fee-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/apartment-maintenance-fee-card-3.webp" width="800" height="496"><img src="/images/articles/apartment-maintenance-fee-card-3-m.webp" width="600" height="1007" alt="아파트 관리비 카드 자동납부 카드사별 기준. 신한카드는 납부 마감일 6영업일 전날까지 신청해야 그달부터 적용되고 신한BC, 기프트, 선불, 법인카드는 안 되며, 해지는 마감일 5영업일 전날까지 해야 그달부터 결제가 멈춰요. KB국민카드는 납부 마감일 7영업일 전까지 신청해야 하고 기업카드, 비씨카드, 선불카드는 안 되며, 동·호수를 고지서와 똑같이 넣어야 해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>다른 카드사는 기준일이 조금씩 달라요.</figcaption>
 </figure>
 
@@ -284,7 +284,7 @@ K-apt **관리비** 메뉴 아래에서 이렇게 비교해 봐요.
 ### 아파트 관리비가 갑자기 올랐을 때 확인할 것
 
 <figure class="shot">
-  <a href="/images/articles/apartment-maintenance-fee-card-4.webp" class="shot__zoom"><img src="/images/articles/apartment-maintenance-fee-card-4.webp" width="800" height="570" alt="아파트 관리비가 갑자기 올랐을 때 확인할 것. 고지서에서 전기료, 수도료, 난방비 같은 사용료가 늘었는지 보기, K-apt에서 우리 단지 월별 내역 비교하기, 장기수선충당금 요율이 바뀌었는지 보기, 그래도 모르겠으면 관리사무소에 관리비 장부와 증빙서류 열람 요청하기." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/apartment-maintenance-fee-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/apartment-maintenance-fee-card-4.webp" width="800" height="570"><img src="/images/articles/apartment-maintenance-fee-card-4-m.webp" width="600" height="901" alt="아파트 관리비가 갑자기 올랐을 때 확인할 것. 고지서에서 전기료, 수도료, 난방비 같은 사용료가 늘었는지 보기, K-apt에서 우리 단지 월별 내역 비교하기, 장기수선충당금 요율이 바뀌었는지 보기, 그래도 모르겠으면 관리사무소에 관리비 장부와 증빙서류 열람 요청하기." loading="lazy" decoding="async"></picture></a>
   <figcaption>겨울철 난방비가 가장 흔한 이유예요.</figcaption>
 </figure>
 

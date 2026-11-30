@@ -162,7 +162,7 @@ localSources:
 ## 정년연장 확정됐나요
 
 <figure class="shot">
-  <a href="/images/articles/retirement-age-extension-card-1.webp" class="shot__zoom"><img src="/images/articles/retirement-age-extension-card-1.webp" width="800" height="528" alt="2026년 11월 2일 기준 정년연장 상황. 지금 법정 정년은 60세 이상(2016년 300인 이상, 2017년 전 사업장), 정부안은 발표되지 않았고, 국회에는 법안 여러 개가 발의돼 상임위원회에 계류 중이며, 본회의를 통과한 법안은 없어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/retirement-age-extension-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/retirement-age-extension-card-1.webp" width="800" height="528"><img src="/images/articles/retirement-age-extension-card-1-m.webp" width="600" height="910" alt="2026년 11월 2일 기준 정년연장 상황. 지금 법정 정년은 60세 이상(2016년 300인 이상, 2017년 전 사업장), 정부안은 발표되지 않았고, 국회에는 법안 여러 개가 발의돼 상임위원회에 계류 중이며, 본회의를 통과한 법안은 없어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>정년연장 65세는 아직 확정되지 않았어요.</figcaption>
 </figure>
 
@@ -187,7 +187,7 @@ localSources:
 ## 정년연장 시행시기 유력안
 
 <figure class="shot">
-  <a href="/images/articles/retirement-age-extension-card-2.webp" class="shot__zoom"><img src="/images/articles/retirement-age-extension-card-2.webp" width="800" height="419" alt="정년연장 시행시기 유력안. 더불어민주당 정년연장 특별위원회 초안으로 2028년까지는 60세, 2029년 61세에서 시작해 2년마다 1세씩 올려 2031년 62세, 2033년 63세, 2035년 64세, 2037년 65세가 돼요. 확정안이 아니라 논의 중인 안이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/retirement-age-extension-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/retirement-age-extension-card-2.webp" width="800" height="419"><img src="/images/articles/retirement-age-extension-card-2-m.webp" width="600" height="693" alt="정년연장 시행시기 유력안. 더불어민주당 정년연장 특별위원회 초안으로 2028년까지는 60세, 2029년 61세에서 시작해 2년마다 1세씩 올려 2031년 62세, 2033년 63세, 2035년 64세, 2037년 65세가 돼요. 확정안이 아니라 논의 중인 안이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>논의 중인 안이라 바뀔 수 있어요.</figcaption>
 </figure>
 
@@ -224,7 +224,7 @@ localSources:
 ### 정년연장 통과 가능성과 쟁점
 
 <figure class="shot">
-  <a href="/images/articles/retirement-age-extension-card-3.webp" class="shot__zoom"><img src="/images/articles/retirement-age-extension-card-3.webp" width="800" height="496" alt="정년연장 쟁점 비교. 노동계는 법정 정년 자체를 늘리고, 연내 입법을 요구하며 2029년 시작은 늦다는 입장이고, 임금 삭감 연계에 반대하고 소득 공백 해소가 우선이라고 봐요. 경영계는 법정 정년 60세를 유지하고 퇴직 후 재고용 중심으로, 임금체계 개편과 함께 하자는 입장이며 인건비 부담과 청년 채용 감소를 우려해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/retirement-age-extension-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/retirement-age-extension-card-3.webp" width="800" height="496"><img src="/images/articles/retirement-age-extension-card-3-m.webp" width="600" height="1007" alt="정년연장 쟁점 비교. 노동계는 법정 정년 자체를 늘리고, 연내 입법을 요구하며 2029년 시작은 늦다는 입장이고, 임금 삭감 연계에 반대하고 소득 공백 해소가 우선이라고 봐요. 경영계는 법정 정년 60세를 유지하고 퇴직 후 재고용 중심으로, 임금체계 개편과 함께 하자는 입장이며 인건비 부담과 청년 채용 감소를 우려해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>입장이 크게 엇갈려서 통과 시기를 점치기 어려워요.</figcaption>
 </figure>
 
@@ -274,7 +274,7 @@ localSources:
 ### 정년연장 67년생 68년생은 어떻게 되나요
 
 <figure class="shot">
-  <a href="/images/articles/retirement-age-extension-card-4.webp" class="shot__zoom"><img src="/images/articles/retirement-age-extension-card-4.webp" width="800" height="570" alt="정년연장 67년생 68년생이 지금 할 것. 회사 취업규칙에서 정년과 재고용(촉탁직) 제도 확인, 퇴직 후 실업급여를 받을 수 있는지 확인, 퇴직금이 얼마인지 미리 계산, 국민연금 조기수령은 연금이 평생 줄어드니 신중하게 판단하기." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/retirement-age-extension-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/retirement-age-extension-card-4.webp" width="800" height="570"><img src="/images/articles/retirement-age-extension-card-4-m.webp" width="600" height="794" alt="정년연장 67년생 68년생이 지금 할 것. 회사 취업규칙에서 정년과 재고용(촉탁직) 제도 확인, 퇴직 후 실업급여를 받을 수 있는지 확인, 퇴직금이 얼마인지 미리 계산, 국민연금 조기수령은 연금이 평생 줄어드니 신중하게 판단하기." loading="lazy" decoding="async"></picture></a>
   <figcaption>60세에 퇴직하면 국민연금까지 약 4년이 비어요.</figcaption>
 </figure>
 

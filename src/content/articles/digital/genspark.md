@@ -108,7 +108,7 @@ localSources:
 ## 젠스파크 무료 크레딧과 구독료
 
 <figure class="shot">
-  <a href="/images/articles/genspark-card-1.webp" class="shot__zoom"><img src="/images/articles/genspark-card-1.webp" width="800" height="455" alt="젠스파크 요금제. 무료는 하루 100크레딧으로 0달러, 플러스는 월 1만 크레딧부터 월 24.99달러, 프로는 월 12만5천 크레딧부터 월 249.99달러예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/genspark-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/genspark-card-1.webp" width="800" height="455"><img src="/images/articles/genspark-card-1-m.webp" width="600" height="730" alt="젠스파크 요금제. 무료는 하루 100크레딧으로 0달러, 플러스는 월 1만 크레딧부터 월 24.99달러, 프로는 월 12만5천 크레딧부터 월 249.99달러예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>연간 결제하면 플러스는 월 19.99달러예요.</figcaption>
 </figure>
 
@@ -124,7 +124,7 @@ localSources:
 ## 젠스파크 AI 슬라이드로 PPT 만드는 법
 
 <figure class="shot">
-  <a href="/images/articles/genspark-card-2.webp" class="shot__zoom"><img src="/images/articles/genspark-card-2.webp" width="800" height="774" alt="젠스파크로 PPT 만드는 법. 1 홈 아래나 New 메뉴에서 AI Slides를 골라요. 2 주제를 적고 자료 파일도 올려요. 3 장마다 고치고 다듬어요. 4 Export를 눌러 PPTX, PDF, 구글 슬라이드로 내보내요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/genspark-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/genspark-card-2.webp" width="800" height="774"><img src="/images/articles/genspark-card-2-m.webp" width="600" height="939" alt="젠스파크로 PPT 만드는 법. 1 홈 아래나 New 메뉴에서 AI Slides를 골라요. 2 주제를 적고 자료 파일도 올려요. 3 장마다 고치고 다듬어요. 4 Export를 눌러 PPTX, PDF, 구글 슬라이드로 내보내요." loading="lazy" decoding="async"></picture></a>
   <figcaption>파일로 내려받기는 유료 플랜부터 돼요.</figcaption>
 </figure>
 
@@ -140,7 +140,7 @@ localSources:
 ## 젠스파크 PPT 한 장에 드는 크레딧
 
 <figure class="shot">
-  <a href="/images/articles/genspark-card-3.webp" class="shot__zoom"><img src="/images/articles/genspark-card-3.webp" width="800" height="419" alt="PPT 한 장에 드는 크레딧. 스탠다드는 한 장에 약 10크레딧, 울트라는 약 100크레딧이고 내보내기와 직접 수정, 저장은 크레딧이 들지 않아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/genspark-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/genspark-card-3.webp" width="800" height="419"><img src="/images/articles/genspark-card-3-m.webp" width="600" height="537" alt="PPT 한 장에 드는 크레딧. 스탠다드는 한 장에 약 10크레딧, 울트라는 약 100크레딧이고 내보내기와 직접 수정, 저장은 크레딧이 들지 않아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>내보내기와 직접 수정, 저장은 크레딧이 들지 않아요.</figcaption>
 </figure>
 
@@ -151,7 +151,7 @@ AI 슬라이드는 한 장마다 크레딧이 들어요. **스탠다드**는 한
 ## 젠스파크 결제 전에 확인할 것
 
 <figure class="shot">
-  <a href="/images/articles/genspark-card-4.webp" class="shot__zoom"><img src="/images/articles/genspark-card-4.webp" width="800" height="570" alt="젠스파크 결제 전에 확인할 것. 무료 100크레딧으로 먼저 써 보고, PPT 파일로 받아야 하는지 보고, 남은 크레딧은 왼쪽 아래 Credits에서 확인하고, 해지해도 결제 기간 끝까지 쓸 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/genspark-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/genspark-card-4.webp" width="800" height="570"><img src="/images/articles/genspark-card-4-m.webp" width="600" height="748" alt="젠스파크 결제 전에 확인할 것. 무료 100크레딧으로 먼저 써 보고, PPT 파일로 받아야 하는지 보고, 남은 크레딧은 왼쪽 아래 Credits에서 확인하고, 해지해도 결제 기간 끝까지 쓸 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>구독 크레딧은 다음 달로 넘어가지 않아요.</figcaption>
 </figure>
 

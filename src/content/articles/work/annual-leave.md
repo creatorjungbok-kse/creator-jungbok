@@ -176,7 +176,7 @@ localSources:
 ## 연차 발생 기준
 
 <figure class="shot">
-  <a href="/images/articles/annual-leave-card-1.webp" class="shot__zoom"><img src="/images/articles/annual-leave-card-1.webp" width="800" height="419" alt="연차 발생 기준 3가지. 입사 첫해에는 1개월 개근할 때마다 1일씩 최대 11일, 1년간 80% 이상 출근하면 1년을 마친 다음 날 15일이 생기고 80% 미만이면 1개월 개근마다 1일, 3년 이상 근무하면 2년마다 1일씩 늘어 최대 25일이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/annual-leave-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/annual-leave-card-1.webp" width="800" height="419"><img src="/images/articles/annual-leave-card-1-m.webp" width="600" height="693" alt="연차 발생 기준 3가지. 입사 첫해에는 1개월 개근할 때마다 1일씩 최대 11일, 1년간 80% 이상 출근하면 1년을 마친 다음 날 15일이 생기고 80% 미만이면 1개월 개근마다 1일, 3년 이상 근무하면 2년마다 1일씩 늘어 최대 25일이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>입사 첫해, 1년 이후, 3년 이상으로 나눠 보면 쉬워요.</figcaption>
 </figure>
 
@@ -191,7 +191,7 @@ localSources:
 ### 근속연수별 연차 개수
 
 <figure class="shot">
-  <a href="/images/articles/annual-leave-card-2.webp" class="shot__zoom"><img src="/images/articles/annual-leave-card-2.webp" width="800" height="678" alt="근속연수별 연차 개수. 계속근로 1년·2년을 마치면 15일, 3년·4년 16일, 5년·6년 17일, 7년·8년 18일, 9년·10년 19일, 11년·12년 20일, 13년 이후에는 2년마다 1일씩 더해져 21년 이상이면 최대 25일이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/annual-leave-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/annual-leave-card-2.webp" width="800" height="678"><img src="/images/articles/annual-leave-card-2-m.webp" width="600" height="1053" alt="근속연수별 연차 개수. 계속근로 1년·2년을 마치면 15일, 3년·4년 16일, 5년·6년 17일, 7년·8년 18일, 9년·10년 19일, 11년·12년 20일, 13년 이후에는 2년마다 1일씩 더해져 21년 이상이면 최대 25일이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>3년째부터 2년마다 하루씩 늘어 25일에서 멈춰요.</figcaption>
 </figure>
 
@@ -209,7 +209,7 @@ localSources:
 ### 1년 미만 연차와 1년 계약직
 
 <figure class="shot">
-  <a href="/images/articles/annual-leave-card-3.webp" class="shot__zoom"><img src="/images/articles/annual-leave-card-3.webp" width="800" height="456" alt="2026년 1월 2일 입사 예시. 2027년 1월 1일까지 정확히 1년 일하고 계약이 끝나면 1개월 개근마다 1일씩 최대 11일이에요. 2027년 1월 2일까지 근로관계가 이어지면 첫해 11일에 1년을 마친 다음 날 15일이 더해져, 쓰지 않았다면 누적 최대 26일이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/annual-leave-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/annual-leave-card-3.webp" width="800" height="456"><img src="/images/articles/annual-leave-card-3-m.webp" width="600" height="819" alt="2026년 1월 2일 입사 예시. 2027년 1월 1일까지 정확히 1년 일하고 계약이 끝나면 1개월 개근마다 1일씩 최대 11일이에요. 2027년 1월 2일까지 근로관계가 이어지면 첫해 11일에 1년을 마친 다음 날 15일이 더해져, 쓰지 않았다면 누적 최대 26일이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>계약 종료일 하루 차이로 연차가 15일 달라져요.</figcaption>
 </figure>
 
@@ -257,7 +257,7 @@ localSources:
 ### 최저임금 기준 연차수당 예시
 
 <figure class="shot">
-  <a href="/images/articles/annual-leave-card-4.webp" class="shot__zoom"><img src="/images/articles/annual-leave-card-4.webp" width="800" height="391" alt="연차수당 계산 예시. 2026년 최저임금 시급 10,320원에 하루 8시간이면 1일 통상임금은 82,560원이고, 남은 연차 5일을 곱하면 연차수당은 412,800원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/annual-leave-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/annual-leave-card-4.webp" width="800" height="391"><img src="/images/articles/annual-leave-card-4-m.webp" width="600" height="693" alt="연차수당 계산 예시. 2026년 최저임금 시급 10,320원에 하루 8시간이면 1일 통상임금은 82,560원이고, 남은 연차 5일을 곱하면 연차수당은 412,800원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>고정 수당이 있으면 통상임금이 이보다 높을 수 있어요.</figcaption>
 </figure>
 

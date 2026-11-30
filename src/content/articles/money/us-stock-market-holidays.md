@@ -118,7 +118,7 @@ localSources:
 ## 미국증시 휴장일 2026년 11월과 12월
 
 <figure class="shot">
-  <a href="/images/articles/us-stock-market-holidays-card-1.webp" class="shot__zoom"><img src="/images/articles/us-stock-market-holidays-card-1.webp" width="800" height="528" alt="2026년 남은 미국증시 휴장일과 조기폐장일. 11월 26일(목) 추수감사절 휴장, 11월 27일(금) 조기폐장으로 한국시간 28일 새벽 3시 마감, 12월 24일(목) 조기폐장으로 한국시간 25일 새벽 3시 마감, 12월 25일(금) 크리스마스 휴장이에요. 날짜는 미국 동부시간 기준이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/us-stock-market-holidays-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/us-stock-market-holidays-card-1.webp" width="800" height="528"><img src="/images/articles/us-stock-market-holidays-card-1-m.webp" width="600" height="910" alt="2026년 남은 미국증시 휴장일과 조기폐장일. 11월 26일(목) 추수감사절 휴장, 11월 27일(금) 조기폐장으로 한국시간 28일 새벽 3시 마감, 12월 24일(목) 조기폐장으로 한국시간 25일 새벽 3시 마감, 12월 25일(금) 크리스마스 휴장이에요. 날짜는 미국 동부시간 기준이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>휴장일엔 프리장과 애프터장도 안 열려요.</figcaption>
 </figure>
 
@@ -141,7 +141,7 @@ localSources:
 ### 한국시간으로 보는 법
 
 <figure class="shot">
-  <a href="/images/articles/us-stock-market-holidays-card-2.webp" class="shot__zoom"><img src="/images/articles/us-stock-market-holidays-card-2.webp" width="800" height="419" alt="미국증시 시간을 한국시간으로 바꿀 때 숫자. 썸머타임이 아닐 때 미국 동부시간과 시차는 14시간이에요. 조기폐장일은 한국시간 다음 날 새벽 3시에 마감하고, NYSE 아메리칸·아카 등의 레이트 세션은 한국시간 다음 날 오전 7시에 끝나요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/us-stock-market-holidays-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/us-stock-market-holidays-card-2.webp" width="800" height="419"><img src="/images/articles/us-stock-market-holidays-card-2-m.webp" width="600" height="693" alt="미국증시 시간을 한국시간으로 바꿀 때 숫자. 썸머타임이 아닐 때 미국 동부시간과 시차는 14시간이에요. 조기폐장일은 한국시간 다음 날 새벽 3시에 마감하고, NYSE 아메리칸·아카 등의 레이트 세션은 한국시간 다음 날 오전 7시에 끝나요." loading="lazy" decoding="async"></picture></a>
   <figcaption>썸머타임 기간엔 조기폐장 마감이 새벽 2시예요.</figcaption>
 </figure>
 
@@ -156,7 +156,7 @@ localSources:
 ## 미국증시 휴장일 10월 13일과 11월 11일 거래 여부
 
 <figure class="shot">
-  <a href="/images/articles/us-stock-market-holidays-card-3.webp" class="shot__zoom"><img src="/images/articles/us-stock-market-holidays-card-3.webp" width="800" height="433" alt="미국 10월 12일(월) 콜럼버스데이와 11월 11일(수) 재향군인의 날에는 주식시장이 정상 거래하고, 채권시장만 휴장 권고예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/us-stock-market-holidays-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/us-stock-market-holidays-card-3.webp" width="800" height="433"><img src="/images/articles/us-stock-market-holidays-card-3-m.webp" width="600" height="799" alt="미국 10월 12일(월) 콜럼버스데이와 11월 11일(수) 재향군인의 날에는 주식시장이 정상 거래하고, 채권시장만 휴장 권고예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>한국에서 '10월 13일 휴장'으로 많이 찾지만 주식은 정상 거래했어요.</figcaption>
 </figure>
 

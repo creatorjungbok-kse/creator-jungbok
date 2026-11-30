@@ -101,7 +101,7 @@ localSources:
 ## 디스트로키드 비용과 요금제
 
 <figure class="shot">
-  <a href="/images/articles/distrokid-card-1.webp" class="shot__zoom"><img src="/images/articles/distrokid-card-1.webp" width="800" height="455" alt="디스트로키드 요금제. 뮤지션은 아티스트 1명에 연 24.99달러, 뮤지션 플러스는 아티스트 2명에 연 44.99달러, 얼티밋은 아티스트 최대 100명에 연 89.99달러예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/distrokid-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/distrokid-card-1.webp" width="800" height="455"><img src="/images/articles/distrokid-card-1-m.webp" width="600" height="693" alt="디스트로키드 요금제. 뮤지션은 아티스트 1명에 연 24.99달러, 뮤지션 플러스는 아티스트 2명에 연 44.99달러, 얼티밋은 아티스트 최대 100명에 연 89.99달러예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>모든 요금제에서 수익은 100% 내가 가져가요.</figcaption>
 </figure>
 
@@ -116,7 +116,7 @@ localSources:
 ## 수노 AI 노래 디스트로키드 등록 방법
 
 <figure class="shot">
-  <a href="/images/articles/distrokid-card-2.webp" class="shot__zoom"><img src="/images/articles/distrokid-card-2.webp" width="800" height="362" alt="수노 노래 음원 등록 흐름. 수노 유료로 작곡해 내 소유 노래를 만들고, 마스터링으로 음질을 다듬고, 디스트로키드에 곡 정보를 넣어 올리고, 스트리밍 수익을 페이팔로 정산받아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/distrokid-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/distrokid-card-2.webp" width="800" height="362"><img src="/images/articles/distrokid-card-2-m.webp" width="600" height="878" alt="수노 노래 음원 등록 흐름. 수노 유료로 작곡해 내 소유 노래를 만들고, 마스터링으로 음질을 다듬고, 디스트로키드에 곡 정보를 넣어 올리고, 스트리밍 수익을 페이팔로 정산받아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>무료 수노로 만든 노래는 올리면 안 돼요.</figcaption>
 </figure>
 
@@ -140,7 +140,7 @@ localSources:
 ## 디스트로키드 자동결제 환불 주의할 점
 
 <figure class="shot">
-  <a href="/images/articles/distrokid-card-3.webp" class="shot__zoom"><img src="/images/articles/distrokid-card-3.webp" width="800" height="570" alt="디스트로키드 자동결제 전에 확인할 것. 가입한 날 매년 자동으로 갱신되고, 해지는 Account의 Manage에서 하고, 결제가 끊기면 곡이 내려갈 수 있으며, 곡을 계속 두려면 곡마다 Leave a Legacy를 추가해야 해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/distrokid-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/distrokid-card-3.webp" width="800" height="570"><img src="/images/articles/distrokid-card-3-m.webp" width="600" height="748" alt="디스트로키드 자동결제 전에 확인할 것. 가입한 날 매년 자동으로 갱신되고, 해지는 Account의 Manage에서 하고, 결제가 끊기면 곡이 내려갈 수 있으며, 곡을 계속 두려면 곡마다 Leave a Legacy를 추가해야 해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>갱신일을 달력에 꼭 적어 두세요.</figcaption>
 </figure>
 

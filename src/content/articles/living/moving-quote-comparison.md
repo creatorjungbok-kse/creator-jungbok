@@ -138,7 +138,7 @@ localSources:
 ## 포장이사와 반포장이사 차이
 
 <figure class="shot">
-  <a href="/images/articles/moving-quote-comparison-card-1.webp" class="shot__zoom"><img src="/images/articles/moving-quote-comparison-card-1.webp" width="800" height="528" alt="이사 방법별 차이. 일반이사는 업체가 운송만 하고 포장과 정리는 고객이 직접 해요. 반포장이사는 업체가 포장과 운송을 하고 짐 정리는 고객이 해요. 포장이사는 포장, 운송, 정리를 모두 업체가 해요. 보관이사는 일반이사나 포장이사를 하면서 짐을 일정 기간 보관한 뒤 인도해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/moving-quote-comparison-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/moving-quote-comparison-card-1.webp" width="800" height="528"><img src="/images/articles/moving-quote-comparison-card-1-m.webp" width="600" height="1061" alt="이사 방법별 차이. 일반이사는 업체가 운송만 하고 포장과 정리는 고객이 직접 해요. 반포장이사는 업체가 포장과 운송을 하고 짐 정리는 고객이 해요. 포장이사는 포장, 운송, 정리를 모두 업체가 해요. 보관이사는 일반이사나 포장이사를 하면서 짐을 일정 기간 보관한 뒤 인도해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>반포장이사는 업체마다 범위가 달라서 견적서에 적어 달라고 하세요.</figcaption>
 </figure>
 
@@ -164,7 +164,7 @@ localSources:
 ## 포장이사 견적 비교 방법
 
 <figure class="shot">
-  <a href="/images/articles/moving-quote-comparison-card-2.webp" class="shot__zoom"><img src="/images/articles/moving-quote-comparison-card-2.webp" width="800" height="657" alt="포장이사 견적서에서 비교할 항목. 차량 종류와 톤수, 대수, 작업인원, 사다리차와 에어컨 분리·설치와 가구 분해·조립 같은 부대작업, 운임과 포장료·정리료·보관료, 실제 이사업체 상호와 사업자등록번호예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/moving-quote-comparison-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/moving-quote-comparison-card-2.webp" width="800" height="657"><img src="/images/articles/moving-quote-comparison-card-2-m.webp" width="600" height="770" alt="포장이사 견적서에서 비교할 항목. 차량 종류와 톤수, 대수, 작업인원, 사다리차와 에어컨 분리·설치와 가구 분해·조립 같은 부대작업, 운임과 포장료·정리료·보관료, 실제 이사업체 상호와 사업자등록번호예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>빠진 항목이 없는 견적서를 고르는 게 추가요금을 막는 길이에요.</figcaption>
 </figure>
 
@@ -242,7 +242,7 @@ localSources:
 표준약관은 업체가 계약서를 줄 때 운임 등 합계액의 **10%에 해당하는 금액**을 계약금으로 청구할 수 있다고 정해요. 10%를 꼭 내야 한다는 뜻은 아니에요. 잔금은 포장이사라면 짐 정리를 모두 확인한 뒤 내요.
 
 <figure class="shot">
-  <a href="/images/articles/moving-quote-comparison-card-3.webp" class="shot__zoom"><img src="/images/articles/moving-quote-comparison-card-3.webp" width="800" height="536" alt="이사 계약 해제 때 배상 기준. 업체 사정으로 해제하면 계약금을 돌려받고, 인수일 2일 전까지는 계약금의 2배, 1일 전까지는 4배, 당일은 6배, 당일까지 연락이 없으면 10배를 별도로 배상받아요. 내 사정으로 해제하면 인수일 1일 전까지는 계약금, 당일은 계약금의 2배를 업체에 배상하고 이미 낸 계약금은 뺄 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/moving-quote-comparison-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/moving-quote-comparison-card-3.webp" width="800" height="536"><img src="/images/articles/moving-quote-comparison-card-3-m.webp" width="600" height="1009" alt="이사 계약 해제 때 배상 기준. 업체 사정으로 해제하면 계약금을 돌려받고, 인수일 2일 전까지는 계약금의 2배, 1일 전까지는 4배, 당일은 6배, 당일까지 연락이 없으면 10배를 별도로 배상받아요. 내 사정으로 해제하면 인수일 1일 전까지는 계약금, 당일은 계약금의 2배를 업체에 배상하고 이미 낸 계약금은 뺄 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>계약금을 낼 때 금액과 해제 기준을 계약서에 적어 두세요.</figcaption>
 </figure>
 
@@ -299,7 +299,7 @@ localSources:
 ## 포장이사 이삿짐 파손 분실 보상
 
 <figure class="shot">
-  <a href="/images/articles/moving-quote-comparison-card-4.webp" class="shot__zoom"><img src="/images/articles/moving-quote-comparison-card-4.webp" width="800" height="419" alt="한국소비자원 포장이사 피해구제 신청 통계. 2021년부터 2023년까지 1,493건이 접수됐고, 사유는 훼손·파손이 69.9%로 가장 많았어요. 합의로 해결된 경우는 37.7%였어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/moving-quote-comparison-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/moving-quote-comparison-card-4.webp" width="800" height="419"><img src="/images/articles/moving-quote-comparison-card-4-m.webp" width="600" height="693" alt="한국소비자원 포장이사 피해구제 신청 통계. 2021년부터 2023년까지 1,493건이 접수됐고, 사유는 훼손·파손이 69.9%로 가장 많았어요. 합의로 해결된 경우는 37.7%였어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>파손은 사진과 기록이 있어야 보상받기 쉬워요.</figcaption>
 </figure>
 

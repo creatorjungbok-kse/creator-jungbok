@@ -143,7 +143,7 @@ localSources:
 ### 피클 AI 초대장 보내는 법
 
 <figure class="shot">
-  <a href="/images/articles/pickle-ai-card-1.webp" class="shot__zoom"><img src="/images/articles/pickle-ai-card-1.webp" width="800" height="774" alt="피클 AI 초대 링크 보내는 법. 1 왼쪽 위 메뉴를 열어요. 2 연락처에서 오른쪽 위 추가 버튼을 눌러요. 3 피클 안 쓰는 친구 초대하기를 눌러요. 4 초대 링크를 문자나 메신저로 보내요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/pickle-ai-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/pickle-ai-card-1.webp" width="800" height="774"><img src="/images/articles/pickle-ai-card-1-m.webp" width="600" height="939" alt="피클 AI 초대 링크 보내는 법. 1 왼쪽 위 메뉴를 열어요. 2 연락처에서 오른쪽 위 추가 버튼을 눌러요. 3 피클 안 쓰는 친구 초대하기를 눌러요. 4 초대 링크를 문자나 메신저로 보내요." loading="lazy" decoding="async"></picture></a>
   <figcaption>기본 채팅 위쪽 초대 버튼으로도 열려요.</figcaption>
 </figure>
 
@@ -157,7 +157,7 @@ localSources:
 ## 피클 AI 사용법
 
 <figure class="shot">
-  <a href="/images/articles/pickle-ai-card-2.webp" class="shot__zoom"><img src="/images/articles/pickle-ai-card-2.webp" width="800" height="774" alt="피클 AI에 일 맡기는 법. 1 기본 채팅에 하고 싶은 일을 평소 말하듯 보내요. 2 인원, 날짜처럼 꼭 필요한 조건에 답해요. 3 무엇을 어떤 조건으로 할지 카드로 보고 버튼으로 승인해요. 4 끝나면 확인 링크와 함께 결과를 받아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/pickle-ai-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/pickle-ai-card-2.webp" width="800" height="774"><img src="/images/articles/pickle-ai-card-2-m.webp" width="600" height="878" alt="피클 AI에 일 맡기는 법. 1 기본 채팅에 하고 싶은 일을 평소 말하듯 보내요. 2 인원, 날짜처럼 꼭 필요한 조건에 답해요. 3 무엇을 어떤 조건으로 할지 카드로 보고 버튼으로 승인해요. 4 끝나면 확인 링크와 함께 결과를 받아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>앱을 닫아도 맡긴 일은 계속돼요.</figcaption>
 </figure>
 
@@ -188,7 +188,7 @@ localSources:
 ## 피클 AI 가격과 하루 한도
 
 <figure class="shot">
-  <a href="/images/articles/pickle-ai-card-3.webp" class="shot__zoom"><img src="/images/articles/pickle-ai-card-3.webp" width="800" height="419" alt="피클 AI 가격. 한국에서는 모든 계정이 무료이고 따로 사는 유료 요금제가 없어요. 하루 한도를 다 썼을 때 쓰는 전체 초기화 티켓은 5,900원, 절반 초기화 티켓은 3,500원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/pickle-ai-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/pickle-ai-card-3.webp" width="800" height="419"><img src="/images/articles/pickle-ai-card-3-m.webp" width="600" height="693" alt="피클 AI 가격. 한국에서는 모든 계정이 무료이고 따로 사는 유료 요금제가 없어요. 하루 한도를 다 썼을 때 쓰는 전체 초기화 티켓은 5,900원, 절반 초기화 티켓은 3,500원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>하루 한도는 매일 새벽 4시에 초기화돼요.</figcaption>
 </figure>
 
@@ -199,7 +199,7 @@ localSources:
 ### 한도를 다 썼을 때
 
 <figure class="shot">
-  <a href="/images/articles/pickle-ai-card-4.webp" class="shot__zoom"><img src="/images/articles/pickle-ai-card-4.webp" width="800" height="487" alt="피클 AI 하루 한도를 쓰는 일. 피클의 답, 기본 채팅에서 건 통화, 맡긴 일과 예약한 작업은 한도를 써요. 3D 월드에서 건 통화로 나누는 대화와 아침 루틴처럼 피클이 스스로 하는 정해진 일은 한도를 쓰지 않아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/pickle-ai-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/pickle-ai-card-4.webp" width="800" height="487"><img src="/images/articles/pickle-ai-card-4-m.webp" width="600" height="800" alt="피클 AI 하루 한도를 쓰는 일. 피클의 답, 기본 채팅에서 건 통화, 맡긴 일과 예약한 작업은 한도를 써요. 3D 월드에서 건 통화로 나누는 대화와 아침 루틴처럼 피클이 스스로 하는 정해진 일은 한도를 쓰지 않아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>대신 거는 전화는 하루 횟수가 따로 정해져 있어요.</figcaption>
 </figure>
 

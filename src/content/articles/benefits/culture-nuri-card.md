@@ -158,7 +158,7 @@ localSources:
 ## 문화누리카드 2026 지원금과 받을 수 있는 사람
 
 <figure class="shot">
-  <a href="/images/articles/culture-nuri-card-card-1.webp" class="shot__zoom"><img src="/images/articles/culture-nuri-card-card-1.webp" width="800" height="455" alt="문화누리카드 2026년 지원금. 기본은 2020년 12월 31일 이전에 태어난 6세 이상으로 15만원, 청소년기인 2008년부터 2013년생은 1만원을 더해 16만원, 준고령기인 1962년부터 1966년생도 1만원을 더해 16만원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/culture-nuri-card-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/culture-nuri-card-card-1.webp" width="800" height="455"><img src="/images/articles/culture-nuri-card-card-1-m.webp" width="600" height="754" alt="문화누리카드 2026년 지원금. 기본은 2020년 12월 31일 이전에 태어난 6세 이상으로 15만원, 청소년기인 2008년부터 2013년생은 1만원을 더해 16만원, 준고령기인 1962년부터 1966년생도 1만원을 더해 16만원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>생애주기에 따라 15만원에 1만원을 더 받기도 해요.</figcaption>
 </figure>
 
@@ -190,7 +190,7 @@ localSources:
 ## 문화누리카드 신청과 자동재충전 확인
 
 <figure class="shot">
-  <a href="/images/articles/culture-nuri-card-card-2.webp" class="shot__zoom"><img src="/images/articles/culture-nuri-card-card-2.webp" width="800" height="387" alt="문화누리카드 자동재충전 확인 순서. 2025년에 카드를 받았는지, 2025년에 3만원 이상 썼는지, 지금도 수급자격이 있는지 차례로 보고 모두 해당하면 자동재충전돼요. 하나라도 아니면 11월 30일까지 직접 신청해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/culture-nuri-card-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/culture-nuri-card-card-2.webp" width="800" height="387"><img src="/images/articles/culture-nuri-card-card-2-m.webp" width="600" height="878" alt="문화누리카드 자동재충전 확인 순서. 2025년에 카드를 받았는지, 2025년에 3만원 이상 썼는지, 지금도 수급자격이 있는지 차례로 보고 모두 해당하면 자동재충전돼요. 하나라도 아니면 11월 30일까지 직접 신청해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>세 가지 모두 맞아야 신청 없이 충전돼요.</figcaption>
 </figure>
 
@@ -302,7 +302,7 @@ localSources:
 ### 내 돈을 더 넣어 쓰기(본인 충전금)
 
 <figure class="shot">
-  <a href="/images/articles/culture-nuri-card-card-3.webp" class="shot__zoom"><img src="/images/articles/culture-nuri-card-card-3.webp" width="800" height="496" alt="국가지원금과 본인충전금 비교. 국가지원금은 1인당 1년에 한 번만 충전되고 현금으로 찾거나 환불받을 수 없으며 12월 31일 23시 59분이 지나면 국고로 반납돼요. 본인충전금은 카드 앞면 가상계좌로 한 번에 100원 이상 넣고 카드 유효기간까지 쓸 수 있으며 농협 통장이나 농협 영업점으로 환불받아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/culture-nuri-card-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/culture-nuri-card-card-3.webp" width="800" height="496"><img src="/images/articles/culture-nuri-card-card-3-m.webp" width="600" height="946" alt="국가지원금과 본인충전금 비교. 국가지원금은 1인당 1년에 한 번만 충전되고 현금으로 찾거나 환불받을 수 없으며 12월 31일 23시 59분이 지나면 국고로 반납돼요. 본인충전금은 카드 앞면 가상계좌로 한 번에 100원 이상 넣고 카드 유효기간까지 쓸 수 있으며 농협 통장이나 농협 영업점으로 환불받아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>지원금은 연말에 반납되고, 본인충전금은 유효기간까지 써요.</figcaption>
 </figure>
 
@@ -321,7 +321,7 @@ localSources:
 ## 문화누리카드 연말에 꼭 볼 일정과 취소 주의
 
 <figure class="shot">
-  <a href="/images/articles/culture-nuri-card-card-4.webp" class="shot__zoom"><img src="/images/articles/culture-nuri-card-card-4.webp" width="800" height="636" alt="2026년 문화누리카드 연말 일정. 신규발급과 재충전은 11월 30일 18시까지, 온라인·앱 재발급 신청은 12월 15일 23시 59분까지, 사용은 12월 31일 23시 59분까지이고 남은 지원금은 국고로 반납돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/culture-nuri-card-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/culture-nuri-card-card-4.webp" width="800" height="636"><img src="/images/articles/culture-nuri-card-card-4-m.webp" width="600" height="751" alt="2026년 문화누리카드 연말 일정. 신규발급과 재충전은 11월 30일 18시까지, 온라인·앱 재발급 신청은 12월 15일 23시 59분까지, 사용은 12월 31일 23시 59분까지이고 남은 지원금은 국고로 반납돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>12월 31일이 지나면 남은 지원금은 국고로 돌아가요.</figcaption>
 </figure>
 

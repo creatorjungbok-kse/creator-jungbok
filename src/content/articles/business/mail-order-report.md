@@ -121,7 +121,7 @@ localSources:
 ## 통신판매업 신고증 발급 순서
 
 <figure class="shot">
-  <a href="/images/articles/mail-order-report-card-1.webp" class="shot__zoom"><img src="/images/articles/mail-order-report-card-1.webp" width="800" height="774" alt="통신판매업 신고증 발급 순서. 1 구매안전서비스 이용확인증을 먼저 받아요. 2 정부24에서 통신판매업신고를 검색해 신청해요. 3 도메인, 판매방식, 취급품목 같은 판매 정보를 입력하고 확인증을 첨부해요. 4 처리되면 등록면허세를 내고 나의 신청내역에서 신고증을 출력해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/mail-order-report-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/mail-order-report-card-1.webp" width="800" height="774"><img src="/images/articles/mail-order-report-card-1-m.webp" width="600" height="939" alt="통신판매업 신고증 발급 순서. 1 구매안전서비스 이용확인증을 먼저 받아요. 2 정부24에서 통신판매업신고를 검색해 신청해요. 3 도메인, 판매방식, 취급품목 같은 판매 정보를 입력하고 확인증을 첨부해요. 4 처리되면 등록면허세를 내고 나의 신청내역에서 신고증을 출력해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>정부24 기준 처리기간은 3일이에요.</figcaption>
 </figure>
 
@@ -157,7 +157,7 @@ localSources:
 ## 통신판매업 신고 비용과 등록면허세
 
 <figure class="shot">
-  <a href="/images/articles/mail-order-report-card-2.webp" class="shot__zoom"><img src="/images/articles/mail-order-report-card-2.webp" width="800" height="419" alt="통신판매업 신고 비용. 정부24 안내 기준 신고 수수료는 0원, 처리기간은 3일로 시·군·구청이 처리해요. 등록면허세는 제3종으로 매년 1월에 부과돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/mail-order-report-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/mail-order-report-card-2.webp" width="800" height="419"><img src="/images/articles/mail-order-report-card-2-m.webp" width="600" height="693" alt="통신판매업 신고 비용. 정부24 안내 기준 신고 수수료는 0원, 처리기간은 3일로 시·군·구청이 처리해요. 등록면허세는 제3종으로 매년 1월에 부과돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>신고는 무료지만 등록면허세는 따로 내요.</figcaption>
 </figure>
 
@@ -166,7 +166,7 @@ localSources:
 저는 우편으로 고지서를 받았는데, 4만 얼마쯤 냈던 기억이 나요. 통신판매업은 등록면허세 제3종이라 금액이 지역마다 정해져 있거든요.
 
 <figure class="shot">
-  <a href="/images/articles/mail-order-report-card-3.webp" class="shot__zoom"><img src="/images/articles/mail-order-report-card-3.webp" width="800" height="455" alt="통신판매업 등록면허세 제3종, 사업장 소재지 기준. 특별시와 광역시를 포함한 인구 50만 이상 시는 40,500원, 그 밖의 시는 22,500원, 광역시의 군을 포함한 군은 12,000원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/mail-order-report-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/mail-order-report-card-3.webp" width="800" height="455"><img src="/images/articles/mail-order-report-card-3-m.webp" width="600" height="693" alt="통신판매업 등록면허세 제3종, 사업장 소재지 기준. 특별시와 광역시를 포함한 인구 50만 이상 시는 40,500원, 그 밖의 시는 22,500원, 광역시의 군을 포함한 군은 12,000원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>처음 신고할 때 한 번, 그 뒤로는 매년 1월에 고지서가 와요.</figcaption>
 </figure>
 
@@ -197,7 +197,7 @@ localSources:
 ## 통신판매업 신고 안 해도 되는 경우
 
 <figure class="shot">
-  <a href="/images/articles/mail-order-report-card-4.webp" class="shot__zoom"><img src="/images/articles/mail-order-report-card-4.webp" width="800" height="487" alt="통신판매업 신고를 해야 하는지 비교. 일반과세자이면서 직전연도 거래가 50회 이상이거나, 스마트스토어에서 신고 안내를 받았거나, 스마트스토어에 일반·법인 사업자로 입점한다면 신고해야 해요. 간이과세자이거나 직전연도 거래가 50회 미만이면 면제될 수 있지만 관할 구청에 꼭 확인하세요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/mail-order-report-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/mail-order-report-card-4.webp" width="800" height="487"><img src="/images/articles/mail-order-report-card-4-m.webp" width="600" height="864" alt="통신판매업 신고를 해야 하는지 비교. 일반과세자이면서 직전연도 거래가 50회 이상이거나, 스마트스토어에서 신고 안내를 받았거나, 스마트스토어에 일반·법인 사업자로 입점한다면 신고해야 해요. 간이과세자이거나 직전연도 거래가 50회 미만이면 면제될 수 있지만 관할 구청에 꼭 확인하세요." loading="lazy" decoding="async"></picture></a>
   <figcaption>면제 대상이어도 오픈마켓이 신고번호를 요구할 수 있어요.</figcaption>
 </figure>
 

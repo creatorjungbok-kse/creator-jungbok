@@ -154,7 +154,7 @@ localSources:
 ## 실손24 보험청구 방법 7단계
 
 <figure class="shot">
-  <a href="/images/articles/silson24-claim-card-1.webp" class="shot__zoom"><img src="/images/articles/silson24-claim-card-1.webp" width="800" height="913" alt="실손24 보험청구 순서. 1 실손24 앱을 열거나 네이버·토스에서 실손24를 찾고 휴대폰이나 아이핀으로 본인인증한다. 2 자동 조회된 보험계약과 진료받은 병원을 고른다. 3 조회일 기준 3년 안, 2024년 10월 25일 이후 진료일을 고른다. 4 질병인지 상해인지, 처음 받은 진료인지, 입금 계좌를 넣어 청구서를 쓴다. 5 확인하고 전송을 눌러야 청구가 끝난다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson24-claim-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson24-claim-card-1.webp" width="800" height="913"><img src="/images/articles/silson24-claim-card-1-m.webp" width="600" height="1215" alt="실손24 보험청구 순서. 1 실손24 앱을 열거나 네이버·토스에서 실손24를 찾고 휴대폰이나 아이핀으로 본인인증한다. 2 자동 조회된 보험계약과 진료받은 병원을 고른다. 3 조회일 기준 3년 안, 2024년 10월 25일 이후 진료일을 고른다. 4 질병인지 상해인지, 처음 받은 진료인지, 입금 계좌를 넣어 청구서를 쓴다. 5 확인하고 전송을 눌러야 청구가 끝난다." loading="lazy" decoding="async"></picture></a>
   <figcaption>7단계를 다섯 덩어리로 묶었어요. 마지막 전송이 제일 중요해요.</figcaption>
 </figure>
 
@@ -173,7 +173,7 @@ localSources:
 ### 실손24에서 자동으로 되는 것과 직접 하는 것
 
 <figure class="shot">
-  <a href="/images/articles/silson24-claim-card-2.webp" class="shot__zoom"><img src="/images/articles/silson24-claim-card-2.webp" width="800" height="536" alt="실손24 자동 입력과 직접 입력 비교. 자동으로 넘어가는 것은 가입한 보험계약, 진료비 영수증, 진료비 세부산정내역서, 처방전. 내가 직접 하는 것은 질병인지 상해인지, 처음 받은 진료인지, 보험금 받을 계좌, 필요할 때 진단서 사진." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson24-claim-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson24-claim-card-2.webp" width="800" height="536"><img src="/images/articles/silson24-claim-card-2-m.webp" width="600" height="1133" alt="실손24 자동 입력과 직접 입력 비교. 자동으로 넘어가는 것은 가입한 보험계약, 진료비 영수증, 진료비 세부산정내역서, 처방전. 내가 직접 하는 것은 질병인지 상해인지, 처음 받은 진료인지, 보험금 받을 계좌, 필요할 때 진단서 사진." loading="lazy" decoding="async"></picture></a>
   <figcaption>나는 오른쪽 네 가지만 챙기면 돼요.</figcaption>
 </figure>
 
@@ -210,7 +210,7 @@ localSources:
 ## 실손24 보험청구 기간과 수수료
 
 <figure class="shot">
-  <a href="/images/articles/silson24-claim-card-3.webp" class="shot__zoom"><img src="/images/articles/silson24-claim-card-3.webp" width="800" height="419" alt="실손24 보험청구 기간과 수수료. 조회일 기준 3년 안의 진료내역을 청구한다. 앱 설치와 청구 모두 수수료가 없다. 2026년 9월 28일 기준 전국 병원·의원·약국·보건소 10만5,643곳 중 5만340곳, 47.7%가 실손24에 연결됐다고 보도됐다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson24-claim-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson24-claim-card-3.webp" width="800" height="419"><img src="/images/articles/silson24-claim-card-3-m.webp" width="600" height="754" alt="실손24 보험청구 기간과 수수료. 조회일 기준 3년 안의 진료내역을 청구한다. 앱 설치와 청구 모두 수수료가 없다. 2026년 9월 28일 기준 전국 병원·의원·약국·보건소 10만5,643곳 중 5만340곳, 47.7%가 실손24에 연결됐다고 보도됐다." loading="lazy" decoding="async"></picture></a>
   <figcaption>2024년 10월 25일 이전 진료는 실손24로 청구할 수 없어요.</figcaption>
 </figure>
 
@@ -225,7 +225,7 @@ localSources:
 ## 실손24 보험청구 입금
 
 <figure class="shot">
-  <a href="/images/articles/silson24-claim-card-4.webp" class="shot__zoom"><img src="/images/articles/silson24-claim-card-4.webp" width="800" height="362" alt="실손24 보험청구 입금까지 세 단계. 1 전송을 마치면 청구가 보험사에 접수된다. 2 보험사가 서류를 확인하고 지급할 금액을 정한다. 3 서류를 받은 날부터 3영업일 안에 입금하는 것이 원칙이다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson24-claim-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson24-claim-card-4.webp" width="800" height="362"><img src="/images/articles/silson24-claim-card-4-m.webp" width="600" height="709" alt="실손24 보험청구 입금까지 세 단계. 1 전송을 마치면 청구가 보험사에 접수된다. 2 보험사가 서류를 확인하고 지급할 금액을 정한다. 3 서류를 받은 날부터 3영업일 안에 입금하는 것이 원칙이다." loading="lazy" decoding="async"></picture></a>
   <figcaption>조사가 필요하면 입금이 더 늦어져요.</figcaption>
 </figure>
 

@@ -123,7 +123,7 @@ localSources:
 ## 스레드 인스타 분리하는 법
 
 <figure class="shot">
-  <a href="/images/articles/threads-card-1.webp" class="shot__zoom"><img src="/images/articles/threads-card-1.webp" width="800" height="496" alt="스레드에서 따로 되는 것과 인스타에서만 되는 것. 프로필 사진, 소개, 링크, 팔로우와 팔로워, 프로필 비활성화와 삭제는 스레드에서 따로 돼요. 사용자 이름, 개인정보, 인증 배지는 인스타에서만 바꿔요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/threads-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/threads-card-1.webp" width="800" height="496"><img src="/images/articles/threads-card-1-m.webp" width="600" height="946" alt="스레드에서 따로 되는 것과 인스타에서만 되는 것. 프로필 사진, 소개, 링크, 팔로우와 팔로워, 프로필 비활성화와 삭제는 스레드에서 따로 돼요. 사용자 이름, 개인정보, 인증 배지는 인스타에서만 바꿔요." loading="lazy" decoding="async"></picture></a>
   <figcaption>스레드 팔로우는 인스타 팔로우에 영향이 없어요.</figcaption>
 </figure>
 
@@ -148,7 +148,7 @@ Meta 계정으로 관리되는 지역에서는 스레드만 쓰는 비밀번호�
 ## 스레드 비활성화와 탈퇴 차이
 
 <figure class="shot">
-  <a href="/images/articles/threads-card-2.webp" class="shot__zoom"><img src="/images/articles/threads-card-2.webp" width="800" height="487" alt="스레드 비활성화와 삭제 차이. 비활성화는 프로필을 잠시 숨기고 데이터는 그대로이며 일주일에 한 번까지 돼요. 삭제는 게시물과 팔로워가 영구 삭제되고 요청 30일 뒤 확정되며 같은 인스타로 다시 가입하려면 90일을 기다려야 해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/threads-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/threads-card-2.webp" width="800" height="487"><img src="/images/articles/threads-card-2-m.webp" width="600" height="864" alt="스레드 비활성화와 삭제 차이. 비활성화는 프로필을 잠시 숨기고 데이터는 그대로이며 일주일에 한 번까지 돼요. 삭제는 게시물과 팔로워가 영구 삭제되고 요청 30일 뒤 확정되며 같은 인스타로 다시 가입하려면 90일을 기다려야 해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>둘 다 인스타 계정은 그대로예요.</figcaption>
 </figure>
 
@@ -165,7 +165,7 @@ Meta 계정으로 관리되는 지역에서는 스레드만 쓰는 비밀번호�
 ## 스레드 탈퇴하는 법
 
 <figure class="shot">
-  <a href="/images/articles/threads-card-3.webp" class="shot__zoom"><img src="/images/articles/threads-card-3.webp" width="800" height="774" alt="스레드 탈퇴하는 법. 1 오른쪽 아래 프로필로 가요. 2 오른쪽 위 메뉴에서 Meta 계정을 눌러요. 3 계정 관리에서 스레드 프로필 옆 관리를 눌러요. 4 비활성화 또는 삭제에서 프로필 삭제를 눌러요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/threads-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/threads-card-3.webp" width="800" height="774"><img src="/images/articles/threads-card-3-m.webp" width="600" height="878" alt="스레드 탈퇴하는 법. 1 오른쪽 아래 프로필로 가요. 2 오른쪽 위 메뉴에서 Meta 계정을 눌러요. 3 계정 관리에서 스레드 프로필 옆 관리를 눌러요. 4 비활성화 또는 삭제에서 프로필 삭제를 눌러요." loading="lazy" decoding="async"></picture></a>
   <figcaption>30일 안에 다시 로그인하면 삭제가 취소돼요.</figcaption>
 </figure>
 

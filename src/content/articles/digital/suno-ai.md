@@ -125,7 +125,7 @@ localSources:
 ## 수노 AI 요금제 무료와 유료 차이
 
 <figure class="shot">
-  <a href="/images/articles/suno-ai-card-1.webp" class="shot__zoom"><img src="/images/articles/suno-ai-card-1.webp" width="800" height="496" alt="수노 무료와 유료 차이. 무료 베이직은 매일 50크레딧을 주지만 노래 소유권은 수노에 있고 수익화가 안 돼요. 유료 프로와 프리미어는 월 10달러부터이고 노래 소유권이 나에게 있어서 유통과 수익화가 가능해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/suno-ai-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/suno-ai-card-1.webp" width="800" height="496"><img src="/images/articles/suno-ai-card-1-m.webp" width="600" height="946" alt="수노 무료와 유료 차이. 무료 베이직은 매일 50크레딧을 주지만 노래 소유권은 수노에 있고 수익화가 안 돼요. 유료 프로와 프리미어는 월 10달러부터이고 노래 소유권이 나에게 있어서 유통과 수익화가 가능해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>유료일 때 만든 노래는 해지해도 내 것으로 남아요.</figcaption>
 </figure>
 
@@ -138,7 +138,7 @@ localSources:
 ## 수노 AI 저작권 확인할 것
 
 <figure class="shot">
-  <a href="/images/articles/suno-ai-card-3.webp" class="shot__zoom"><img src="/images/articles/suno-ai-card-3.webp" width="800" height="570" alt="수노 저작권 확인할 것. 유료 구독 중에 만든 노래인지 보고, 무료 때 만든 노래는 나중에 유료로 바꿔도 상업적으로 쓸 수 없고, 가사를 직접 썼다면 가사는 내 것이며, AI 노래 자체는 저작권 보호가 약할 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/suno-ai-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/suno-ai-card-3.webp" width="800" height="570"><img src="/images/articles/suno-ai-card-3-m.webp" width="600" height="794" alt="수노 저작권 확인할 것. 유료 구독 중에 만든 노래인지 보고, 무료 때 만든 노래는 나중에 유료로 바꿔도 상업적으로 쓸 수 없고, 가사를 직접 썼다면 가사는 내 것이며, AI 노래 자체는 저작권 보호가 약할 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>프롬프트를 쓴 것만으로는 작곡으로 인정되지 않을 수 있어요.</figcaption>
 </figure>
 
@@ -151,7 +151,7 @@ localSources:
 ## 수노 AI 노래로 수익 내는 법
 
 <figure class="shot">
-  <a href="/images/articles/suno-ai-card-2.webp" class="shot__zoom"><img src="/images/articles/suno-ai-card-2.webp" width="800" height="387" alt="AI 노래로 수익 내는 흐름. 수노 유료로 작곡해서 내 소유 노래를 만들고, 마스터링으로 음질을 다듬고, 유통사에 올려 애플뮤직 등에 배포하고, 스트리밍 수익을 정산받아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/suno-ai-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/suno-ai-card-2.webp" width="800" height="387"><img src="/images/articles/suno-ai-card-2-m.webp" width="600" height="878" alt="AI 노래로 수익 내는 흐름. 수노 유료로 작곡해서 내 소유 노래를 만들고, 마스터링으로 음질을 다듬고, 유통사에 올려 애플뮤직 등에 배포하고, 스트리밍 수익을 정산받아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>무료로 만든 노래는 이 흐름에 쓸 수 없어요.</figcaption>
 </figure>
 

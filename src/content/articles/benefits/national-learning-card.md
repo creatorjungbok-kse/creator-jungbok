@@ -103,7 +103,7 @@ localSources:
 ## 내일배움카드 지원 금액
 
 <figure class="shot">
-  <a href="/images/articles/national-learning-card-card-1.webp" class="shot__zoom"><img src="/images/articles/national-learning-card-card-1.webp" width="800" height="419" alt="내일배움카드 지원 한도. 기본 한도는 5년 동안 300만원, 추가 대상이면 200만원을 더 받아 총 500만원까지, 유효기간은 발급일부터 5년이고 지나면 남은 금액은 사라진다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-learning-card-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-learning-card-card-1.webp" width="800" height="419"><img src="/images/articles/national-learning-card-card-1-m.webp" width="600" height="693" alt="내일배움카드 지원 한도. 기본 한도는 5년 동안 300만원, 추가 대상이면 200만원을 더 받아 총 500만원까지, 유효기간은 발급일부터 5년이고 지나면 남은 금액은 사라진다." loading="lazy" decoding="async"></picture></a>
   <figcaption>기본 300만원을 다 쓴 뒤 추가 대상이면 200만원을 더 받아요.</figcaption>
 </figure>
 
@@ -123,7 +123,7 @@ localSources:
 ## 내일배움카드 지원 제외 대상과 예외
 
 <figure class="shot">
-  <a href="/images/articles/national-learning-card-card-2.webp" class="shot__zoom"><img src="/images/articles/national-learning-card-card-2.webp" width="800" height="541" alt="내일배움카드를 받을 수 있는 사람과 받을 수 없는 사람. 받을 수 있는 사람은 구직 등록을 먼저 한 실업자, 휴직자를 포함한 재직자, 자영업자, 고등학교 3학년과 졸업까지 2년 이내 남은 대학생. 받을 수 없는 사람은 공무원과 사립학교 교직원, 만 75세 이상, 대규모기업에 다니는 45세 미만이면서 월평균 임금 300만원 이상인 근로자, 개업 1년 미만 자영업자." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-learning-card-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-learning-card-card-2.webp" width="800" height="541"><img src="/images/articles/national-learning-card-card-2-m.webp" width="600" height="1051" alt="내일배움카드를 받을 수 있는 사람과 받을 수 없는 사람. 받을 수 있는 사람은 구직 등록을 먼저 한 실업자, 휴직자를 포함한 재직자, 자영업자, 고등학교 3학년과 졸업까지 2년 이내 남은 대학생. 받을 수 없는 사람은 공무원과 사립학교 교직원, 만 75세 이상, 대규모기업에 다니는 45세 미만이면서 월평균 임금 300만원 이상인 근로자, 개업 1년 미만 자영업자." loading="lazy" decoding="async"></picture></a>
   <figcaption>대기업 근로자도 기간제나 육아휴직 중이면 예외로 받을 수 있어요.</figcaption>
 </figure>
 
@@ -155,7 +155,7 @@ localSources:
 ## 내일배움카드 신청 순서
 
 <figure class="shot">
-  <a href="/images/articles/national-learning-card-card-3.webp" class="shot__zoom"><img src="/images/articles/national-learning-card-card-3.webp" width="800" height="913" alt="내일배움카드 신청부터 수료까지 다섯 단계. 1 실업자만 고용24에 구직 등록을 하고 이미 했다면 생략한다. 2 고용24 온라인이나 거주지 관할 고용센터에서 카드 발급을 신청한다. 3 접수일부터 7일 안에 결과가 나오고 카드를 받는다. 4 훈련과정을 찾아 수강 신청하고 140시간 이상 과정은 훈련 진단·상담을 먼저 받는다. 5 수료 후 30일 안에 만족도 조사를 한다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-learning-card-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-learning-card-card-3.webp" width="800" height="913"><img src="/images/articles/national-learning-card-card-3-m.webp" width="600" height="1047" alt="내일배움카드 신청부터 수료까지 다섯 단계. 1 실업자만 고용24에 구직 등록을 하고 이미 했다면 생략한다. 2 고용24 온라인이나 거주지 관할 고용센터에서 카드 발급을 신청한다. 3 접수일부터 7일 안에 결과가 나오고 카드를 받는다. 4 훈련과정을 찾아 수강 신청하고 140시간 이상 과정은 훈련 진단·상담을 먼저 받는다. 5 수료 후 30일 안에 만족도 조사를 한다." loading="lazy" decoding="async"></picture></a>
   <figcaption>구직 등록은 실업자만 해요. 나머지 순서는 모두 같아요.</figcaption>
 </figure>
 
@@ -182,7 +182,7 @@ localSources:
 ### 훈련장려금
 
 <figure class="shot">
-  <a href="/images/articles/national-learning-card-card-4.webp" class="shot__zoom"><img src="/images/articles/national-learning-card-card-4.webp" width="800" height="455" alt="내일배움카드 훈련장려금. 하루 훈련시간 5시간 미만이면 출석일 하루 2,500원으로 월 최대 5만원, 5시간 이상이면 출석일 하루 5,800원으로 월 최대 11만6천원, 자영업자인 피보험자는 월 최대 36만원. 140시간 이상 과정에서 출석률 80% 이상인 달에 받는다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-learning-card-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-learning-card-card-4.webp" width="800" height="455"><img src="/images/articles/national-learning-card-card-4-m.webp" width="600" height="693" alt="내일배움카드 훈련장려금. 하루 훈련시간 5시간 미만이면 출석일 하루 2,500원으로 월 최대 5만원, 5시간 이상이면 출석일 하루 5,800원으로 월 최대 11만6천원, 자영업자인 피보험자는 월 최대 36만원. 140시간 이상 과정에서 출석률 80% 이상인 달에 받는다." loading="lazy" decoding="async"></picture></a>
   <figcaption>실업급여를 받는 중이면 훈련장려금은 나오지 않아요.</figcaption>
 </figure>
 

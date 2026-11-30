@@ -116,7 +116,7 @@ localSources:
 ### PC에서 일반결제 등록하기
 
 <figure class="shot">
-  <a href="/images/articles/culture-nuri-card-online-card-1.webp" class="shot__zoom"><img src="/images/articles/culture-nuri-card-online-card-1.webp" width="800" height="913" alt="NH농협카드 홈페이지에서 PC로 하는 문화누리카드 일반결제 등록 순서 다섯 단계. 1단계 로그인하고 마이, 안심결제, 일반결제, 서비스안내, 서비스등록으로 이동. 2단계 약관에 동의하고 문화누리카드 번호 16자리 입력. 3단계 주민등록번호, CVC, 카드 비밀번호 4자리, 유효기간 입력. 4단계 6자리 이상의 일반결제 비밀번호와 개인확인 메시지 설정. 5단계 인증 금액을 정하고(30만원 권장) 공동인증서나 휴대전화로 본인인증." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/culture-nuri-card-online-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/culture-nuri-card-online-card-1.webp" width="800" height="913"><img src="/images/articles/culture-nuri-card-online-card-1-m.webp" width="600" height="1210" alt="NH농협카드 홈페이지에서 PC로 하는 문화누리카드 일반결제 등록 순서 다섯 단계. 1단계 로그인하고 마이, 안심결제, 일반결제, 서비스안내, 서비스등록으로 이동. 2단계 약관에 동의하고 문화누리카드 번호 16자리 입력. 3단계 주민등록번호, CVC, 카드 비밀번호 4자리, 유효기간 입력. 4단계 6자리 이상의 일반결제 비밀번호와 개인확인 메시지 설정. 5단계 인증 금액을 정하고(30만원 권장) 공동인증서나 휴대전화로 본인인증." loading="lazy" decoding="async"></picture></a>
   <figcaption>농협카드 홈페이지(PC)에서 다섯 단계면 일반결제 등록이 끝나요.</figcaption>
 </figure>
 
@@ -135,7 +135,7 @@ localSources:
 ## 문화누리카드 온라인 결제 순서
 
 <figure class="shot">
-  <a href="/images/articles/culture-nuri-card-online-card-2.webp" class="shot__zoom"><img src="/images/articles/culture-nuri-card-online-card-2.webp" width="800" height="387" alt="문화누리카드 온라인 결제 순서 네 단계. 1단계 문화누리카드 누리집 온라인 가맹점에서 사이트를 찾아 링크로 접속, 2단계 결제 단계에서 신용카드 선택, 3단계 카드사 목록에서 문화누리카드, 없으면 농협카드 선택, 4단계 일반결제로 결제하고 NHpay에 등록했다면 NH농협카드 앱카드로도 결제 가능." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/culture-nuri-card-online-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/culture-nuri-card-online-card-2.webp" width="800" height="387"><img src="/images/articles/culture-nuri-card-online-card-2-m.webp" width="600" height="939" alt="문화누리카드 온라인 결제 순서 네 단계. 1단계 문화누리카드 누리집 온라인 가맹점에서 사이트를 찾아 링크로 접속, 2단계 결제 단계에서 신용카드 선택, 3단계 카드사 목록에서 문화누리카드, 없으면 농협카드 선택, 4단계 일반결제로 결제하고 NHpay에 등록했다면 NH농협카드 앱카드로도 결제 가능." loading="lazy" decoding="async"></picture></a>
   <figcaption>누리집에서 가맹점을 찾고 신용카드, 문화누리카드(또는 농협카드), 일반결제 순서로 내요.</figcaption>
 </figure>
 
@@ -174,7 +174,7 @@ localSources:
 ### 온라인에서 안 되는 곳
 
 <figure class="shot">
-  <a href="/images/articles/culture-nuri-card-online-card-3.webp" class="shot__zoom"><img src="/images/articles/culture-nuri-card-online-card-3.webp" width="800" height="541" alt="문화누리카드 온라인에서 되는 곳과 안 되는 곳(10월 27일 누리집 검색 기준). 결제되는 곳은 누리집 온라인 가맹점에서 검색되는 곳으로 교보문고, YES24 도서, 알라딘, 영풍문고 온라인, 가맹점으로 등록된 화방·문구 쇼핑몰이에요. 결제 안 되는 곳은 쿠팡, G마켓, 옥션 같은 오픈마켓과 일반 쇼핑몰 문구이고, 다른 카드와 나눠 내는 복합결제도 안 돼서 잔액보다 큰 금액은 결제할 수 없어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/culture-nuri-card-online-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/culture-nuri-card-online-card-3.webp" width="800" height="541"><img src="/images/articles/culture-nuri-card-online-card-3-m.webp" width="600" height="1051" alt="문화누리카드 온라인에서 되는 곳과 안 되는 곳(10월 27일 누리집 검색 기준). 결제되는 곳은 누리집 온라인 가맹점에서 검색되는 곳으로 교보문고, YES24 도서, 알라딘, 영풍문고 온라인, 가맹점으로 등록된 화방·문구 쇼핑몰이에요. 결제 안 되는 곳은 쿠팡, G마켓, 옥션 같은 오픈마켓과 일반 쇼핑몰 문구이고, 다른 카드와 나눠 내는 복합결제도 안 돼서 잔액보다 큰 금액은 결제할 수 없어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>누리집에서 검색되는 가맹점만 되고, 오픈마켓과 복합결제는 안 돼요.</figcaption>
 </figure>
 
@@ -194,7 +194,7 @@ localSources:
 ## 문화누리카드 취소와 환불 연말 주의
 
 <figure class="shot">
-  <a href="/images/articles/culture-nuri-card-online-card-4.webp" class="shot__zoom"><img src="/images/articles/culture-nuri-card-online-card-4.webp" width="800" height="528" alt="문화누리카드 취소와 환불. 당일 취소는 대부분 그날 환불돼요. 그 외 취소는 가맹점에 따라 며칠이 걸려요. 12월 20일 이후 취소는 환불이 해를 넘겨 지원금이 국고로 돌아갈 수 있어 주의해야 해요. 예매 취소 수수료는 본인이 내요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/culture-nuri-card-online-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/culture-nuri-card-online-card-4.webp" width="800" height="528"><img src="/images/articles/culture-nuri-card-online-card-4-m.webp" width="600" height="849" alt="문화누리카드 취소와 환불. 당일 취소는 대부분 그날 환불돼요. 그 외 취소는 가맹점에 따라 며칠이 걸려요. 12월 20일 이후 취소는 환불이 해를 넘겨 지원금이 국고로 돌아갈 수 있어 주의해야 해요. 예매 취소 수수료는 본인이 내요." loading="lazy" decoding="async"></picture></a>
   <figcaption>12월 20일이 지나서 취소하면 지원금이 사라질 수 있어요.</figcaption>
 </figure>
 

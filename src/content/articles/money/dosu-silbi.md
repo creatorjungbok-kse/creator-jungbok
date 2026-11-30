@@ -125,7 +125,7 @@ localSources:
 ## 도수치료 실비 제한 바뀐 점
 
 <figure class="shot">
-  <a href="/images/articles/dosu-card-2-stat.webp" class="shot__zoom"><img src="/images/articles/dosu-card-2-stat.webp" width="800" height="419" alt="도수치료 실비 제한 핵심 숫자. 1회 가격 43,850원, 본인부담률 95%, 인정 횟수 연 15회(주 2회, 최대 24회)." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/dosu-card-2-stat.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/dosu-card-2-stat.webp" width="800" height="419"><img src="/images/articles/dosu-card-2-stat-m.webp" width="600" height="754" alt="도수치료 실비 제한 핵심 숫자. 1회 가격 43,850원, 본인부담률 95%, 인정 횟수 연 15회(주 2회, 최대 24회)." loading="lazy" decoding="async"></picture></a>
   <figcaption>2026년 7월 1일 관리급여 시행 뒤 바뀐 숫자예요.</figcaption>
 </figure>
 
@@ -145,7 +145,7 @@ localSources:
 ## 도수치료 실비 세대별로 돌려받는 돈
 
 <figure class="shot">
-  <a href="/images/articles/dosu-card-3-table.webp" class="shot__zoom"><img src="/images/articles/dosu-card-3-table.webp" width="800" height="601" alt="도수치료 실비 세대별 자기부담. 진료비 10만원일 때 1세대 급여 0%로 0원, 2세대와 3세대 급여 10%로 약 9,500원, 4세대 급여 20%로 약 1.9만원, 5세대 외래 95%로 거의 다 부담." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/dosu-card-3-table.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/dosu-card-3-table.webp" width="800" height="601"><img src="/images/articles/dosu-card-3-table-m.webp" width="600" height="1066" alt="도수치료 실비 세대별 자기부담. 진료비 10만원일 때 1세대 급여 0%로 0원, 2세대와 3세대 급여 10%로 약 9,500원, 4세대 급여 20%로 약 1.9만원, 5세대 외래 95%로 거의 다 부담." loading="lazy" decoding="async"></picture></a>
   <figcaption>금융위원회 예시예요. 공제금액은 빼고 비율만 본 거예요.</figcaption>
 </figure>
 
@@ -168,7 +168,7 @@ localSources:
 ## 도수치료 실비 청구 서류
 
 <figure class="shot">
-  <a href="/images/articles/dosu-card-5-check.webp" class="shot__zoom"><img src="/images/articles/dosu-card-5-check.webp" width="800" height="570" alt="도수치료 실비 청구 서류 체크리스트. 질병분류기호가 적힌 처방전, 진료비 영수증, 진료비 세부내역서, 보험사가 요청하면 의사 소견서." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/dosu-card-5-check.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/dosu-card-5-check.webp" width="800" height="570"><img src="/images/articles/dosu-card-5-check-m.webp" width="600" height="702" alt="도수치료 실비 청구 서류 체크리스트. 질병분류기호가 적힌 처방전, 진료비 영수증, 진료비 세부내역서, 보험사가 요청하면 의사 소견서." loading="lazy" decoding="async"></picture></a>
   <figcaption>통원 기준이에요. 입원이면 진단서를 더해요.</figcaption>
 </figure>
 
@@ -187,7 +187,7 @@ localSources:
 ## 도수치료 실비 안 나올 때 확인할 것
 
 <figure class="shot">
-  <a href="/images/articles/dosu-card-4-ox.webp" class="shot__zoom"><img src="/images/articles/dosu-card-4-ox.webp" width="800" height="487" alt="도수치료 실비 되는 경우와 안 되는 경우. 받을 수 있는 경우는 의사의 치료 목적 처방, 물리치료 2주 4회 뒤, 주 2회 연 15회 이내. 안 나오는 경우는 피로회복 체형교정, 인정 횟수를 넘긴 치료, 선행치료 기록 없음." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/dosu-card-4-ox.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/dosu-card-4-ox.webp" width="800" height="487"><img src="/images/articles/dosu-card-4-ox-m.webp" width="600" height="925" alt="도수치료 실비 되는 경우와 안 되는 경우. 받을 수 있는 경우는 의사의 치료 목적 처방, 물리치료 2주 4회 뒤, 주 2회 연 15회 이내. 안 나오는 경우는 피로회복 체형교정, 인정 횟수를 넘긴 치료, 선행치료 기록 없음." loading="lazy" decoding="async"></picture></a>
   <figcaption>피로회복이나 체형교정 목적은 건강보험도 실비도 안 돼요.</figcaption>
 </figure>
 

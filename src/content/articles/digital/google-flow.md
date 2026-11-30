@@ -119,7 +119,7 @@ localSources:
 ## 구글 플로우 무료 사용법
 
 <figure class="shot">
-  <a href="/images/articles/google-flow-card-1.webp" class="shot__zoom"><img src="/images/articles/google-flow-card-1.webp" width="800" height="419" alt="구글 플로우 무료 기준. 구독 없이도 하루 50크레딧을 주고 매일 다시 충전돼요. 이미지 생성은 크레딧을 쓰지 않고 모델별 하루 한도가 있어요. 만 18세 이상이어야 하고 연령 인증이 필요해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/google-flow-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/google-flow-card-1.webp" width="800" height="419"><img src="/images/articles/google-flow-card-1-m.webp" width="600" height="693" alt="구글 플로우 무료 기준. 구독 없이도 하루 50크레딧을 주고 매일 다시 충전돼요. 이미지 생성은 크레딧을 쓰지 않고 모델별 하루 한도가 있어요. 만 18세 이상이어야 하고 연령 인증이 필요해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>남은 무료 크레딧은 다음 날로 넘어가지 않아요.</figcaption>
 </figure>
 
@@ -147,7 +147,7 @@ localSources:
 ## 구글 플로우 크레딧 얼마나 드나
 
 <figure class="shot">
-  <a href="/images/articles/google-flow-card-2.webp" class="shot__zoom"><img src="/images/articles/google-flow-card-2.webp" width="800" height="455" alt="구글 플로우 영상 크레딧. Omni Flash 1.2로 360p 10초 영상은 10크레딧, 720p 10초 영상은 30크레딧이 들어요. Veo 3.1 Lite는 8초 이하 영상 한 개에 10크레딧이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/google-flow-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/google-flow-card-2.webp" width="800" height="455"><img src="/images/articles/google-flow-card-2-m.webp" width="600" height="693" alt="구글 플로우 영상 크레딧. Omni Flash 1.2로 360p 10초 영상은 10크레딧, 720p 10초 영상은 30크레딧이 들어요. Veo 3.1 Lite는 8초 이하 영상 한 개에 10크레딧이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>울트라 요금제는 Veo 3.1 Lite가 5크레딧이에요.</figcaption>
 </figure>
 
@@ -164,7 +164,7 @@ localSources:
 ## 구글 플로우 크레딧 충전 방법
 
 <figure class="shot">
-  <a href="/images/articles/google-flow-card-3.webp" class="shot__zoom"><img src="/images/articles/google-flow-card-3.webp" width="800" height="774" alt="구글 플로우 크레딧 충전하는 법. 1 Google One에 들어가요. 2 AI 크레딧 활동 화면을 열어요. 3 AI 크레딧 받기를 누르고 2,500개, 5,000개, 20,000개 같은 수량을 골라요. 4 구매를 눌러 결제해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/google-flow-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/google-flow-card-3.webp" width="800" height="774"><img src="/images/articles/google-flow-card-3-m.webp" width="600" height="878" alt="구글 플로우 크레딧 충전하는 법. 1 Google One에 들어가요. 2 AI 크레딧 활동 화면을 열어요. 3 AI 크레딧 받기를 누르고 2,500개, 5,000개, 20,000개 같은 수량을 골라요. 4 구매를 눌러 결제해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>Plus 요금제는 크레딧을 따로 살 수 없어요.</figcaption>
 </figure>
 
@@ -180,7 +180,7 @@ localSources:
 ## 구글 플로우 요금제 가격 비교
 
 <figure class="shot">
-  <a href="/images/articles/google-flow-card-4.webp" class="shot__zoom"><img src="/images/articles/google-flow-card-4.webp" width="800" height="528" alt="구글 플로우 요금제 가격. AI Plus는 월 7,500원에 Flow 크레딧 200개, AI Pro는 월 29,000원에 1,000개, AI Ultra는 월 119,000원에 10,000개, 월 300,000원 요금제는 25,000개예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/google-flow-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/google-flow-card-4.webp" width="800" height="528"><img src="/images/articles/google-flow-card-4-m.webp" width="600" height="849" alt="구글 플로우 요금제 가격. AI Plus는 월 7,500원에 Flow 크레딧 200개, AI Pro는 월 29,000원에 1,000개, AI Ultra는 월 119,000원에 10,000개, 월 300,000원 요금제는 25,000개예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>매달 받은 크레딧은 다음 달로 넘어가지 않아요.</figcaption>
 </figure>
 

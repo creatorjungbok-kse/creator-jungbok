@@ -146,7 +146,7 @@ localSources:
 ## 주휴수당 조건 4가지
 
 <figure class="shot">
-  <a href="/images/articles/weekly-holiday-pay-conditions-card-1.webp" class="shot__zoom"><img src="/images/articles/weekly-holiday-pay-conditions-card-1.webp" width="800" height="774" alt="주휴수당 조건 4가지. 1 근로기준법상 근로자인지 본다. 아르바이트, 파트타임, 일용직도 근로자라면 해당한다. 2 4주 평균 1주 약속한 근로시간이 15시간 이상인지 본다. 3 그 주에 일하기로 한 날을 모두 출근했는지 본다. 4 1주 연속 7일 동안 근로관계가 이어졌는지 본다. 모두 예이면 그 주 주휴수당이 생기고 5인 미만 사업장도 같다. 하나라도 아니오면 그 주는 없고 다음 주는 다시 판단한다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/weekly-holiday-pay-conditions-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/weekly-holiday-pay-conditions-card-1.webp" width="800" height="774"><img src="/images/articles/weekly-holiday-pay-conditions-card-1-m.webp" width="600" height="915" alt="주휴수당 조건 4가지. 1 근로기준법상 근로자인지 본다. 아르바이트, 파트타임, 일용직도 근로자라면 해당한다. 2 4주 평균 1주 약속한 근로시간이 15시간 이상인지 본다. 3 그 주에 일하기로 한 날을 모두 출근했는지 본다. 4 1주 연속 7일 동안 근로관계가 이어졌는지 본다. 모두 예이면 그 주 주휴수당이 생기고 5인 미만 사업장도 같다. 하나라도 아니오면 그 주는 없고 다음 주는 다시 판단한다." loading="lazy" decoding="async"></picture></a>
   <figcaption>하나라도 아니면 그 주는 없고, 다음 주는 다시 따져요.</figcaption>
 </figure>
 
@@ -164,7 +164,7 @@ localSources:
 ### 15시간 세는 법
 
 <figure class="shot">
-  <a href="/images/articles/weekly-holiday-pay-conditions-card-2.webp" class="shot__zoom"><img src="/images/articles/weekly-holiday-pay-conditions-card-2.webp" width="800" height="391" alt="주휴수당 15시간 4주 평균 계산 예시. 주마다 10시간, 20시간, 15시간, 15시간을 일하기로 했다면 4주 합계 60시간을 4주로 나눠 1주 평균 15시간이라 조건에 해당한다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/weekly-holiday-pay-conditions-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/weekly-holiday-pay-conditions-card-2.webp" width="800" height="391"><img src="/images/articles/weekly-holiday-pay-conditions-card-2-m.webp" width="600" height="755" alt="주휴수당 15시간 4주 평균 계산 예시. 주마다 10시간, 20시간, 15시간, 15시간을 일하기로 했다면 4주 합계 60시간을 4주로 나눠 1주 평균 15시간이라 조건에 해당한다." loading="lazy" decoding="async"></picture></a>
   <figcaption>4주보다 짧게 일하면 그 기간만 평균해요.</figcaption>
 </figure>
 
@@ -202,7 +202,7 @@ localSources:
 ## 주휴수당 결근과 조퇴 공휴일 판단
 
 <figure class="shot">
-  <a href="/images/articles/weekly-holiday-pay-conditions-card-3.webp" class="shot__zoom"><img src="/images/articles/weekly-holiday-pay-conditions-card-3.webp" width="800" height="487" alt="주휴수당 결근 판단. 지각·조퇴, 휴가·휴일·휴업, 5인 이상 사업장에서 공휴일에 쉰 날은 결근이 아니라서 나머지 날을 나왔다면 개근이다. 일하기로 한 날에 스스로 안 나온 날은 결근이라 그 주 주휴수당은 없고 다음 주는 다시 판단한다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/weekly-holiday-pay-conditions-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/weekly-holiday-pay-conditions-card-3.webp" width="800" height="487"><img src="/images/articles/weekly-holiday-pay-conditions-card-3-m.webp" width="600" height="925" alt="주휴수당 결근 판단. 지각·조퇴, 휴가·휴일·휴업, 5인 이상 사업장에서 공휴일에 쉰 날은 결근이 아니라서 나머지 날을 나왔다면 개근이다. 일하기로 한 날에 스스로 안 나온 날은 결근이라 그 주 주휴수당은 없고 다음 주는 다시 판단한다." loading="lazy" decoding="async"></picture></a>
   <figcaption>지각·조퇴로 못 일한 시간의 임금은 깎일 수 있어요.</figcaption>
 </figure>
 
@@ -231,7 +231,7 @@ localSources:
 ### 5인 미만 사업장의 주휴수당
 
 <figure class="shot">
-  <a href="/images/articles/weekly-holiday-pay-conditions-card-4.webp" class="shot__zoom"><img src="/images/articles/weekly-holiday-pay-conditions-card-4.webp" width="800" height="496" alt="5인 미만 사업장 주휴수당 비교. 주휴수당과 주 15시간·개근·1주 근로관계 조건은 똑같이 적용된다. 공휴일 유급휴일, 연장·야간·휴일근로 가산수당, 연차휴가 규정은 적용되지 않는다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/weekly-holiday-pay-conditions-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/weekly-holiday-pay-conditions-card-4.webp" width="800" height="496"><img src="/images/articles/weekly-holiday-pay-conditions-card-4-m.webp" width="600" height="983" alt="5인 미만 사업장 주휴수당 비교. 주휴수당과 주 15시간·개근·1주 근로관계 조건은 똑같이 적용된다. 공휴일 유급휴일, 연장·야간·휴일근로 가산수당, 연차휴가 규정은 적용되지 않는다." loading="lazy" decoding="async"></picture></a>
   <figcaption>주휴일에 일해도 1.5배 가산수당을 줄 의무는 없어요.</figcaption>
 </figure>
 

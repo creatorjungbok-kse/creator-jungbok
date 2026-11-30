@@ -139,7 +139,7 @@ localSources:
 ## 부가세 계산기 없이 1.1로 계산하는 법
 
 <figure class="shot">
-  <a href="/images/articles/vat-calculator-card-1.webp" class="shot__zoom"><img src="/images/articles/vat-calculator-card-1.webp" width="800" height="455" alt="부가세 계산 공식 세 가지. 부가세를 더할 때는 공급가액 200,000원에 1.1을 곱해 220,000원, 부가세를 뺄 때는 합계 220,000원을 1.1로 나눠 200,000원, 부가세만 알고 싶을 때는 합계 220,000원을 11로 나눠 20,000원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/vat-calculator-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/vat-calculator-card-1.webp" width="800" height="455"><img src="/images/articles/vat-calculator-card-1-m.webp" width="600" height="693" alt="부가세 계산 공식 세 가지. 부가세를 더할 때는 공급가액 200,000원에 1.1을 곱해 220,000원, 부가세를 뺄 때는 합계 220,000원을 1.1로 나눠 200,000원, 부가세만 알고 싶을 때는 합계 220,000원을 11로 나눠 20,000원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>더할 때는 × 1.1, 뺄 때는 ÷ 1.1, 부가세만 볼 때는 ÷ 11이에요.</figcaption>
 </figure>
 
@@ -148,7 +148,7 @@ localSources:
 ### 가장 많이 하는 실수
 
 <figure class="shot">
-  <a href="/images/articles/vat-calculator-card-2.webp" class="shot__zoom"><img src="/images/articles/vat-calculator-card-2.webp" width="800" height="433" alt="합계 220,000원의 공급가액 구하기 비교. 맞는 계산은 220,000원을 1.1로 나눠 공급가액 200,000원이 나와요. 틀린 계산은 220,000원에서 10%를 빼는 것으로 198,000원이 나와요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/vat-calculator-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/vat-calculator-card-2.webp" width="800" height="433"><img src="/images/articles/vat-calculator-card-2-m.webp" width="600" height="737" alt="합계 220,000원의 공급가액 구하기 비교. 맞는 계산은 220,000원을 1.1로 나눠 공급가액 200,000원이 나와요. 틀린 계산은 220,000원에서 10%를 빼는 것으로 198,000원이 나와요." loading="lazy" decoding="async"></picture></a>
   <figcaption>합계에서 10%를 빼지 말고, 꼭 1.1로 나눠 주세요.</figcaption>
 </figure>
 
@@ -182,7 +182,7 @@ ROUND(…,0)은 원 단위에서 반올림하라는 뜻이에요. 위 계산기�
 ## 일반과세자 부가세 계산법
 
 <figure class="shot">
-  <a href="/images/articles/vat-calculator-card-3.webp" class="shot__zoom"><img src="/images/articles/vat-calculator-card-3.webp" width="800" height="391" alt="일반과세자 납부세액 계산. 매출 1,000만원의 매출세액 100만원에서 세금계산서 등으로 받은 매입세액 30만원을 빼면 낼 부가세는 70만원이에요. 예정고지로 미리 낸 세액과 세액공제·가산세는 따로 더하거나 빼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/vat-calculator-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/vat-calculator-card-3.webp" width="800" height="391"><img src="/images/articles/vat-calculator-card-3-m.webp" width="600" height="755" alt="일반과세자 납부세액 계산. 매출 1,000만원의 매출세액 100만원에서 세금계산서 등으로 받은 매입세액 30만원을 빼면 낼 부가세는 70만원이에요. 예정고지로 미리 낸 세액과 세액공제·가산세는 따로 더하거나 빼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>매입세액이 더 크면 그만큼 돌려받아요.</figcaption>
 </figure>
 
@@ -225,7 +225,7 @@ ROUND(…,0)은 원 단위에서 반올림하라는 뜻이에요. 위 계산기�
 ### 업종별 부가가치율
 
 <figure class="shot">
-  <a href="/images/articles/vat-calculator-card-4.webp" class="shot__zoom"><img src="/images/articles/vat-calculator-card-4.webp" width="800" height="621" alt="간이과세자 업종별 부가가치율. 소매업·음식점업 15%, 제조업·농업·임업·어업 20%, 숙박업 25%, 건설업·정보통신업 30%, 그 밖의 서비스업 30%, 금융·보험 관련 서비스업과 부동산임대업 등 40%예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/vat-calculator-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/vat-calculator-card-4.webp" width="800" height="621"><img src="/images/articles/vat-calculator-card-4-m.webp" width="600" height="996" alt="간이과세자 업종별 부가가치율. 소매업·음식점업 15%, 제조업·농업·임업·어업 20%, 숙박업 25%, 건설업·정보통신업 30%, 그 밖의 서비스업 30%, 금융·보험 관련 서비스업과 부동산임대업 등 40%예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>업종이 정확히 어디 들어가는지는 아래 표로 확인해요.</figcaption>
 </figure>
 

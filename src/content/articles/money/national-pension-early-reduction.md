@@ -122,7 +122,7 @@ localSources:
 ## 국민연금 조기수령 감액률
 
 <figure class="shot">
-  <a href="/images/articles/national-pension-early-reduction-card-1.webp" class="shot__zoom"><img src="/images/articles/national-pension-early-reduction-card-1.webp" width="800" height="565" alt="국민연금 조기수령 받는 비율. 5년 일찍 받으면 30% 줄어 70%, 4년 일찍 24% 줄어 76%, 3년 일찍 18% 줄어 82%, 2년 일찍 12% 줄어 88%, 1년 일찍 6% 줄어 94%를 받아요. 줄어든 비율은 평생 적용돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-pension-early-reduction-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-pension-early-reduction-card-1.webp" width="800" height="565"><img src="/images/articles/national-pension-early-reduction-card-1-m.webp" width="600" height="878" alt="국민연금 조기수령 받는 비율. 5년 일찍 받으면 30% 줄어 70%, 4년 일찍 24% 줄어 76%, 3년 일찍 18% 줄어 82%, 2년 일찍 12% 줄어 88%, 1년 일찍 6% 줄어 94%를 받아요. 줄어든 비율은 평생 적용돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>1년 일찍 받을 때마다 6%씩 줄어요.</figcaption>
 </figure>
 
@@ -152,7 +152,7 @@ localSources:
 ## 국민연금 조기수령 감액 계산 방법
 
 <figure class="shot">
-  <a href="/images/articles/national-pension-early-reduction-card-2.webp" class="shot__zoom"><img src="/images/articles/national-pension-early-reduction-card-2.webp" width="800" height="413" alt="조기수령액 계산 예시. 1969년생이 65세에 기본연금액 100만원을 받는다고 할 때 60세에 신청하면 60개월 일찍 받아 받는 비율이 70%예요. 100만원 × 70% + 부양가족연금 2만원(가정) = 매달 72만원이에요. 부양가족연금은 줄이지 않고 그대로 더해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-pension-early-reduction-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-pension-early-reduction-card-2.webp" width="800" height="413"><img src="/images/articles/national-pension-early-reduction-card-2-m.webp" width="600" height="909" alt="조기수령액 계산 예시. 1969년생이 65세에 기본연금액 100만원을 받는다고 할 때 60세에 신청하면 60개월 일찍 받아 받는 비율이 70%예요. 100만원 × 70% + 부양가족연금 2만원(가정) = 매달 72만원이에요. 부양가족연금은 줄이지 않고 그대로 더해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>조기수령액 = 기본연금액 × (100% − 개월 수 × 0.5%) + 부양가족연금액이에요.</figcaption>
 </figure>
 
@@ -180,7 +180,7 @@ localSources:
 ## 국민연금 조기수령 손익분기점 나이
 
 <figure class="shot">
-  <a href="/images/articles/national-pension-early-reduction-card-3.webp" class="shot__zoom"><img src="/images/articles/national-pension-early-reduction-card-3.webp" width="800" height="675" alt="국민연금 조기수령 손익분기점 나이. 1969년 이후 출생자가 65세에 기본연금액 100만원을 받는다고 가정한 단순 비교예요. 60세(5년 일찍) 신청은 매달 70만원으로 약 76세 8개월, 61세는 76만원으로 약 77세 8개월, 62세는 82만원으로 약 78세 8개월, 63세는 88만원으로 약 79세 8개월, 64세는 94만원으로 약 80세 8개월에 정상 수령과 누적 금액이 같아져요. 70세(5년 연기)는 매달 136만원으로 약 83세 11개월이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-pension-early-reduction-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-pension-early-reduction-card-3.webp" width="800" height="675"><img src="/images/articles/national-pension-early-reduction-card-3-m.webp" width="600" height="1259" alt="국민연금 조기수령 손익분기점 나이. 1969년 이후 출생자가 65세에 기본연금액 100만원을 받는다고 가정한 단순 비교예요. 60세(5년 일찍) 신청은 매달 70만원으로 약 76세 8개월, 61세는 76만원으로 약 77세 8개월, 62세는 82만원으로 약 78세 8개월, 63세는 88만원으로 약 79세 8개월, 64세는 94만원으로 약 80세 8개월에 정상 수령과 누적 금액이 같아져요. 70세(5년 연기)는 매달 136만원으로 약 83세 11개월이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>이 나이보다 오래 살수록 정상 수령이 누적 금액으로 많아요.</figcaption>
 </figure>
 
@@ -211,7 +211,7 @@ localSources:
 ### 국민연금 조기수령 장단점
 
 <figure class="shot">
-  <a href="/images/articles/national-pension-early-reduction-card-4.webp" class="shot__zoom"><img src="/images/articles/national-pension-early-reduction-card-4.webp" width="800" height="517" alt="국민연금 조기수령 장단점. 장점은 퇴직 후 정상 수령 나이까지 소득 공백을 메울 수 있고, 건강이 좋지 않거나 당장 생활비가 필요할 때 일찍 받을 수 있다는 점이에요. 단점은 줄어든 비율이 평생 적용되고, 손익분기점보다 오래 살면 누적 금액이 정상 수령보다 적고, 정상 수령 나이 전에 다시 일해 소득이 생기면 지급이 정지된다는 점이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-pension-early-reduction-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-pension-early-reduction-card-4.webp" width="800" height="517"><img src="/images/articles/national-pension-early-reduction-card-4-m.webp" width="600" height="887" alt="국민연금 조기수령 장단점. 장점은 퇴직 후 정상 수령 나이까지 소득 공백을 메울 수 있고, 건강이 좋지 않거나 당장 생활비가 필요할 때 일찍 받을 수 있다는 점이에요. 단점은 줄어든 비율이 평생 적용되고, 손익분기점보다 오래 살면 누적 금액이 정상 수령보다 적고, 정상 수령 나이 전에 다시 일해 소득이 생기면 지급이 정지된다는 점이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>소득 공백을 메워 주지만 감액은 평생 따라가요.</figcaption>
 </figure>
 

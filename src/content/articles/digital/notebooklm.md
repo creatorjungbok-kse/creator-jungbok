@@ -105,7 +105,7 @@ localSources:
 ## 노트북LM 무료로 쓸 수 있는 양
 
 <figure class="shot">
-  <a href="/images/articles/notebooklm-card-1.webp" class="shot__zoom"><img src="/images/articles/notebooklm-card-1.webp" width="800" height="528" alt="노트북LM 요금제별 한도. 무료는 노트북 100개에 노트북마다 자료 50개, AI 플러스는 노트북 200개에 자료 100개, AI 프로는 노트북 500개에 자료 300개, AI 울트라는 노트북 500개에 자료 최대 600개예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/notebooklm-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/notebooklm-card-1.webp" width="800" height="528"><img src="/images/articles/notebooklm-card-1-m.webp" width="600" height="849" alt="노트북LM 요금제별 한도. 무료는 노트북 100개에 노트북마다 자료 50개, AI 플러스는 노트북 200개에 자료 100개, AI 프로는 노트북 500개에 자료 300개, AI 울트라는 노트북 500개에 자료 최대 600개예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>이름은 지금 제미나이 노트북으로 바뀌었어요.</figcaption>
 </figure>
 
@@ -124,7 +124,7 @@ localSources:
 ## 노트북LM 사용법
 
 <figure class="shot">
-  <a href="/images/articles/notebooklm-card-2.webp" class="shot__zoom"><img src="/images/articles/notebooklm-card-2.webp" width="800" height="774" alt="노트북LM 쓰는 법. 1 notebook.google.com에 구글 계정으로 로그인해요. 2 Create new notebook으로 새 노트북을 만들어요. 3 Upload a source로 자료를 올려요. 4 Chat에서 질문하고 Studio에서 결과물을 만들어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/notebooklm-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/notebooklm-card-2.webp" width="800" height="774"><img src="/images/articles/notebooklm-card-2-m.webp" width="600" height="927" alt="노트북LM 쓰는 법. 1 notebook.google.com에 구글 계정으로 로그인해요. 2 Create new notebook으로 새 노트북을 만들어요. 3 Upload a source로 자료를 올려요. 4 Chat에서 질문하고 Studio에서 결과물을 만들어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>자료는 나중에 Add로 더 넣을 수 있어요.</figcaption>
 </figure>
 
@@ -138,7 +138,7 @@ localSources:
 ## 노트북LM 오디오 개요와 Studio 활용법
 
 <figure class="shot">
-  <a href="/images/articles/notebooklm-card-3.webp" class="shot__zoom"><img src="/images/articles/notebooklm-card-3.webp" width="800" height="570" alt="Studio로 만들 수 있는 것. 올린 자료로 대화형 요약인 오디오 개요, 동영상 개요와 슬라이드, 마인드맵과 보고서, 퀴즈와 플래시카드를 만들 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/notebooklm-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/notebooklm-card-3.webp" width="800" height="570"><img src="/images/articles/notebooklm-card-3-m.webp" width="600" height="656" alt="Studio로 만들 수 있는 것. 올린 자료로 대화형 요약인 오디오 개요, 동영상 개요와 슬라이드, 마인드맵과 보고서, 퀴즈와 플래시카드를 만들 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>공부하거나 회의 자료 정리할 때 특히 편해요.</figcaption>
 </figure>
 

@@ -163,7 +163,7 @@ localSources:
 ## 중도상환수수료 계산 방법
 
 <figure class="shot">
-  <a href="/images/articles/prepayment-fee-calculator-card-1.webp" class="shot__zoom"><img src="/images/articles/prepayment-fee-calculator-card-1.webp" width="800" height="391" alt="중도상환수수료 계산 방법. 갚는 금액에 수수료율과 남은 일수를 부과기간 일수로 나눈 값을 곱해요. 1억원을 수수료율 0.55%로 1년 뒤에 갚으면 남은 731일을 1,096일로 나눠 366,833원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/prepayment-fee-calculator-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/prepayment-fee-calculator-card-1.webp" width="800" height="391"><img src="/images/articles/prepayment-fee-calculator-card-1-m.webp" width="600" height="923" alt="중도상환수수료 계산 방법. 갚는 금액에 수수료율과 남은 일수를 부과기간 일수로 나눈 값을 곱해요. 1억원을 수수료율 0.55%로 1년 뒤에 갚으면 남은 731일을 1,096일로 나눠 366,833원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>부과기간은 보통 대출 실행일부터 3년이에요.</figcaption>
 </figure>
 
@@ -174,7 +174,7 @@ localSources:
 부과기간은 보통 대출 실행일부터 3년이에요. 법은 계약이 성립한 날부터 3년으로 정하는데, 은행은 보통 실행일부터 세요. 대출기간이 3년보다 짧으면 대출기간 전체가 부과기간이고요.
 
 <figure class="shot">
-  <a href="/images/articles/prepayment-fee-calculator-card-2.webp" class="shot__zoom"><img src="/images/articles/prepayment-fee-calculator-card-2.webp" width="800" height="528" alt="2026년 1월 1일에 실행한 30년 주담대 1억원, 수수료율 0.55%일 때 갚는 날별 예상 수수료. 6개월 뒤인 2026년 7월 1일은 남은 915일로 약 45만9천원, 1년 뒤인 2027년 1월 1일은 남은 731일로 약 36만7천원, 2년 뒤인 2028년 1월 1일은 남은 366일로 약 18만4천원, 3년 뒤인 2029년 1월 1일은 0원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/prepayment-fee-calculator-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/prepayment-fee-calculator-card-2.webp" width="800" height="528"><img src="/images/articles/prepayment-fee-calculator-card-2-m.webp" width="600" height="849" alt="2026년 1월 1일에 실행한 30년 주담대 1억원, 수수료율 0.55%일 때 갚는 날별 예상 수수료. 6개월 뒤인 2026년 7월 1일은 남은 915일로 약 45만9천원, 1년 뒤인 2027년 1월 1일은 남은 731일로 약 36만7천원, 2년 뒤인 2028년 1월 1일은 남은 366일로 약 18만4천원, 3년 뒤인 2029년 1월 1일은 0원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>날이 지날수록 수수료가 매일 조금씩 줄어요.</figcaption>
 </figure>
 
@@ -204,7 +204,7 @@ localSources:
 ### 중도상환수수료 면제 조건
 
 <figure class="shot">
-  <a href="/images/articles/prepayment-fee-calculator-card-4.webp" class="shot__zoom"><img src="/images/articles/prepayment-fee-calculator-card-4.webp" width="800" height="657" alt="중도상환수수료가 없거나 줄어드는 경우. 대출 실행일부터 3년이 지나면 0원이에요. KB국민은행 주담대처럼 해마다 면제 한도가 있는 상품은 그 안에서 갚으면 수수료가 없어요. 전세사기 피해자 디딤돌대출은 한시 면제이고, 버팀목 전세자금대출과 카카오뱅크 대출은 수수료가 없어요. 청약철회권을 행사해도 수수료가 없어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/prepayment-fee-calculator-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/prepayment-fee-calculator-card-4.webp" width="800" height="657"><img src="/images/articles/prepayment-fee-calculator-card-4-m.webp" width="600" height="923" alt="중도상환수수료가 없거나 줄어드는 경우. 대출 실행일부터 3년이 지나면 0원이에요. KB국민은행 주담대처럼 해마다 면제 한도가 있는 상품은 그 안에서 갚으면 수수료가 없어요. 전세사기 피해자 디딤돌대출은 한시 면제이고, 버팀목 전세자금대출과 카카오뱅크 대출은 수수료가 없어요. 청약철회권을 행사해도 수수료가 없어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>면제 한도와 사유는 상품설명서에서 확인하세요.</figcaption>
 </figure>
 
@@ -234,7 +234,7 @@ localSources:
 2025년 1월 13일부터 은행 등은 새로 맺는 대출의 중도상환수수료를 **실제 드는 비용 안에서만** 받도록 바뀌었어요. 실제 비용이란 자금을 다시 굴리는 데 드는 비용과 인지세·감정평가·담보설정 같은 행정비용이에요.
 
 <figure class="shot">
-  <a href="/images/articles/prepayment-fee-calculator-card-3.webp" class="shot__zoom"><img src="/images/articles/prepayment-fee-calculator-card-3.webp" width="800" height="621" alt="금융위원회가 발표한 개편 후 은행 평균 중도상환수수료율. 주담대 고정금리 0.56%, 주담대 변동금리 0.55%, 보증서·전세대출 등 고정금리 0.45%, 변동금리 0.40%, 신용대출 고정금리 0.12%, 변동금리 0.11%예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/prepayment-fee-calculator-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/prepayment-fee-calculator-card-3.webp" width="800" height="621"><img src="/images/articles/prepayment-fee-calculator-card-3-m.webp" width="600" height="1033" alt="금융위원회가 발표한 개편 후 은행 평균 중도상환수수료율. 주담대 고정금리 0.56%, 주담대 변동금리 0.55%, 보증서·전세대출 등 고정금리 0.45%, 변동금리 0.40%, 신용대출 고정금리 0.12%, 변동금리 0.11%예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>수수료율은 해마다 다시 정해서 은행 앱에서 내 율을 꼭 확인하세요.</figcaption>
 </figure>
 

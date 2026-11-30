@@ -224,7 +224,7 @@ localSources:
 ## 사업자등록증 재발급 전에 제출처가 요구한 서류부터 확인
 
 <figure class="shot">
-  <a href="/images/articles/business-registration-certificate-card-1.webp" class="shot__zoom"><img src="/images/articles/business-registration-certificate-card-1.webp" width="800" height="601" alt="어떤 서류가 필요한지 고르는 표. 거래처나 카드사가 사업자등록증 사본을 달라고 하면 갖고 있는 등록증 사본을 내고 없으면 홈택스에서 수수료 없이 재발급해요. 은행, 관공서, 입찰에서 사업자등록증명을 요구하면 재출력으로 대신할 수 없어서 따로 발급해요. 상호, 주소, 업종이 바뀌었다면 재발급이 아니라 정정신고를 해요. 폐업했다면 폐업사실증명(휴업이면 휴업사실증명), 사업자가 아니라면 사실증명(사업자등록사실여부)을 떼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/business-registration-certificate-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-registration-certificate-card-1.webp" width="800" height="601"><img src="/images/articles/business-registration-certificate-card-1-m.webp" width="600" height="1005" alt="어떤 서류가 필요한지 고르는 표. 거래처나 카드사가 사업자등록증 사본을 달라고 하면 갖고 있는 등록증 사본을 내고 없으면 홈택스에서 수수료 없이 재발급해요. 은행, 관공서, 입찰에서 사업자등록증명을 요구하면 재출력으로 대신할 수 없어서 따로 발급해요. 상호, 주소, 업종이 바뀌었다면 재발급이 아니라 정정신고를 해요. 폐업했다면 폐업사실증명(휴업이면 휴업사실증명), 사업자가 아니라면 사실증명(사업자등록사실여부)을 떼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>제출처가 적어 준 서류명만 보면 무엇을 뗄지 정해져요.</figcaption>
 </figure>
 
@@ -251,7 +251,7 @@ localSources:
 ## 사업자등록증 출력 방법
 
 <figure class="shot">
-  <a href="/images/articles/business-registration-certificate-card-2.webp" class="shot__zoom"><img src="/images/articles/business-registration-certificate-card-2.webp" width="800" height="913" alt="홈택스 사업자등록증 재발급 메뉴 경로 다섯 단계. 1 전체메뉴, 2 증명·등록·신청·사업장현황, 3 민원증명, 4 즉시발급 증명, 5 사업자등록증 재발급. 즉시 출력되고 수수료는 없으며 현재 등록된 정보로 발급돼요. 2026년 10월 4일에 확인한 경로예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/business-registration-certificate-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-registration-certificate-card-2.webp" width="800" height="913"><img src="/images/articles/business-registration-certificate-card-2-m.webp" width="600" height="1158" alt="홈택스 사업자등록증 재발급 메뉴 경로 다섯 단계. 1 전체메뉴, 2 증명·등록·신청·사업장현황, 3 민원증명, 4 즉시발급 증명, 5 사업자등록증 재발급. 즉시 출력되고 수수료는 없으며 현재 등록된 정보로 발급돼요. 2026년 10월 4일에 확인한 경로예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>메뉴 다섯 단계만 따라가면 바로 출력 화면이 나와요.</figcaption>
 </figure>
 
@@ -271,7 +271,7 @@ localSources:
 ## 사업자등록 정정신고가 필요한 경우
 
 <figure class="shot">
-  <a href="/images/articles/business-registration-certificate-card-3.webp" class="shot__zoom"><img src="/images/articles/business-registration-certificate-card-3.webp" width="800" height="576" alt="사업자등록 정정신고 뒤 등록증 재발급 기한. 상호 변경과 통신판매업자의 사이버몰 명칭, 인터넷 도메인 변경은 신고 당일 재발급돼요. 업종 변경, 사업장 이전, 상속으로 사업자 명의 변경, 공동사업자 구성원이나 출자지분 변경, 상가 임대차 내용 변경(임대인, 면적, 보증금, 임차료, 기간 등)이나 상가건물 새로 임차, 법인의 대표자 변경과 고유번호를 받은 단체의 대표자 변경은 신고일부터 2일 이내에 재발급돼요. 정정신고 수수료는 없어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/business-registration-certificate-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-registration-certificate-card-3.webp" width="800" height="576"><img src="/images/articles/business-registration-certificate-card-3-m.webp" width="600" height="1133" alt="사업자등록 정정신고 뒤 등록증 재발급 기한. 상호 변경과 통신판매업자의 사이버몰 명칭, 인터넷 도메인 변경은 신고 당일 재발급돼요. 업종 변경, 사업장 이전, 상속으로 사업자 명의 변경, 공동사업자 구성원이나 출자지분 변경, 상가 임대차 내용 변경(임대인, 면적, 보증금, 임차료, 기간 등)이나 상가건물 새로 임차, 법인의 대표자 변경과 고유번호를 받은 단체의 대표자 변경은 신고일부터 2일 이내에 재발급돼요. 정정신고 수수료는 없어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>상호는 당일, 업종과 주소 같은 나머지는 2일 이내에 고친 등록증이 나와요.</figcaption>
 </figure>
 
@@ -317,7 +317,7 @@ localSources:
 ### 정정신고 준비 서류
 
 <figure class="shot">
-  <a href="/images/articles/business-registration-certificate-card-4.webp" class="shot__zoom"><img src="/images/articles/business-registration-certificate-card-4.webp" width="800" height="570" alt="사업자등록 정정신고 준비 서류 체크리스트. 사업자등록증(원본회수용), 사업장을 빌린 경우 임대차계약서 사본, 정정할 사항에 관한 서류, 허가·등록·신고가 필요한 업종은 사업허가증·사업등록증·신고확인증 사본." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/business-registration-certificate-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-registration-certificate-card-4.webp" width="800" height="570"><img src="/images/articles/business-registration-certificate-card-4-m.webp" width="600" height="748" alt="사업자등록 정정신고 준비 서류 체크리스트. 사업자등록증(원본회수용), 사업장을 빌린 경우 임대차계약서 사본, 정정할 사항에 관한 서류, 허가·등록·신고가 필요한 업종은 사업허가증·사업등록증·신고확인증 사본." loading="lazy" decoding="async"></picture></a>
   <figcaption>기본은 세 가지이고, 업종과 상황에 따라 서류가 더 붙어요.</figcaption>
 </figure>
 

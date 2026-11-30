@@ -122,7 +122,7 @@ localSources:
 ## 실손24 서류 자동으로 가는 것과 직접 떼는 것
 
 <figure class="shot">
-  <a href="/images/articles/silson24-documents-card-1.webp" class="shot__zoom"><img src="/images/articles/silson24-documents-card-1.webp" width="800" height="536" alt="실손24 서류 자동 전송과 직접 첨부 비교. 참여 병원·약국에서 2024년 10월 25일 이후 받은 진료라면 진료비 영수증(계산서), 진료비 세부내역서, 처방전, 약제비 영수증은 실손24가 보험사로 자동으로 보낸다. 진단서, 수술확인서, 입퇴원확인서, 그 밖에 보험사가 요구하는 서류는 직접 떼서 사진이나 스캔으로 첨부한다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson24-documents-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson24-documents-card-1.webp" width="800" height="536"><img src="/images/articles/silson24-documents-card-1-m.webp" width="600" height="1133" alt="실손24 서류 자동 전송과 직접 첨부 비교. 참여 병원·약국에서 2024년 10월 25일 이후 받은 진료라면 진료비 영수증(계산서), 진료비 세부내역서, 처방전, 약제비 영수증은 실손24가 보험사로 자동으로 보낸다. 진단서, 수술확인서, 입퇴원확인서, 그 밖에 보험사가 요구하는 서류는 직접 떼서 사진이나 스캔으로 첨부한다." loading="lazy" decoding="async"></picture></a>
   <figcaption>오른쪽 서류만 병원에서 따로 떼면 돼요.</figcaption>
 </figure>
 
@@ -149,7 +149,7 @@ localSources:
 ## 실손24 서류 보완하는 법
 
 <figure class="shot">
-  <a href="/images/articles/silson24-documents-card-2.webp" class="shot__zoom"><img src="/images/articles/silson24-documents-card-2.webp" width="800" height="913" alt="실손24 서류 보완하는 순서 5단계. 1 실손24 앱이나 홈페이지에 로그인한다. 2 마이페이지에서 청구이력(내가 청구한 목록)으로 들어간다. 3 청구건의 서류보완청구를 누르고, 안 보이면 보험사에 문의한다. 4 진단서·확인서를 사진이나 스캔으로 첨부한다. 5 제출하기를 누르면 추가 서류가 보험사로 넘어간다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson24-documents-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson24-documents-card-2.webp" width="800" height="913"><img src="/images/articles/silson24-documents-card-2-m.webp" width="600" height="1109" alt="실손24 서류 보완하는 순서 5단계. 1 실손24 앱이나 홈페이지에 로그인한다. 2 마이페이지에서 청구이력(내가 청구한 목록)으로 들어간다. 3 청구건의 서류보완청구를 누르고, 안 보이면 보험사에 문의한다. 4 진단서·확인서를 사진이나 스캔으로 첨부한다. 5 제출하기를 누르면 추가 서류가 보험사로 넘어간다." loading="lazy" decoding="async"></picture></a>
   <figcaption>보험사가 서류를 더 요청하면 청구이력의 서류보완청구에서 올리면 돼요.</figcaption>
 </figure>
 
@@ -168,7 +168,7 @@ localSources:
 ## 실손24 진단서 제출
 
 <figure class="shot">
-  <a href="/images/articles/silson24-documents-card-3.webp" class="shot__zoom"><img src="/images/articles/silson24-documents-card-3.webp" width="800" height="455" alt="실손24 진단서 제출 비용. 일반진단서는 진료받은 병원 원무과에서 떼고 보건복지부 기준 2만원까지다. 입원 50만원 이하는 진단명이 적힌 입퇴원확인서(3천원까지)로 대신할 수 있다. 청구할 때 추가서류 단계나 청구 뒤 서류보완청구에서 사진으로 올린다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson24-documents-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson24-documents-card-3.webp" width="800" height="455"><img src="/images/articles/silson24-documents-card-3-m.webp" width="600" height="767" alt="실손24 진단서 제출 비용. 일반진단서는 진료받은 병원 원무과에서 떼고 보건복지부 기준 2만원까지다. 입원 50만원 이하는 진단명이 적힌 입퇴원확인서(3천원까지)로 대신할 수 있다. 청구할 때 추가서류 단계나 청구 뒤 서류보완청구에서 사진으로 올린다." loading="lazy" decoding="async"></picture></a>
   <figcaption>진단서에는 진단명(질병분류기호)이 꼭 적혀 있어야 해요.</figcaption>
 </figure>
 
@@ -200,7 +200,7 @@ localSources:
 ## 실손24 보험청구 실패했을 때
 
 <figure class="shot">
-  <a href="/images/articles/silson24-documents-card-4.webp" class="shot__zoom"><img src="/images/articles/silson24-documents-card-4.webp" width="800" height="362" alt="실손24 보험청구 실패했을 때 흐름. 1 청구 실패 알림톡을 받으면 담당자가 1일에서 2일 정도 원인을 확인해 전화로 알려 준다. 2 원인을 고쳤다면 실패한 때부터 3일(72시간) 안에 앱에서 다시 전송한다. 3 고치는 데 오래 걸리면 72시간이 지난 뒤 청구를 삭제하고 보험사에 직접 청구하거나 고쳐진 뒤 다시 청구한다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson24-documents-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson24-documents-card-4.webp" width="800" height="362"><img src="/images/articles/silson24-documents-card-4-m.webp" width="600" height="770" alt="실손24 보험청구 실패했을 때 흐름. 1 청구 실패 알림톡을 받으면 담당자가 1일에서 2일 정도 원인을 확인해 전화로 알려 준다. 2 원인을 고쳤다면 실패한 때부터 3일(72시간) 안에 앱에서 다시 전송한다. 3 고치는 데 오래 걸리면 72시간이 지난 뒤 청구를 삭제하고 보험사에 직접 청구하거나 고쳐진 뒤 다시 청구한다." loading="lazy" decoding="async"></picture></a>
   <figcaption>부모님·제3자 청구건은 다시 청구할 때 위임 동의를 다시 받아요.</figcaption>
 </figure>
 

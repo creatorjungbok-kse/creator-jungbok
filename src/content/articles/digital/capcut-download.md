@@ -117,7 +117,7 @@ localSources:
 ## 캡컷 다운로드 무료로 받는 곳
 
 <figure class="shot">
-  <a href="/images/articles/capcut-download-card-1.webp" class="shot__zoom"><img src="/images/articles/capcut-download-card-1.webp" width="800" height="419" alt="캡컷 PC 다운로드 기준. 공식 사이트에서 무료로 받고, 설치 파일은 CapCut_Setup.exe로 약 200MB이며, 윈도우 10 이상에서 돌아가고 맥도 지원해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/capcut-download-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/capcut-download-card-1.webp" width="800" height="419"><img src="/images/articles/capcut-download-card-1-m.webp" width="600" height="693" alt="캡컷 PC 다운로드 기준. 공식 사이트에서 무료로 받고, 설치 파일은 CapCut_Setup.exe로 약 200MB이며, 윈도우 10 이상에서 돌아가고 맥도 지원해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>CapCut 공식 윈도우 설치 안내 기준이에요.</figcaption>
 </figure>
 
@@ -137,7 +137,7 @@ localSources:
 ## 캡컷 PC버전 최소 사양
 
 <figure class="shot">
-  <a href="/images/articles/capcut-download-card-2.webp" class="shot__zoom"><img src="/images/articles/capcut-download-card-2.webp" width="800" height="601" alt="캡컷 PC 최소 사양. 운영체제는 윈도우 10 이상, CPU는 인텔 코어 i3 이상, 메모리는 4GB 이상, 그래픽은 인텔 HD 그래픽스 4000 이상, 저장 공간은 2GB 이상이 필요해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/capcut-download-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/capcut-download-card-2.webp" width="800" height="601"><img src="/images/articles/capcut-download-card-2-m.webp" width="600" height="1005" alt="캡컷 PC 최소 사양. 운영체제는 윈도우 10 이상, CPU는 인텔 코어 i3 이상, 메모리는 4GB 이상, 그래픽은 인텔 HD 그래픽스 4000 이상, 저장 공간은 2GB 이상이 필요해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>최소 사양이라 편집이 많으면 더 좋은 사양이 편해요.</figcaption>
 </figure>
 
@@ -148,7 +148,7 @@ localSources:
 ## 캡컷 무료와 프로 차이
 
 <figure class="shot">
-  <a href="/images/articles/capcut-download-card-3.webp" class="shot__zoom"><img src="/images/articles/capcut-download-card-3.webp" width="800" height="496" alt="캡컷 무료와 프로 차이. 무료는 컷 편집과 자막, 무료 템플릿과 효과를 쓸 수 있고 내보낼 때 워터마크가 붙을 수 있어요. 프로는 워터마크 없이 저장하고 4K 60fps로 내보내며 프로 템플릿과 효과, AI 기능을 쓸 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/capcut-download-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/capcut-download-card-3.webp" width="800" height="496"><img src="/images/articles/capcut-download-card-3-m.webp" width="600" height="946" alt="캡컷 무료와 프로 차이. 무료는 컷 편집과 자막, 무료 템플릿과 효과를 쓸 수 있고 내보낼 때 워터마크가 붙을 수 있어요. 프로는 워터마크 없이 저장하고 4K 60fps로 내보내며 프로 템플릿과 효과, AI 기능을 쓸 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>프로 표시가 붙은 효과를 쓰면 내보낼 때 구독 안내가 떠요.</figcaption>
 </figure>
 
@@ -171,7 +171,7 @@ localSources:
 ## 캡컷 노트북 렉 걸릴 때 줄이는 법
 
 <figure class="shot">
-  <a href="/images/articles/capcut-download-card-4.webp" class="shot__zoom"><img src="/images/articles/capcut-download-card-4.webp" width="800" height="570" alt="노트북 렉 줄이는 법. 미리보기 화질을 낮추고, 안 쓰는 프로그램을 끄고, 무거운 효과는 마지막에 넣고, 영상을 짧게 나눠서 편집해 보세요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/capcut-download-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/capcut-download-card-4.webp" width="800" height="570"><img src="/images/articles/capcut-download-card-4-m.webp" width="600" height="656" alt="노트북 렉 줄이는 법. 미리보기 화질을 낮추고, 안 쓰는 프로그램을 끄고, 무거운 효과는 마지막에 넣고, 영상을 짧게 나눠서 편집해 보세요." loading="lazy" decoding="async"></picture></a>
   <figcaption>노트북에서 끊길 때 하나씩 해 보세요.</figcaption>
 </figure>
 

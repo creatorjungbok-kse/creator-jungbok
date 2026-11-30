@@ -124,7 +124,7 @@ localSources:
 ## 네이버 스토어 만들기 전에 고를 것
 
 <figure class="shot">
-  <a href="/images/articles/naver-store-open-card-1.webp" class="shot__zoom"><img src="/images/articles/naver-store-open-card-1.webp" width="800" height="496" alt="스마트스토어 개인판매자와 사업자 차이. 개인판매자는 사업자등록 전이라면 고르는 유형으로 가입 서류가 없고 네이버 아이디로 가입하며 매출이 커지면 사업자 전환 안내를 받아요. 사업자는 사업자등록증이 있을 때 고르는 유형으로 사업자번호 인증으로 가입하고 서류 제출 후 심사를 받으며 구매안전서비스 이용확인증을 발급받을 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/naver-store-open-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/naver-store-open-card-1.webp" width="800" height="496"><img src="/images/articles/naver-store-open-card-1-m.webp" width="600" height="946" alt="스마트스토어 개인판매자와 사업자 차이. 개인판매자는 사업자등록 전이라면 고르는 유형으로 가입 서류가 없고 네이버 아이디로 가입하며 매출이 커지면 사업자 전환 안내를 받아요. 사업자는 사업자등록증이 있을 때 고르는 유형으로 사업자번호 인증으로 가입하고 서류 제출 후 심사를 받으며 구매안전서비스 이용확인증을 발급받을 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>사업자등록증이 있다면 처음부터 사업자로 가입하는 게 편해요.</figcaption>
 </figure>
 
@@ -141,7 +141,7 @@ localSources:
 ## 네이버 스토어 만들기 방법 4단계
 
 <figure class="shot">
-  <a href="/images/articles/naver-store-open-card-2.webp" class="shot__zoom"><img src="/images/articles/naver-store-open-card-2.webp" width="800" height="774" alt="네이버 스토어 만들기 순서. 1 가입하기 버튼에서 커머스 ID를 만들어요. 2 개인, 사업자, 해외사업자 중 판매자 유형을 골라요. 3 스토어 이름과 정산 계좌 같은 판매자 정보를 입력해요. 4 서류를 내면 3영업일 이내에 심사해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/naver-store-open-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/naver-store-open-card-2.webp" width="800" height="774"><img src="/images/articles/naver-store-open-card-2-m.webp" width="600" height="878" alt="네이버 스토어 만들기 순서. 1 가입하기 버튼에서 커머스 ID를 만들어요. 2 개인, 사업자, 해외사업자 중 판매자 유형을 골라요. 3 스토어 이름과 정산 계좌 같은 판매자 정보를 입력해요. 4 서류를 내면 3영업일 이내에 심사해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>이 4단계만 순서대로 따라 하면 돼요.</figcaption>
 </figure>
 
@@ -186,7 +186,7 @@ localSources:
 ## 스마트스토어 개설 서류
 
 <figure class="shot">
-  <a href="/images/articles/naver-store-open-card-3.webp" class="shot__zoom"><img src="/images/articles/naver-store-open-card-3.webp" width="800" height="570" alt="간이·개인(일반)사업자 스마트스토어 개설 서류 체크리스트. 1년 이내 발급한 사업자등록증 사본, 1개월 이내 발급한 사업자등록증명원 사본, 3개월 이내 발급한 대표자 인감증명서 사본, 대표자 명의 통장 사본이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/naver-store-open-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/naver-store-open-card-3.webp" width="800" height="570"><img src="/images/articles/naver-store-open-card-3-m.webp" width="600" height="794" alt="간이·개인(일반)사업자 스마트스토어 개설 서류 체크리스트. 1년 이내 발급한 사업자등록증 사본, 1개월 이내 발급한 사업자등록증명원 사본, 3개월 이내 발급한 대표자 인감증명서 사본, 대표자 명의 통장 사본이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>대표자 명의 휴대폰으로 본인인증하면 인감증명서는 안 내도 돼요.</figcaption>
 </figure>
 
@@ -209,7 +209,7 @@ localSources:
 ## 스마트스토어 수수료 확인하는 법
 
 <figure class="shot">
-  <a href="/images/articles/naver-store-open-card-4.webp" class="shot__zoom"><img src="/images/articles/naver-store-open-card-4.webp" width="800" height="528" alt="스마트스토어 판매수수료 표, 2025년 6월 2일 결제건부터 부가세 포함 기준. 네이버에서 들어온 주문은 판매수수료 3%, 내가 광고나 홍보로 데려온 주문은 판매자 마케팅 수수료 1%예요. 10만원을 팔면 판매수수료 기준 3,000원이고, Npay 수수료는 결제금액 기준으로 따로 붙어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/naver-store-open-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/naver-store-open-card-4.webp" width="800" height="528"><img src="/images/articles/naver-store-open-card-4-m.webp" width="600" height="849" alt="스마트스토어 판매수수료 표, 2025년 6월 2일 결제건부터 부가세 포함 기준. 네이버에서 들어온 주문은 판매수수료 3%, 내가 광고나 홍보로 데려온 주문은 판매자 마케팅 수수료 1%예요. 10만원을 팔면 판매수수료 기준 3,000원이고, Npay 수수료는 결제금액 기준으로 따로 붙어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>판매수수료와 판매자 마케팅 수수료는 둘 중 하나만 붙어요.</figcaption>
 </figure>
 

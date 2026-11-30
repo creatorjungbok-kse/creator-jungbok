@@ -156,7 +156,7 @@ localSources:
 ## 3.3% 세금 계산 방법
 
 <figure class="shot">
-  <a href="/images/articles/freelancer-tax-calculator-card-1.webp" class="shot__zoom"><img src="/images/articles/freelancer-tax-calculator-card-1.webp" width="800" height="391" alt="3.3% 세금 계산 방법. 계약금액 100만원에 0.967을 곱하면 받는 금액 967,000원이 된다. 소득세 3%인 30,000원과 소득세의 10%인 지방소득세 3,000원을 뗀 금액이다. 소득세는 10원 미만을 버린다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/freelancer-tax-calculator-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/freelancer-tax-calculator-card-1.webp" width="800" height="391"><img src="/images/articles/freelancer-tax-calculator-card-1-m.webp" width="600" height="716" alt="3.3% 세금 계산 방법. 계약금액 100만원에 0.967을 곱하면 받는 금액 967,000원이 된다. 소득세 3%인 30,000원과 소득세의 10%인 지방소득세 3,000원을 뗀 금액이다. 소득세는 10원 미만을 버린다." loading="lazy" decoding="async"></picture></a>
   <figcaption>3.3%는 소득세 3%와 지방소득세 0.3%를 합친 거예요.</figcaption>
 </figure>
 
@@ -169,7 +169,7 @@ localSources:
 ## 3.3% 월급 받는 금액 표
 
 <figure class="shot">
-  <a href="/images/articles/freelancer-tax-calculator-card-2.webp" class="shot__zoom"><img src="/images/articles/freelancer-tax-calculator-card-2.webp" width="800" height="601" alt="3.3% 월급 받는 금액 표. 계약금액 300,000원은 소득세 9,000원과 지방소득세 900원을 떼고 290,100원, 500,000원은 15,000원과 1,500원을 떼고 483,500원, 1,000,000원은 30,000원과 3,000원을 떼고 967,000원, 2,000,000원은 60,000원과 6,000원을 떼고 1,934,000원, 3,000,000원은 90,000원과 9,000원을 떼고 2,901,000원을 받는다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/freelancer-tax-calculator-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/freelancer-tax-calculator-card-2.webp" width="800" height="601"><img src="/images/articles/freelancer-tax-calculator-card-2-m.webp" width="600" height="1005" alt="3.3% 월급 받는 금액 표. 계약금액 300,000원은 소득세 9,000원과 지방소득세 900원을 떼고 290,100원, 500,000원은 15,000원과 1,500원을 떼고 483,500원, 1,000,000원은 30,000원과 3,000원을 떼고 967,000원, 2,000,000원은 60,000원과 6,000원을 떼고 1,934,000원, 3,000,000원은 90,000원과 9,000원을 떼고 2,901,000원을 받는다." loading="lazy" decoding="async"></picture></a>
   <figcaption>가운데는 소득세와 지방소득세예요.</figcaption>
 </figure>
 
@@ -196,7 +196,7 @@ localSources:
 ## 3.3% 세금 내는 법 5월 종합소득세
 
 <figure class="shot">
-  <a href="/images/articles/freelancer-tax-calculator-card-3.webp" class="shot__zoom"><img src="/images/articles/freelancer-tax-calculator-card-3.webp" width="800" height="387" alt="떼인 3.3% 정산 순서 4단계. 1 일할 때 지급처가 3.3%를 떼고 준다. 2 다음 해 5월 홈택스나 손택스로 종합소득세를 신고한다. 3 1년 소득과 경비, 공제를 반영해 세금을 계산한다. 4 미리 낸 세금이 많으면 환급받고 적으면 더 낸다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/freelancer-tax-calculator-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/freelancer-tax-calculator-card-3.webp" width="800" height="387"><img src="/images/articles/freelancer-tax-calculator-card-3-m.webp" width="600" height="878" alt="떼인 3.3% 정산 순서 4단계. 1 일할 때 지급처가 3.3%를 떼고 준다. 2 다음 해 5월 홈택스나 손택스로 종합소득세를 신고한다. 3 1년 소득과 경비, 공제를 반영해 세금을 계산한다. 4 미리 낸 세금이 많으면 환급받고 적으면 더 낸다." loading="lazy" decoding="async"></picture></a>
   <figcaption>미리 낸 3.3%는 다음 해 5월에 정산해요.</figcaption>
 </figure>
 
@@ -216,7 +216,7 @@ localSources:
 ## 3.3% 말고 8.8%는 언제 떼나
 
 <figure class="shot">
-  <a href="/images/articles/freelancer-tax-calculator-card-4.webp" class="shot__zoom"><img src="/images/articles/freelancer-tax-calculator-card-4.webp" width="800" height="536" alt="3.3%와 8.8% 차이. 3.3%는 계속·반복적인 일의 사업소득으로 소득세 3%와 지방소득세 0.3%를 떼어 100만원이면 967,000원을 받는다. 8.8%는 일시적인 강연료, 원고료 같은 기타소득으로 필요경비 60%가 인정되고 100만원이면 912,000원을 받으며, 125,000원 이하면 떼는 세금이 0원이다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/freelancer-tax-calculator-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/freelancer-tax-calculator-card-4.webp" width="800" height="536"><img src="/images/articles/freelancer-tax-calculator-card-4-m.webp" width="600" height="964" alt="3.3%와 8.8% 차이. 3.3%는 계속·반복적인 일의 사업소득으로 소득세 3%와 지방소득세 0.3%를 떼어 100만원이면 967,000원을 받는다. 8.8%는 일시적인 강연료, 원고료 같은 기타소득으로 필요경비 60%가 인정되고 100만원이면 912,000원을 받으며, 125,000원 이하면 떼는 세금이 0원이다." loading="lazy" decoding="async"></picture></a>
   <figcaption>둘 중 고르는 게 아니라 일의 성격으로 정해져요.</figcaption>
 </figure>
 

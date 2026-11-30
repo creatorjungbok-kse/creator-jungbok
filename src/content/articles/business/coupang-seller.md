@@ -105,7 +105,7 @@ localSources:
 ## 쿠팡 판매자 등록 방법 3단계
 
 <figure class="shot">
-  <a href="/images/articles/coupang-seller-card-1.webp" class="shot__zoom"><img src="/images/articles/coupang-seller-card-1.webp" width="800" height="636" alt="쿠팡 판매자 등록 3단계. 1 필수 항목을 넣고 본인 인증해서 계정을 만들어요. 2 서류 3가지를 첨부해 사업자 인증을 해요. 3 상품을 등록하고 판매 요청을 눌러요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/coupang-seller-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/coupang-seller-card-1.webp" width="800" height="636"><img src="/images/articles/coupang-seller-card-1-m.webp" width="600" height="709" alt="쿠팡 판매자 등록 3단계. 1 필수 항목을 넣고 본인 인증해서 계정을 만들어요. 2 서류 3가지를 첨부해 사업자 인증을 해요. 3 상품을 등록하고 판매 요청을 눌러요." loading="lazy" decoding="async"></picture></a>
   <figcaption>쿠팡 마켓플레이스 입점 안내 기준이에요.</figcaption>
 </figure>
 
@@ -135,7 +135,7 @@ localSources:
 ## 쿠팡 판매자 등록 서류 준비하는 법
 
 <figure class="shot">
-  <a href="/images/articles/coupang-seller-card-2.webp" class="shot__zoom"><img src="/images/articles/coupang-seller-card-2.webp" width="800" height="482" alt="쿠팡 입점 서류 3가지. 사업자 인증 단계에서 사업자등록증, 통신판매업신고증, 대표자 명의 통장 사본을 제출해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/coupang-seller-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/coupang-seller-card-2.webp" width="800" height="482"><img src="/images/articles/coupang-seller-card-2-m.webp" width="600" height="542" alt="쿠팡 입점 서류 3가지. 사업자 인증 단계에서 사업자등록증, 통신판매업신고증, 대표자 명의 통장 사본을 제출해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>사진으로 찍어서 올려도 돼요.</figcaption>
 </figure>
 
@@ -152,7 +152,7 @@ localSources:
 ## 쿠팡 판매 수수료와 서비스 이용료
 
 <figure class="shot">
-  <a href="/images/articles/coupang-seller-card-3.webp" class="shot__zoom"><img src="/images/articles/coupang-seller-card-3.webp" width="800" height="419" alt="쿠팡 판매 수수료 기준. 판매 수수료는 카테고리에 따라 4에서 최대 10.9퍼센트이고, 배송비를 뺀 월 매출이 100만 원 이상이면 월 55,000원 서비스 이용료가 붙어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/coupang-seller-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/coupang-seller-card-3.webp" width="800" height="419"><img src="/images/articles/coupang-seller-card-3-m.webp" width="600" height="537" alt="쿠팡 판매 수수료 기준. 판매 수수료는 카테고리에 따라 4에서 최대 10.9퍼센트이고, 배송비를 뺀 월 매출이 100만 원 이상이면 월 55,000원 서비스 이용료가 붙어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>서비스 이용료는 VAT 포함 금액이에요. 수수료는 4%부터 시작해요.</figcaption>
 </figure>
 
@@ -172,7 +172,7 @@ localSources:
 ## 쿠팡 판매자 승인 늦어질 때 확인할 것
 
 <figure class="shot">
-  <a href="/images/articles/coupang-seller-card-4.webp" class="shot__zoom"><img src="/images/articles/coupang-seller-card-4.webp" width="800" height="570" alt="승인이 늦어질 때 확인할 것. 서류 사진이 흐리지 않은지, 통장 명의가 대표자인지, 통신판매업 신고가 됐는지, 보완 요청이 왔는지 보세요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/coupang-seller-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/coupang-seller-card-4.webp" width="800" height="570"><img src="/images/articles/coupang-seller-card-4-m.webp" width="600" height="656" alt="승인이 늦어질 때 확인할 것. 서류 사진이 흐리지 않은지, 통장 명의가 대표자인지, 통신판매업 신고가 됐는지, 보완 요청이 왔는지 보세요." loading="lazy" decoding="async"></picture></a>
   <figcaption>심사는 보통 영업일 1일 안에 나와요.</figcaption>
 </figure>
 

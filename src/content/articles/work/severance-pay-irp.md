@@ -141,7 +141,7 @@ localSources:
 IRP 계좌는 은행, 증권사, 보험사 같은 퇴직연금 사업자에서 만들어요. 영업점이나 비대면(모바일)으로 여는 곳이 많아요.
 
 <figure class="shot">
-  <a href="/images/articles/severance-pay-irp-card-1.webp" class="shot__zoom"><img src="/images/articles/severance-pay-irp-card-1.webp" width="800" height="774" alt="퇴직금 IRP 계좌개설 순서 4단계. 은행·증권사·보험사의 수수료와 상품을 비교해 금융회사를 고르고, 영업점이나 비대면으로 IRP 계좌를 만들고, 계좌번호를 회사 인사·급여 담당자에게 알리면, 퇴직금이 세전 금액 그대로 IRP로 들어와요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/severance-pay-irp-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-pay-irp-card-1.webp" width="800" height="774"><img src="/images/articles/severance-pay-irp-card-1-m.webp" width="600" height="920" alt="퇴직금 IRP 계좌개설 순서 4단계. 은행·증권사·보험사의 수수료와 상품을 비교해 금융회사를 고르고, 영업점이나 비대면으로 IRP 계좌를 만들고, 계좌번호를 회사 인사·급여 담당자에게 알리면, 퇴직금이 세전 금액 그대로 IRP로 들어와요." loading="lazy" decoding="async"></picture></a>
   <figcaption>퇴사 전에 계좌를 만들어 회사에 알려 두면 편해요.</figcaption>
 </figure>
 
@@ -165,7 +165,7 @@ IRP에 들어 있는 동안은 퇴직소득세를 떼지 않아요. 대신 **해
 ### 해지 세금 계산 예시
 
 <figure class="shot">
-  <a href="/images/articles/severance-pay-irp-card-2.webp" class="shot__zoom"><img src="/images/articles/severance-pay-irp-card-2.webp" width="800" height="391" alt="퇴직금 IRP 해지 세금 계산 예시. 10년 일하고 퇴직금 5,000만원을 IRP로 받았다가 수익 없이 바로 해지하면 퇴직소득세 68만원과 지방소득세 6.8만원을 더해 74만 8천원을 내요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/severance-pay-irp-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-pay-irp-card-2.webp" width="800" height="391"><img src="/images/articles/severance-pay-irp-card-2-m.webp" width="600" height="716" alt="퇴직금 IRP 해지 세금 계산 예시. 10년 일하고 퇴직금 5,000만원을 IRP로 받았다가 수익 없이 바로 해지하면 퇴직소득세 68만원과 지방소득세 6.8만원을 더해 74만 8천원을 내요." loading="lazy" decoding="async"></picture></a>
   <figcaption>IRP에 있는 동안 미뤄 둔 세금을 해지할 때 그대로 내요.</figcaption>
 </figure>
 
@@ -191,7 +191,7 @@ IRP에 들어 있는 동안은 퇴직소득세를 떼지 않아요. 대신 **해
 21년차부터 50% 구간은 2026년에 받는 연금부터 적용돼요.
 
 <figure class="shot">
-  <a href="/images/articles/severance-pay-irp-card-3.webp" class="shot__zoom"><img src="/images/articles/severance-pay-irp-card-3.webp" width="800" height="509" alt="퇴직금 IRP 받는 방법별 세금 비교. 10년 근무하고 퇴직금 5,000만원 전부를 각 방식으로 꺼낸다고 가정하면 해지·일시금은 748,000원, 연금 1년차부터 10년차는 523,600원(30% 감면), 11년차부터 20년차는 448,800원(40% 감면), 21년차부터는 374,000원(50% 감면)이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/severance-pay-irp-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-pay-irp-card-3.webp" width="800" height="509"><img src="/images/articles/severance-pay-irp-card-3-m.webp" width="600" height="735" alt="퇴직금 IRP 받는 방법별 세금 비교. 10년 근무하고 퇴직금 5,000만원 전부를 각 방식으로 꺼낸다고 가정하면 해지·일시금은 748,000원, 연금 1년차부터 10년차는 523,600원(30% 감면), 11년차부터 20년차는 448,800원(40% 감면), 21년차부터는 374,000원(50% 감면)이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>실제로는 해마다 꺼낸 금액에 그해 비율이 적용돼요.</figcaption>
 </figure>
 
@@ -220,7 +220,7 @@ IRP에 들어 있는 동안은 퇴직소득세를 떼지 않아요. 대신 **해
 55세 전에는 법에서 정한 사유가 있을 때만 **중도인출**이 돼요.
 
 <figure class="shot">
-  <a href="/images/articles/severance-pay-irp-card-4.webp" class="shot__zoom"><img src="/images/articles/severance-pay-irp-card-4.webp" width="800" height="596" alt="퇴직금 IRP 중도인출 사유. 55세 전에는 무주택자가 본인 명의로 집을 사는 경우, 무주택자가 주거 목적으로 전세금·보증금을 내는 경우, 본인·배우자·부양가족이 6개월 이상 요양해야 하는 의료비를 부담하는 경우, 최근 5년 안에 파산선고나 개인회생 개시결정을 받은 경우, 재난 피해, 퇴직연금 담보대출 원리금 상환 때만 꺼낼 수 있어요. 중간정산에 있는 임금피크제와 근로시간 단축은 IRP 중도인출 사유가 아니에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/severance-pay-irp-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-pay-irp-card-4.webp" width="800" height="596"><img src="/images/articles/severance-pay-irp-card-4-m.webp" width="600" height="927" alt="퇴직금 IRP 중도인출 사유. 55세 전에는 무주택자가 본인 명의로 집을 사는 경우, 무주택자가 주거 목적으로 전세금·보증금을 내는 경우, 본인·배우자·부양가족이 6개월 이상 요양해야 하는 의료비를 부담하는 경우, 최근 5년 안에 파산선고나 개인회생 개시결정을 받은 경우, 재난 피해, 퇴직연금 담보대출 원리금 상환 때만 꺼낼 수 있어요. 중간정산에 있는 임금피크제와 근로시간 단축은 IRP 중도인출 사유가 아니에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>사유가 없으면 계좌를 해지하는 수밖에 없어요.</figcaption>
 </figure>
 

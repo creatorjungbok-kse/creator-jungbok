@@ -112,7 +112,7 @@ localSources:
 ## 파이썬 다운로드 무료로 받는 곳
 
 <figure class="shot">
-  <a href="/images/articles/python-download-card-1.webp" class="shot__zoom"><img src="/images/articles/python-download-card-1.webp" width="800" height="419" alt="파이썬 다운로드 지금 기준. 최신 버전은 2026년 10월 25일에 나온 3.15.2, 가격은 오픈소스라 무료, 윈도우는 Python install manager(설치 관리자)를 추천하고 3.16부터는 예전 설치 파일이 나오지 않아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/python-download-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/python-download-card-1.webp" width="800" height="419"><img src="/images/articles/python-download-card-1-m.webp" width="600" height="693" alt="파이썬 다운로드 지금 기준. 최신 버전은 2026년 10월 25일에 나온 3.15.2, 가격은 오픈소스라 무료, 윈도우는 Python install manager(설치 관리자)를 추천하고 3.16부터는 예전 설치 파일이 나오지 않아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>python.org 다운로드 페이지 기준이에요.</figcaption>
 </figure>
 
@@ -125,7 +125,7 @@ localSources:
 ## 파이썬 설치 방법 윈도우
 
 <figure class="shot">
-  <a href="/images/articles/python-download-card-2.webp" class="shot__zoom"><img src="/images/articles/python-download-card-2.webp" width="800" height="774" alt="파이썬 설치 방법 윈도우. 1 python.org에서 Python install manager 파일을 받아요. 2 파일을 실행해 Install을 눌러요. 3 터미널을 열어 python을 입력해요. 4 PATH에 추가하라는 안내가 뜨면 추가를 고르면 편해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/python-download-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/python-download-card-2.webp" width="800" height="774"><img src="/images/articles/python-download-card-2-m.webp" width="600" height="878" alt="파이썬 설치 방법 윈도우. 1 python.org에서 Python install manager 파일을 받아요. 2 파일을 실행해 Install을 눌러요. 3 터미널을 열어 python을 입력해요. 4 PATH에 추가하라는 안내가 뜨면 추가를 고르면 편해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>마이크로소프트 스토어에서 받아도 같은 프로그램이니 둘 중 하나만 설치하세요.</figcaption>
 </figure>
 
@@ -141,7 +141,7 @@ localSources:
 ### 예전 설치 파일로 깔 때
 
 <figure class="shot">
-  <a href="/images/articles/python-download-card-3.webp" class="shot__zoom"><img src="/images/articles/python-download-card-3.webp" width="800" height="496" alt="윈도우 파이썬 설치 관리자와 예전 설치 파일 비교. 설치 관리자는 지금 추천하는 방식으로 python과 py 명령을 바로 쓰고 버전 여러 개를 관리하며 3.16 이후에도 계속 나와요. 예전 설치 파일(전체 설치 프로그램)은 3.14부터 지원 종료가 예고돼 PATH 체크를 직접 해야 하고 3.15까지만 나오며 3.16부터는 나오지 않아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/python-download-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/python-download-card-3.webp" width="800" height="496"><img src="/images/articles/python-download-card-3-m.webp" width="600" height="1007" alt="윈도우 파이썬 설치 관리자와 예전 설치 파일 비교. 설치 관리자는 지금 추천하는 방식으로 python과 py 명령을 바로 쓰고 버전 여러 개를 관리하며 3.16 이후에도 계속 나와요. 예전 설치 파일(전체 설치 프로그램)은 3.14부터 지원 종료가 예고돼 PATH 체크를 직접 해야 하고 3.15까지만 나오며 3.16부터는 나오지 않아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>예전 설치 파일로 깔 때는 PATH 체크를 꼭 확인하세요.</figcaption>
 </figure>
 
@@ -173,7 +173,7 @@ Python 3.15.2처럼 버전이 나오면 성공이에요! 그다음에는 python(
 ## 파이썬 다운로드 안됨 실행 안될 때 해결
 
 <figure class="shot">
-  <a href="/images/articles/python-download-card-4.webp" class="shot__zoom"><img src="/images/articles/python-download-card-4.webp" width="800" height="570" alt="파이썬 실행 안될 때 확인할 것. 앱 실행 별칭에서 Python을 켜고, py 명령이 되는지 확인하고, PATH에 설치 경로를 넣고, 예전에 깐 파이썬을 정리해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/python-download-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/python-download-card-4.webp" width="800" height="570"><img src="/images/articles/python-download-card-4-m.webp" width="600" height="702" alt="파이썬 실행 안될 때 확인할 것. 앱 실행 별칭에서 Python을 켜고, py 명령이 되는지 확인하고, PATH에 설치 경로를 넣고, 예전에 깐 파이썬을 정리해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>python을 쳤는데 스토어가 열리거나 명령을 못 찾을 때예요.</figcaption>
 </figure>
 

@@ -134,7 +134,7 @@ localSources:
 ## 실업급여 계산기에 넣을 숫자
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-calculator-card-1.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-calculator-card-1.webp" width="800" height="657" alt="실업급여 계산기에 넣을 숫자 다섯 가지. 마지막 근무일, 퇴사 전 3개월 세전 임금 합계(매달 같으면 월급만 넣어도 돼요), 근로계약서 기준 하루 근무시간(8시간이 넘으면 8시간), 퇴사 당시 만 나이와 장애인 여부(50세 이상이나 장애인은 받는 일수가 늘어나요), 고용24나 4대사회보험 정보연계센터에서 확인하는 고용보험 가입기간." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-benefit-calculator-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-calculator-card-1.webp" width="800" height="657"><img src="/images/articles/unemployment-benefit-calculator-card-1-m.webp" width="600" height="969" alt="실업급여 계산기에 넣을 숫자 다섯 가지. 마지막 근무일, 퇴사 전 3개월 세전 임금 합계(매달 같으면 월급만 넣어도 돼요), 근로계약서 기준 하루 근무시간(8시간이 넘으면 8시간), 퇴사 당시 만 나이와 장애인 여부(50세 이상이나 장애인은 받는 일수가 늘어나요), 고용24나 4대사회보험 정보연계센터에서 확인하는 고용보험 가입기간." loading="lazy" decoding="async"></picture></a>
   <figcaption>급여명세서와 근로계약서를 옆에 두고 넣으면 편해요.</figcaption>
 </figure>
 
@@ -157,7 +157,7 @@ localSources:
 ## 실업급여 금액 계산법
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-calculator-card-2.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-calculator-card-2.webp" width="800" height="419" alt="2026년 실업급여 하루 금액. 퇴사 전 3개월 세전 임금을 그 3개월 날수(89일부터 92일)로 나눈 1일 평균임금의 60%이고, 상한은 하루 68,100원, 하한은 최저시급 10,320원 × 근무시간 × 80%로 하루 8시간 기준 66,048원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-benefit-calculator-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-calculator-card-2.webp" width="800" height="419"><img src="/images/articles/unemployment-benefit-calculator-card-2-m.webp" width="600" height="754" alt="2026년 실업급여 하루 금액. 퇴사 전 3개월 세전 임금을 그 3개월 날수(89일부터 92일)로 나눈 1일 평균임금의 60%이고, 상한은 하루 68,100원, 하한은 최저시급 10,320원 × 근무시간 × 80%로 하루 8시간 기준 66,048원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>평균임금의 60%를 구한 뒤 상한과 하한으로 잘라요.</figcaption>
 </figure>
 
@@ -207,7 +207,7 @@ localSources:
 ## 실업급여 한 달 금액과 근무시간별 차이
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-calculator-card-3.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-calculator-card-3.webp" width="800" height="601" alt="2026년 최저시급 10,320원 기준 근무시간별 실업급여 하한과 4주(28일) 금액. 8시간은 하루 66,048원, 28일 1,849,344원. 7시간은 하루 57,792원, 28일 1,618,176원. 6시간은 하루 49,536원, 28일 1,387,008원. 5시간은 하루 41,280원, 28일 1,155,840원. 4시간은 하루 33,024원, 28일 924,672원." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-benefit-calculator-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-calculator-card-3.webp" width="800" height="601"><img src="/images/articles/unemployment-benefit-calculator-card-3-m.webp" width="600" height="1005" alt="2026년 최저시급 10,320원 기준 근무시간별 실업급여 하한과 4주(28일) 금액. 8시간은 하루 66,048원, 28일 1,849,344원. 7시간은 하루 57,792원, 28일 1,618,176원. 6시간은 하루 49,536원, 28일 1,387,008원. 5시간은 하루 41,280원, 28일 1,155,840원. 4시간은 하루 33,024원, 28일 924,672원." loading="lazy" decoding="async"></picture></a>
   <figcaption>상한을 받으면 근무시간과 상관없이 28일에 1,906,800원이에요.</figcaption>
 </figure>
 
@@ -228,7 +228,7 @@ localSources:
 ## 실업급여 기간은 나이와 근무기간으로 정해져요
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-calculator-card-4.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-calculator-card-4.webp" width="800" height="576" alt="실업급여 받는 일수. 50세 미만은 고용보험 가입기간 1년 미만 120일, 1년 이상 3년 미만 150일, 3년 이상 5년 미만 180일, 5년 이상 10년 미만 210일, 10년 이상 240일이에요. 50세 이상과 장애인은 1년 미만 120일, 1년 이상 3년 미만 180일, 3년 이상 5년 미만 210일, 5년 이상 10년 미만 240일, 10년 이상 270일이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-benefit-calculator-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-calculator-card-4.webp" width="800" height="576"><img src="/images/articles/unemployment-benefit-calculator-card-4-m.webp" width="600" height="1198" alt="실업급여 받는 일수. 50세 미만은 고용보험 가입기간 1년 미만 120일, 1년 이상 3년 미만 150일, 3년 이상 5년 미만 180일, 5년 이상 10년 미만 210일, 10년 이상 240일이에요. 50세 이상과 장애인은 1년 미만 120일, 1년 이상 3년 미만 180일, 3년 이상 5년 미만 210일, 5년 이상 10년 미만 240일, 10년 이상 270일이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>마지막 근무일 다음 날부터 1년이 지나면 일수가 남아도 못 받아요.</figcaption>
 </figure>
 

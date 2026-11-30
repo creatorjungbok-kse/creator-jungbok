@@ -112,7 +112,7 @@ localSources:
 ## 코파일럿 무료 유료 차이
 
 <figure class="shot">
-  <a href="/images/articles/copilot-card-1.webp" class="shot__zoom"><img src="/images/articles/copilot-card-1.webp" width="800" height="496" alt="코파일럿 무료와 유료 차이. 무료는 마이크로소프트 계정만 있으면 코파일럿 앱과 웹에서 한정된 사용량으로 쓸 수 있어요. 유료 Microsoft 365는 사용량이 더 많고 엑셀과 워드 안에서 쓰며 매달 AI 크레딧을 줘요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/copilot-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/copilot-card-1.webp" width="800" height="496"><img src="/images/articles/copilot-card-1-m.webp" width="600" height="946" alt="코파일럿 무료와 유료 차이. 무료는 마이크로소프트 계정만 있으면 코파일럿 앱과 웹에서 한정된 사용량으로 쓸 수 있어요. 유료 Microsoft 365는 사용량이 더 많고 엑셀과 워드 안에서 쓰며 매달 AI 크레딧을 줘요." loading="lazy" decoding="async"></picture></a>
   <figcaption>엑셀 코파일럿은 유료 구독자만 써요.</figcaption>
 </figure>
 
@@ -127,7 +127,7 @@ localSources:
 ## 코파일럿 유료 가격
 
 <figure class="shot">
-  <a href="/images/articles/copilot-card-2.webp" class="shot__zoom"><img src="/images/articles/copilot-card-2.webp" width="800" height="455" alt="코파일럿 유료 가격. Microsoft 365 Personal은 1명이 1TB를 쓰고 월 12,500원, Family는 최대 6명이 2TB를 나눠 쓰고 월 15,500원, Premium은 AI를 넉넉하게 쓰고 월 29,000원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/copilot-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/copilot-card-2.webp" width="800" height="455"><img src="/images/articles/copilot-card-2-m.webp" width="600" height="693" alt="코파일럿 유료 가격. Microsoft 365 Personal은 1명이 1TB를 쓰고 월 12,500원, Family는 최대 6명이 2TB를 나눠 쓰고 월 15,500원, Premium은 AI를 넉넉하게 쓰고 월 29,000원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>연간 결제는 12만5천원, 15만5천원, 29만원이에요.</figcaption>
 </figure>
 
@@ -144,7 +144,7 @@ Premium은 AI를 더 많이 쓰는 사람용이에요. Personal과 Family에는 
 ## 엑셀에서 코파일럿 켜는 법
 
 <figure class="shot">
-  <a href="/images/articles/copilot-card-3.webp" class="shot__zoom"><img src="/images/articles/copilot-card-3.webp" width="800" height="774" alt="엑셀 코파일럿 켜는 법. 1 파일을 원드라이브에 저장해 자동 저장을 켜요. 2 통합 문서 오른쪽 아래 코파일럿 아이콘을 눌러요. 3 윈도우에서는 Alt와 C를 눌러도 열려요. 4 수식, 차트, 분석처럼 원하는 작업을 입력해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/copilot-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/copilot-card-3.webp" width="800" height="774"><img src="/images/articles/copilot-card-3-m.webp" width="600" height="878" alt="엑셀 코파일럿 켜는 법. 1 파일을 원드라이브에 저장해 자동 저장을 켜요. 2 통합 문서 오른쪽 아래 코파일럿 아이콘을 눌러요. 3 윈도우에서는 Alt와 C를 눌러도 열려요. 4 수식, 차트, 분석처럼 원하는 작업을 입력해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>맥은 Cmd+Control+I로 열어요.</figcaption>
 </figure>
 
@@ -170,7 +170,7 @@ Premium은 AI를 더 많이 쓰는 사람용이에요. Personal과 Family에는 
 ## 코파일럿 버튼이 안 보일 때
 
 <figure class="shot">
-  <a href="/images/articles/copilot-card-4.webp" class="shot__zoom"><img src="/images/articles/copilot-card-4.webp" width="800" height="570" alt="코파일럿 버튼이 안 보일 때 확인할 것. 구독한 본인 계정인지 확인하고, 오피스를 최신 버전으로 업데이트하고, 파일의 계정에서 라이선스를 업데이트하고, 개인정보 설정에서 연결된 환경을 켜요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/copilot-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/copilot-card-4.webp" width="800" height="570"><img src="/images/articles/copilot-card-4-m.webp" width="600" height="855" alt="코파일럿 버튼이 안 보일 때 확인할 것. 구독한 본인 계정인지 확인하고, 오피스를 최신 버전으로 업데이트하고, 파일의 계정에서 라이선스를 업데이트하고, 개인정보 설정에서 연결된 환경을 켜요." loading="lazy" decoding="async"></picture></a>
   <figcaption>Family는 구독 소유자만 AI 기능을 써요.</figcaption>
 </figure>
 

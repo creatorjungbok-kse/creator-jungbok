@@ -168,7 +168,7 @@ localSources:
 ## 선택약정할인 조건
 
 <figure class="shot">
-  <a href="/images/articles/selective-discount-card-1.webp" class="shot__zoom"><img src="/images/articles/selective-discount-card-1.webp" width="800" height="541" alt="선택약정할인 대상과 대상이 아닌 경우. 받을 수 있는 경우는 지원금 약정이 끝난 뒤 같은 휴대폰을 계속 쓰거나 위약금 정산을 마친 경우, 자급제폰이나 해외 직구 휴대폰, 중고 휴대폰과 해외에서 쓰던 휴대폰이에요. 통신사 공통지원금 약정 중이거나 알뜰폰을 쓰면 받을 수 없어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/selective-discount-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/selective-discount-card-1.webp" width="800" height="541"><img src="/images/articles/selective-discount-card-1-m.webp" width="600" height="864" alt="선택약정할인 대상과 대상이 아닌 경우. 받을 수 있는 경우는 지원금 약정이 끝난 뒤 같은 휴대폰을 계속 쓰거나 위약금 정산을 마친 경우, 자급제폰이나 해외 직구 휴대폰, 중고 휴대폰과 해외에서 쓰던 휴대폰이에요. 통신사 공통지원금 약정 중이거나 알뜰폰을 쓰면 받을 수 없어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>헷갈리면 스마트초이스에서 IMEI로 대상 단말기인지 조회해 보세요.</figcaption>
 </figure>
 
@@ -242,7 +242,7 @@ localSources:
 그래서 반환금은 약정 중간쯤 가장 크고, 만료일에 가까워질수록 줄어서 만료일에는 0원이 돼요.
 
 <figure class="shot">
-  <a href="/images/articles/selective-discount-card-2.webp" class="shot__zoom"><img src="/images/articles/selective-discount-card-2.webp" width="800" height="419" alt="선택약정 할인반환금 예시. 월 33,000원 요금제로 매달 8,250원을 할인받다가 24개월 약정의 12개월째에 해지하면, 할인받은 99,000원 가운데 65,581원을 돌려내요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/selective-discount-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/selective-discount-card-2.webp" width="800" height="419"><img src="/images/articles/selective-discount-card-2-m.webp" width="600" height="730" alt="선택약정 할인반환금 예시. 월 33,000원 요금제로 매달 8,250원을 할인받다가 24개월 약정의 12개월째에 해지하면, 할인받은 99,000원 가운데 65,581원을 돌려내요." loading="lazy" decoding="async"></picture></a>
   <figcaption>반환금은 약정 중간쯤 가장 크고, 만료일에 가까울수록 줄어요.</figcaption>
 </figure>
 
@@ -262,7 +262,7 @@ localSources:
 스마트초이스는 할인율이 같은데 할인반환금은 1년 약정이 더 적다며 **1년 약정이 더 유리하다**고 안내해요. 1년 안에 휴대폰이나 통신사를 바꿀 것 같다면 짧은 약정이 특히 나아요.
 
 <figure class="shot">
-  <a href="/images/articles/selective-discount-card-3.webp" class="shot__zoom"><img src="/images/articles/selective-discount-card-3.webp" width="800" height="496" alt="월 10만원 요금제로 월 25,000원을 할인받을 때 해지 시점별 할인반환금 어림값. 1년 약정은 6개월째 약 10만원, 9개월째 약 7만5천원, 12개월째 만료로 0원이에요. 2년 약정은 6개월째 약 15만원, 9개월째 약 18만7천원, 12개월째 약 20만원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/selective-discount-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/selective-discount-card-3.webp" width="800" height="496"><img src="/images/articles/selective-discount-card-3-m.webp" width="600" height="1007" alt="월 10만원 요금제로 월 25,000원을 할인받을 때 해지 시점별 할인반환금 어림값. 1년 약정은 6개월째 약 10만원, 9개월째 약 7만5천원, 12개월째 만료로 0원이에요. 2년 약정은 6개월째 약 15만원, 9개월째 약 18만7천원, 12개월째 약 20만원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>할인율은 같고, 중간에 해지하면 2년 약정 반환금이 더 커요.</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ localSources:
 3. **같은 요금제·같은 가입유형**(신규·번호이동·기기변경)으로 맞춰 두 총액을 비교하고 큰 쪽을 골라요. 지원금 때문에 평소보다 비싼 요금제나 부가서비스에 가입해야 한다면 늘어난 요금까지 따져 봐요
 
 <figure class="shot">
-  <a href="/images/articles/selective-discount-card-4.webp" class="shot__zoom"><img src="/images/articles/selective-discount-card-4.webp" width="800" height="528" alt="요금제 월정액별 25% 요금할인 2년 총액. 월 49,000원은 월 12,250원 할인으로 2년 294,000원, 월 69,000원은 월 17,250원 할인으로 414,000원, 월 89,000원은 월 22,250원 할인으로 534,000원, 월 109,000원은 월 27,250원 할인으로 654,000원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/selective-discount-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/selective-discount-card-4.webp" width="800" height="528"><img src="/images/articles/selective-discount-card-4-m.webp" width="600" height="849" alt="요금제 월정액별 25% 요금할인 2년 총액. 월 49,000원은 월 12,250원 할인으로 2년 294,000원, 월 69,000원은 월 17,250원 할인으로 414,000원, 월 89,000원은 월 22,250원 할인으로 534,000원, 월 109,000원은 월 27,250원 할인으로 654,000원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>이 금액과 지원금 총액을 같은 조건으로 놓고 비교해요.</figcaption>
 </figure>
 

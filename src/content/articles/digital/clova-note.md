@@ -89,7 +89,7 @@ localSources:
 ## 클로바노트 무료 시간
 
 <figure class="shot">
-  <a href="/images/articles/clova-note-card-1.webp" class="shot__zoom"><img src="/images/articles/clova-note-card-1.webp" width="800" height="419" alt="클로바노트 개인 무료 기준. 한 달 변환 시간은 300분, 한 번에 녹음하거나 올리는 파일은 180분까지, AI 요약은 한 달 15회예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/clova-note-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/clova-note-card-1.webp" width="800" height="419"><img src="/images/articles/clova-note-card-1-m.webp" width="600" height="730" alt="클로바노트 개인 무료 기준. 한 달 변환 시간은 300분, 한 번에 녹음하거나 올리는 파일은 180분까지, AI 요약은 한 달 15회예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>계정 하나로 기기 2대까지 동시에 접속해요.</figcaption>
 </figure>
 
@@ -110,7 +110,7 @@ localSources:
 ## 클로바노트 시간 추가 방법
 
 <figure class="shot">
-  <a href="/images/articles/clova-note-card-2.webp" class="shot__zoom"><img src="/images/articles/clova-note-card-2.webp" width="800" height="496" alt="클로바노트 개인과 비즈니스 차이. 개인 무료는 월 300분, AI 요약 15회이고 구성원을 추가할 수 없어요. 비즈니스는 네이버웍스 클로바노트로 월 1,000분, AI 요약 25회부터이고 화상회의 녹음도 돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/clova-note-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/clova-note-card-2.webp" width="800" height="496"><img src="/images/articles/clova-note-card-2-m.webp" width="600" height="1007" alt="클로바노트 개인과 비즈니스 차이. 개인 무료는 월 300분, AI 요약 15회이고 구성원을 추가할 수 없어요. 비즈니스는 네이버웍스 클로바노트로 월 1,000분, AI 요약 25회부터이고 화상회의 녹음도 돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>개인용은 시간을 따로 사는 상품이 없어요.</figcaption>
 </figure>
 
@@ -132,7 +132,7 @@ localSources:
 ## 클로바노트 유료 가격 차이
 
 <figure class="shot">
-  <a href="/images/articles/clova-note-card-3.webp" class="shot__zoom"><img src="/images/articles/clova-note-card-3.webp" width="800" height="528" alt="클로바노트 유료 가격. 네이버웍스 클로바노트 월간 결제 기준으로 Lite는 월 1,000분에 20,000원, Team은 월 6,000분에 108,000원, Business는 월 30,000분에 510,000원, Business Plus는 월 120,000분에 1,920,000원이에요. 세금은 별도예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/clova-note-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/clova-note-card-3.webp" width="800" height="528"><img src="/images/articles/clova-note-card-3-m.webp" width="600" height="895" alt="클로바노트 유료 가격. 네이버웍스 클로바노트 월간 결제 기준으로 Lite는 월 1,000분에 20,000원, Team은 월 6,000분에 108,000원, Business는 월 30,000분에 510,000원, Business Plus는 월 120,000분에 1,920,000원이에요. 세금은 별도예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>연간 결제는 Lite 월 18,000원부터예요.</figcaption>
 </figure>
 
@@ -154,7 +154,7 @@ Business부터는 말하는 사람을 자동으로 나눠 주는 **화자 자동
 ## 클로바노트 유료 결제하는 법
 
 <figure class="shot">
-  <a href="/images/articles/clova-note-card-4.webp" class="shot__zoom"><img src="/images/articles/clova-note-card-4.webp" width="800" height="570" alt="클로바노트 유료 결제 전에 확인할 것. 요금은 기업 도메인 단위이고 구성원 수와 상관없이 같아요. 변환 시간과 AI 요약은 구성원이 함께 쓰고 매월 1일 갱신돼요. 30일 무료 체험이 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/clova-note-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/clova-note-card-4.webp" width="800" height="570"><img src="/images/articles/clova-note-card-4-m.webp" width="600" height="794" alt="클로바노트 유료 결제 전에 확인할 것. 요금은 기업 도메인 단위이고 구성원 수와 상관없이 같아요. 변환 시간과 AI 요약은 구성원이 함께 쓰고 매월 1일 갱신돼요. 30일 무료 체험이 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>비즈니스 변환 시간은 매월 1일 갱신돼요.</figcaption>
 </figure>
 

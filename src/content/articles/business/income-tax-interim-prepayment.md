@@ -185,7 +185,7 @@ localSources:
 ### 종합소득세 중간예납 기간
 
 <figure class="shot">
-  <a href="/images/articles/income-tax-interim-prepayment-card-1.webp" class="shot__zoom"><img src="/images/articles/income-tax-interim-prepayment-card-1.webp" width="800" height="675" alt="2026년 종합소득세 중간예납 일정. 고지서는 11월 초(법정 발급 기간 11월 1일부터 15일)에 나오고, 추계액 신고는 실적이 줄었을 때만 11월 1일부터 30일까지 해요. 납부기한은 11월 30일(월), 분납분 고지서는 2027년 1월 초, 분납분 납부기한은 2027년 2월 1일(월), 확정신고는 2027년 5월이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/income-tax-interim-prepayment-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/income-tax-interim-prepayment-card-1.webp" width="800" height="675"><img src="/images/articles/income-tax-interim-prepayment-card-1-m.webp" width="600" height="1199" alt="2026년 종합소득세 중간예납 일정. 고지서는 11월 초(법정 발급 기간 11월 1일부터 15일)에 나오고, 추계액 신고는 실적이 줄었을 때만 11월 1일부터 30일까지 해요. 납부기한은 11월 30일(월), 분납분 고지서는 2027년 1월 초, 분납분 납부기한은 2027년 2월 1일(월), 확정신고는 2027년 5월이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>고지서를 받았다면 11월 30일까지 내기만 하면 돼요.</figcaption>
 </figure>
 
@@ -241,7 +241,7 @@ localSources:
 고지세액은 **중간예납기준액의 2분의 1이에요**(1천원 미만 버림).
 
 <figure class="shot">
-  <a href="/images/articles/income-tax-interim-prepayment-card-2.webp" class="shot__zoom"><img src="/images/articles/income-tax-interim-prepayment-card-2.webp" width="800" height="455" alt="중간예납기준액(작년 납부세액)별 11월 고지세액 예시. 80만원이면 절반이 40만원으로 50만원 미만이라 고지하지 않아요. 300만원이면 150만원을 11월 30일까지 한 번에 내요. 2,500만원이면 1,250만원이 고지되고 1천만원 초과라 250만원까지 분납할 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/income-tax-interim-prepayment-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/income-tax-interim-prepayment-card-2.webp" width="800" height="455"><img src="/images/articles/income-tax-interim-prepayment-card-2-m.webp" width="600" height="693" alt="중간예납기준액(작년 납부세액)별 11월 고지세액 예시. 80만원이면 절반이 40만원으로 50만원 미만이라 고지하지 않아요. 300만원이면 150만원을 11월 30일까지 한 번에 내요. 2,500만원이면 1,250만원이 고지되고 1천만원 초과라 250만원까지 분납할 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>왼쪽이 작년 납부세액, 오른쪽이 11월 고지세액이에요.</figcaption>
 </figure>
 
@@ -266,7 +266,7 @@ localSources:
 ### 홈택스에서 내는 순서
 
 <figure class="shot">
-  <a href="/images/articles/income-tax-interim-prepayment-card-3.webp" class="shot__zoom"><img src="/images/articles/income-tax-interim-prepayment-card-3.webp" width="800" height="913" alt="홈택스에서 종합소득세 중간예납을 내는 다섯 단계. 1 홈택스나 손택스 앱에 로그인, 2 납부·고지·환급에서 세금납부의 납부할 세액 조회/납부로 이동, 3 과세구분이 고지분인 종합소득세 건 선택, 4 납부하기를 누르고 계좌이체·신용카드·간편결제 중 선택, 5 분납하려면 기한 안에 낼 금액만 납부세액에 입력. 전자 납부는 오전 7시부터 밤 11시 30분까지 돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/income-tax-interim-prepayment-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/income-tax-interim-prepayment-card-3.webp" width="800" height="913"><img src="/images/articles/income-tax-interim-prepayment-card-3-m.webp" width="600" height="1252" alt="홈택스에서 종합소득세 중간예납을 내는 다섯 단계. 1 홈택스나 손택스 앱에 로그인, 2 납부·고지·환급에서 세금납부의 납부할 세액 조회/납부로 이동, 3 과세구분이 고지분인 종합소득세 건 선택, 4 납부하기를 누르고 계좌이체·신용카드·간편결제 중 선택, 5 분납하려면 기한 안에 낼 금액만 납부세액에 입력. 전자 납부는 오전 7시부터 밤 11시 30분까지 돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>분납할 때는 기한 안에 낼 금액만 넣으면 돼요.</figcaption>
 </figure>
 
@@ -315,7 +315,7 @@ localSources:
 이럴 땐 상반기 실적으로 계산한 세액(중간예납추계액)을 신고하고 그 금액만 내면 돼요. 조건은 추계액이 **중간예납기준액의 30%에 못 미칠 때**예요.
 
 <figure class="shot">
-  <a href="/images/articles/income-tax-interim-prepayment-card-4.webp" class="shot__zoom"><img src="/images/articles/income-tax-interim-prepayment-card-4.webp" width="800" height="419" alt="종합소득세 중간예납 추계액 신고 조건. 중간예납추계액이 중간예납기준액의 30%에 못 미칠 때 신고할 수 있어요. 예를 들어 기준액이 300만원(고지세액 150만원)이면 추계액이 90만원 미만일 때 신고할 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/income-tax-interim-prepayment-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/income-tax-interim-prepayment-card-4.webp" width="800" height="419"><img src="/images/articles/income-tax-interim-prepayment-card-4-m.webp" width="600" height="693" alt="종합소득세 중간예납 추계액 신고 조건. 중간예납추계액이 중간예납기준액의 30%에 못 미칠 때 신고할 수 있어요. 예를 들어 기준액이 300만원(고지세액 150만원)이면 추계액이 90만원 미만일 때 신고할 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>고지세액의 30%나 매출 감소율 30%가 아니에요.</figcaption>
 </figure>
 

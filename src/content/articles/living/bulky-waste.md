@@ -169,7 +169,7 @@ localSources:
 ## 대형폐기물 신고 방법과 순서
 
 <figure class="shot">
-  <a href="/images/articles/bulky-waste-card-1.webp" class="shot__zoom"><img src="/images/articles/bulky-waste-card-1.webp" width="800" height="496" alt="대형폐기물 신고 방법 세 가지. 인터넷은 시·군·구 대형폐기물 누리집에서 신청하고 결제한 뒤 필증을 출력하거나 종이에 번호를 적어 붙여요. 앱은 지자체가 안내하는 앱만 쓰는데 마포구와 연수구는 빼기, 부평구는 여기로를 안내해요. 방문·스티커는 행정복지센터 방문 신고나 판매처 스티커이고 청주시와 부평구 등 일부는 무인발급기도 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/bulky-waste-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/bulky-waste-card-1.webp" width="800" height="496"><img src="/images/articles/bulky-waste-card-1-m.webp" width="600" height="1377" alt="대형폐기물 신고 방법 세 가지. 인터넷은 시·군·구 대형폐기물 누리집에서 신청하고 결제한 뒤 필증을 출력하거나 종이에 번호를 적어 붙여요. 앱은 지자체가 안내하는 앱만 쓰는데 마포구와 연수구는 빼기, 부평구는 여기로를 안내해요. 방문·스티커는 행정복지센터 방문 신고나 판매처 스티커이고 청주시와 부평구 등 일부는 무인발급기도 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>내 지역에서 어떤 방법이 되는지 먼저 확인하세요.</figcaption>
 </figure>
 
@@ -180,7 +180,7 @@ localSources:
 ### 대형폐기물 신고 순서
 
 <figure class="shot">
-  <a href="/images/articles/bulky-waste-card-2.webp" class="shot__zoom"><img src="/images/articles/bulky-waste-card-2.webp" width="800" height="913" alt="대형폐기물 신고 순서 5단계. 1단계 버리는 곳 관할 시·군·구를 찾는데 이사 전이면 기존 집, 이사 후면 새 집 기준이에요. 2단계 품목과 크기를 고르는데 신고 품목과 실제 물건이 같아야 해요. 3단계 수수료를 먼저 결제하고 품목별 수수료는 지역 조례로 정해요. 4단계 배출번호를 적거나 필증·스티커를 붙여요. 5단계 정해진 날짜와 장소, 대개 집이나 건물 앞 지상에 내놓아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/bulky-waste-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/bulky-waste-card-2.webp" width="800" height="913"><img src="/images/articles/bulky-waste-card-2-m.webp" width="600" height="1173" alt="대형폐기물 신고 순서 5단계. 1단계 버리는 곳 관할 시·군·구를 찾는데 이사 전이면 기존 집, 이사 후면 새 집 기준이에요. 2단계 품목과 크기를 고르는데 신고 품목과 실제 물건이 같아야 해요. 3단계 수수료를 먼저 결제하고 품목별 수수료는 지역 조례로 정해요. 4단계 배출번호를 적거나 필증·스티커를 붙여요. 5단계 정해진 날짜와 장소, 대개 집이나 건물 앞 지상에 내놓아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>신고, 결제, 표시, 배출 순서예요.</figcaption>
 </figure>
 
@@ -246,7 +246,7 @@ localSources:
 ## 대형폐기물 신고 취소와 환불
 
 <figure class="shot">
-  <a href="/images/articles/bulky-waste-card-3.webp" class="shot__zoom"><img src="/images/articles/bulky-waste-card-3.webp" width="800" height="601" alt="지역별 대형폐기물 신고 취소 기한. 서울 관악구는 수거 전 미수거 건만 본인이 신청하고, 서울 마포구는 10일 이내이며 수거된 것은 안 돼요. 서울 중랑구는 배출예정일 전날 23시 59분까지, 경기 부천시는 배출예정일로부터 14일 이내, 충북 청주시는 온라인 신고 후 14일 이내예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/bulky-waste-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/bulky-waste-card-3.webp" width="800" height="601"><img src="/images/articles/bulky-waste-card-3-m.webp" width="600" height="1043" alt="지역별 대형폐기물 신고 취소 기한. 서울 관악구는 수거 전 미수거 건만 본인이 신청하고, 서울 마포구는 10일 이내이며 수거된 것은 안 돼요. 서울 중랑구는 배출예정일 전날 23시 59분까지, 경기 부천시는 배출예정일로부터 14일 이내, 충북 청주시는 온라인 신고 후 14일 이내예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>이미 수거된 건은 어느 지역이든 취소가 안 돼요.</figcaption>
 </figure>
 
@@ -269,7 +269,7 @@ localSources:
 ### 냉장고·세탁기 같은 가전은 무상방문수거
 
 <figure class="shot">
-  <a href="/images/articles/bulky-waste-card-4.webp" class="shot__zoom"><img src="/images/articles/bulky-waste-card-4.webp" width="800" height="419" alt="폐가전제품 무상방문수거 핵심 숫자. 콜센터 1599-0903은 평일 8시부터 18시까지 받고 점심시간은 빠져요. 냉장고·세탁기 같은 단일수거 가능 품목은 1개부터, 다량배출 대상 품목은 5개 이상부터 신청해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/bulky-waste-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/bulky-waste-card-4.webp" width="800" height="419"><img src="/images/articles/bulky-waste-card-4-m.webp" width="600" height="693" alt="폐가전제품 무상방문수거 핵심 숫자. 콜센터 1599-0903은 평일 8시부터 18시까지 받고 점심시간은 빠져요. 냉장고·세탁기 같은 단일수거 가능 품목은 1개부터, 다량배출 대상 품목은 5개 이상부터 신청해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>가입이나 수수료 없이 집으로 가지러 와요.</figcaption>
 </figure>
 

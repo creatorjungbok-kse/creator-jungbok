@@ -105,7 +105,7 @@ localSources:
 ## 클로드 코드 데스크톱 앱에서 시작하는 법
 
 <figure class="shot">
-  <a href="/images/articles/claude-code-card-1.webp" class="shot__zoom"><img src="/images/articles/claude-code-card-1.webp" width="800" height="774" alt="클로드 코드 시작하는 법. 1 Claude 데스크톱 앱을 설치하고 로그인해요. 2 사이드바 맨 위 Code 탭을 눌러요. 3 Local을 고르고 Open folder로 작업 폴더를 열어요. 4 원하는 걸 말하고 권한 모드를 확인해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/claude-code-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-code-card-1.webp" width="800" height="774"><img src="/images/articles/claude-code-card-1-m.webp" width="600" height="878" alt="클로드 코드 시작하는 법. 1 Claude 데스크톱 앱을 설치하고 로그인해요. 2 사이드바 맨 위 Code 탭을 눌러요. 3 Local을 고르고 Open folder로 작업 폴더를 열어요. 4 원하는 걸 말하고 권한 모드를 확인해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>Node.js나 터미널 설치 없이 바로 쓸 수 있어요.</figcaption>
 </figure>
 
@@ -119,7 +119,7 @@ localSources:
 ### 클로드 코드 권한 모드 고르는 법
 
 <figure class="shot">
-  <a href="/images/articles/claude-code-card-4.webp" class="shot__zoom"><img src="/images/articles/claude-code-card-4.webp" width="800" height="570" alt="권한 모드 고르는 법. Plan은 계획만 먼저 보여 주고, Manual은 하나씩 허락을 받고, Accept edits는 파일 수정을 자동으로 하고, Auto는 알아서 진행해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/claude-code-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-code-card-4.webp" width="800" height="570"><img src="/images/articles/claude-code-card-4-m.webp" width="600" height="656" alt="권한 모드 고르는 법. Plan은 계획만 먼저 보여 주고, Manual은 하나씩 허락을 받고, Accept edits는 파일 수정을 자동으로 하고, Auto는 알아서 진행해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>처음엔 Plan이나 Manual로 시작하면 안전해요.</figcaption>
 </figure>
 
@@ -135,7 +135,7 @@ localSources:
 ## 클로드 코드 요금제와 사용량
 
 <figure class="shot">
-  <a href="/images/articles/claude-code-card-2.webp" class="shot__zoom"><img src="/images/articles/claude-code-card-2.webp" width="800" height="419" alt="클로드 코드 쓰려면. Pro 이상 요금제가 필요하고 무료로는 안 돼요. 채팅과 사용량 한도를 같이 써요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/claude-code-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-code-card-2.webp" width="800" height="419"><img src="/images/articles/claude-code-card-2-m.webp" width="600" height="537" alt="클로드 코드 쓰려면. Pro 이상 요금제가 필요하고 무료로는 안 돼요. 채팅과 사용량 한도를 같이 써요." loading="lazy" decoding="async"></picture></a>
   <figcaption>Pro와 Max는 5시간 한도와 주간 한도가 있어요.</figcaption>
 </figure>
 
@@ -146,7 +146,7 @@ localSources:
 ## 클로드 코드 개발자 아니어도 쓰는 요령
 
 <figure class="shot">
-  <a href="/images/articles/claude-code-card-3.webp" class="shot__zoom"><img src="/images/articles/claude-code-card-3.webp" width="800" height="496" alt="개발자 아니어도 되는 것. 코딩을 몰라도 시작할 수 있고 간단한 앱과 사이트는 AI가 쓰고 내가 검수하면 돼요. 다만 중간 오류를 찾거나 어디서 코드가 꼬였는지 알기는 아직 어려워서 개발자만큼은 안 돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/claude-code-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-code-card-3.webp" width="800" height="496"><img src="/images/articles/claude-code-card-3-m.webp" width="600" height="946" alt="개발자 아니어도 되는 것. 코딩을 몰라도 시작할 수 있고 간단한 앱과 사이트는 AI가 쓰고 내가 검수하면 돼요. 다만 중간 오류를 찾거나 어디서 코드가 꼬였는지 알기는 아직 어려워서 개발자만큼은 안 돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>간단한 것부터 하나씩 만들어 보세요.</figcaption>
 </figure>
 

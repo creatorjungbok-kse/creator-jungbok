@@ -146,7 +146,7 @@ localSources:
 ## 자진퇴사 실업급여 받을 수 있는 경우
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-voluntary-resignation-card-1.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-voluntary-resignation-card-1.webp" width="800" height="419" alt="자진퇴사 실업급여 핵심 숫자. 기본 조건으로 이직 전 18개월 안에 피보험 단위기간 180일이 있어야 하고, 임금체불은 이직 전 1년 안에 합쳐서 2개월(60일) 이상, 출퇴근은 통상의 교통수단으로 왕복 3시간 이상이 기준이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-benefit-voluntary-resignation-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-voluntary-resignation-card-1.webp" width="800" height="419"><img src="/images/articles/unemployment-benefit-voluntary-resignation-card-1-m.webp" width="600" height="754" alt="자진퇴사 실업급여 핵심 숫자. 기본 조건으로 이직 전 18개월 안에 피보험 단위기간 180일이 있어야 하고, 임금체불은 이직 전 1년 안에 합쳐서 2개월(60일) 이상, 출퇴근은 통상의 교통수단으로 왕복 3시간 이상이 기준이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>180일 가입 조건은 사유와 따로 채워야 해요.</figcaption>
 </figure>
 
@@ -173,7 +173,7 @@ localSources:
 ## 자진퇴사 실업급여 받는 순서
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-voluntary-resignation-card-2.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-voluntary-resignation-card-2.webp" width="800" height="362" alt="자진퇴사 실업급여 확인 순서 4단계. 1단계 이직 전 18개월 안에 피보험 단위기간 180일을 채웠는지 봐요. 2단계 임금체불, 통근 왕복 3시간, 질병, 육아, 계약만료, 괴롭힘 등 정당한 사유에 해당하는지 봐요. 3단계 진단서, 사업주 확인서, 임금체불확인서, 인사발령장 같은 증빙을 퇴사 전에 모아요. 4단계 고용센터가 이직확인서와 증빙으로 판단하고, 회사가 자진퇴사로 적어도 증빙으로 인정받을 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-benefit-voluntary-resignation-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-voluntary-resignation-card-2.webp" width="800" height="362"><img src="/images/articles/unemployment-benefit-voluntary-resignation-card-2-m.webp" width="600" height="939" alt="자진퇴사 실업급여 확인 순서 4단계. 1단계 이직 전 18개월 안에 피보험 단위기간 180일을 채웠는지 봐요. 2단계 임금체불, 통근 왕복 3시간, 질병, 육아, 계약만료, 괴롭힘 등 정당한 사유에 해당하는지 봐요. 3단계 진단서, 사업주 확인서, 임금체불확인서, 인사발령장 같은 증빙을 퇴사 전에 모아요. 4단계 고용센터가 이직확인서와 증빙으로 판단하고, 회사가 자진퇴사로 적어도 증빙으로 인정받을 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>사유가 생긴 뒤 너무 오래 근무하다 그만두면 인정받기 어려워요.</figcaption>
 </figure>
 
@@ -197,7 +197,7 @@ localSources:
 ## 이사로 자진퇴사할 때
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-voluntary-resignation-card-3.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-voluntary-resignation-card-3.webp" width="800" height="487" alt="이사로 자진퇴사할 때 실업급여 인정 기준. 회사 이전, 다른 지역 전근, 배우자나 부양 친족과 함께 살려고 이사한 경우는 인정돼요. 단순한 개인 사정으로 이사한 경우, 통상의 교통수단으로 왕복 3시간이 안 되는 경우, 사유가 생긴 뒤 너무 늦게 그만둔 경우는 인정받기 어려워요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-benefit-voluntary-resignation-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-voluntary-resignation-card-3.webp" width="800" height="487"><img src="/images/articles/unemployment-benefit-voluntary-resignation-card-3-m.webp" width="600" height="864" alt="이사로 자진퇴사할 때 실업급여 인정 기준. 회사 이전, 다른 지역 전근, 배우자나 부양 친족과 함께 살려고 이사한 경우는 인정돼요. 단순한 개인 사정으로 이사한 경우, 통상의 교통수단으로 왕복 3시간이 안 되는 경우, 사유가 생긴 뒤 너무 늦게 그만둔 경우는 인정받기 어려워요." loading="lazy" decoding="async"></picture></a>
   <figcaption>이유, 거리, 그만둔 시기를 함께 봐요.</figcaption>
 </figure>
 
@@ -240,7 +240,7 @@ localSources:
 ### 임금체불로 자진퇴사할 때
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-voluntary-resignation-card-4.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-voluntary-resignation-card-4.webp" width="800" height="528" alt="자진퇴사 실업급여 임금체불 인정 기준. 임금 전액이 밀렸다면 이직 전 1년 동안 미지급·지연지급 기간을 합쳐 2개월(60일) 이상, 2개월분 전액을 못 받았다면 기간이 2개월이 안 돼도 인정(지연지급은 해당 없음), 임금의 30% 이상이 밀렸다면 끊기지 않고 2개월 이상, 30% 미만이 밀렸다면 6개월분 이상 끊기지 않고 이어져야 해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/unemployment-benefit-voluntary-resignation-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-voluntary-resignation-card-4.webp" width="800" height="528"><img src="/images/articles/unemployment-benefit-voluntary-resignation-card-4-m.webp" width="600" height="849" alt="자진퇴사 실업급여 임금체불 인정 기준. 임금 전액이 밀렸다면 이직 전 1년 동안 미지급·지연지급 기간을 합쳐 2개월(60일) 이상, 2개월분 전액을 못 받았다면 기간이 2개월이 안 돼도 인정(지연지급은 해당 없음), 임금의 30% 이상이 밀렸다면 끊기지 않고 2개월 이상, 30% 미만이 밀렸다면 6개월분 이상 끊기지 않고 이어져야 해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>늦게 받은 것(지연지급)도 체불로 쳐요.</figcaption>
 </figure>
 

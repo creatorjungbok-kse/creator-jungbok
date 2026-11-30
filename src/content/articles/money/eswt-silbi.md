@@ -108,7 +108,7 @@ localSources:
 ## 체외충격파 실비 기준 한눈에 보기
 
 <figure class="shot">
-  <a href="/images/articles/eswt-silbi-card-1.webp" class="shot__zoom"><img src="/images/articles/eswt-silbi-card-1.webp" width="800" height="419" alt="체외충격파 실비 인정 횟수. 2026년 7월 1일부터 금융감독원 분쟁조정기준으로 주 1회, 부위당 6회, 연 12회 이내 치료가 원칙적인 인정 대상이에요. 왼쪽과 오른쪽은 한 부위로 보고, 연 12회는 모든 부위를 합친 횟수예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/eswt-silbi-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/eswt-silbi-card-1.webp" width="800" height="419"><img src="/images/articles/eswt-silbi-card-1-m.webp" width="600" height="693" alt="체외충격파 실비 인정 횟수. 2026년 7월 1일부터 금융감독원 분쟁조정기준으로 주 1회, 부위당 6회, 연 12회 이내 치료가 원칙적인 인정 대상이에요. 왼쪽과 오른쪽은 한 부위로 보고, 연 12회는 모든 부위를 합친 횟수예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>1년은 7월 1일 이후 처음 치료받은 날부터 세요.</figcaption>
 </figure>
 
@@ -134,7 +134,7 @@ localSources:
 ### 체외충격파 실비 받는 순서
 
 <figure class="shot">
-  <a href="/images/articles/eswt-silbi-card-2.webp" class="shot__zoom"><img src="/images/articles/eswt-silbi-card-2.webp" width="800" height="913" alt="체외충격파 실비 받는 순서. 1 어깨, 팔꿈치, 고관절, 무릎, 발목, 발, 척추 7개 부위 질환인지 확인해요. 2 출혈 위험, 임신, 급성 골절·파열 같은 금기증이 없는지 확인해요. 3 주 1회, 부위당 6회, 1년에 모두 합쳐 12회까지 받아요. 4 질병분류기호가 적힌 처방전, 영수증, 세부내역서를 받아요. 5 실손24나 보험사 앱으로 청구해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/eswt-silbi-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/eswt-silbi-card-2.webp" width="800" height="913"><img src="/images/articles/eswt-silbi-card-2-m.webp" width="600" height="1131" alt="체외충격파 실비 받는 순서. 1 어깨, 팔꿈치, 고관절, 무릎, 발목, 발, 척추 7개 부위 질환인지 확인해요. 2 출혈 위험, 임신, 급성 골절·파열 같은 금기증이 없는지 확인해요. 3 주 1회, 부위당 6회, 1년에 모두 합쳐 12회까지 받아요. 4 질병분류기호가 적힌 처방전, 영수증, 세부내역서를 받아요. 5 실손24나 보험사 앱으로 청구해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>질병분류기호가 적힌 처방전이 먼저예요.</figcaption>
 </figure>
 
@@ -145,7 +145,7 @@ localSources:
 5. 실손24나 보험사 앱으로 청구해요
 
 <figure class="shot">
-  <a href="/images/articles/eswt-silbi-card-3.webp" class="shot__zoom"><img src="/images/articles/eswt-silbi-card-3.webp" width="800" height="487" alt="체외충격파 실비 되는 경우와 안 되는 경우. 받을 수 있는 경우는 7개 부위 대상 질환, 주 1회 이내, 부위당 6회·연 12회 안의 치료예요. 받기 어려운 경우는 대상 질환이 아닐 때, 같은 날 치료한 둘째 부위, 기준 횟수를 넘긴 치료예요. 5세대 비중증 특약은 보장하지 않아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/eswt-silbi-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/eswt-silbi-card-3.webp" width="800" height="487"><img src="/images/articles/eswt-silbi-card-3-m.webp" width="600" height="864" alt="체외충격파 실비 되는 경우와 안 되는 경우. 받을 수 있는 경우는 7개 부위 대상 질환, 주 1회 이내, 부위당 6회·연 12회 안의 치료예요. 받기 어려운 경우는 대상 질환이 아닐 때, 같은 날 치료한 둘째 부위, 기준 횟수를 넘긴 치료예요. 5세대 비중증 특약은 보장하지 않아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>5세대 비중증 특약은 체외충격파를 보장하지 않아요.</figcaption>
 </figure>
 
@@ -219,7 +219,7 @@ localSources:
 ## 도수치료와 체외충격파 실비 차이
 
 <figure class="shot">
-  <a href="/images/articles/eswt-silbi-card-4.webp" class="shot__zoom"><img src="/images/articles/eswt-silbi-card-4.webp" width="800" height="496" alt="도수치료와 체외충격파 실비 차이. 도수치료는 관리급여로 1회 43,850원, 주 2회·연 15회(최대 24회)이고 실비는 급여 기준으로 처리해요(약관별 확인). 체외충격파는 비급여로 병원마다 가격이 다르고, 주 1회·부위당 6회·연 12회이며 실비는 비급여 기준으로 처리해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/eswt-silbi-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/eswt-silbi-card-4.webp" width="800" height="496"><img src="/images/articles/eswt-silbi-card-4-m.webp" width="600" height="946" alt="도수치료와 체외충격파 실비 차이. 도수치료는 관리급여로 1회 43,850원, 주 2회·연 15회(최대 24회)이고 실비는 급여 기준으로 처리해요(약관별 확인). 체외충격파는 비급여로 병원마다 가격이 다르고, 주 1회·부위당 6회·연 12회이며 실비는 비급여 기준으로 처리해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>체외충격파는 아직 비급여라 세대별 비급여 조건을 따라요.</figcaption>
 </figure>
 

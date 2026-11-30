@@ -160,7 +160,7 @@ localSources:
 ## 부가세 예정고지 2026년 2기 지금 할 일
 
 <figure class="shot">
-  <a href="/images/articles/vat-preliminary-payment-card-1.webp" class="shot__zoom"><img src="/images/articles/vat-preliminary-payment-card-1.webp" width="800" height="362" alt="2026년 2기 부가세 예정고지 때 할 일 세 단계. 1단계 고지서나 홈택스, 손택스, ARS(1544-9944)로 세액 확인. 2단계 2026년 1기(1월부터 6월까지) 전체 납부세액의 절반인지 점검. 3단계 11월 2일(월)까지 홈택스·손택스 고지분 납부, 가상계좌·국세계좌 이체, 카드 중 하나로 납부." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/vat-preliminary-payment-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/vat-preliminary-payment-card-1.webp" width="800" height="362"><img src="/images/articles/vat-preliminary-payment-card-1-m.webp" width="600" height="770" alt="2026년 2기 부가세 예정고지 때 할 일 세 단계. 1단계 고지서나 홈택스, 손택스, ARS(1544-9944)로 세액 확인. 2단계 2026년 1기(1월부터 6월까지) 전체 납부세액의 절반인지 점검. 3단계 11월 2일(월)까지 홈택스·손택스 고지분 납부, 가상계좌·국세계좌 이체, 카드 중 하나로 납부." loading="lazy" decoding="async"></picture></a>
   <figcaption>확인하고, 점검하고, 11월 2일(월)까지 내면 돼요.</figcaption>
 </figure>
 
@@ -190,7 +190,7 @@ localSources:
 ### 부가세 예정고지 대상자 기준
 
 <figure class="shot">
-  <a href="/images/articles/vat-preliminary-payment-card-2.webp" class="shot__zoom"><img src="/images/articles/vat-preliminary-payment-card-2.webp" width="800" height="487" alt="부가세 예정고지 대상자 기준. 개인 일반과세자와 직전 과세기간 공급가액 1억5천만원 미만인 소규모 법인은 고지할 금액이 50만원 이상일 때 예정고지를 받아요. 그 밖의 법인은 예정고지 없이 직접 예정신고하고, 간이과세자는 예정고지 대신 7월에 예정부과 세액을 내요(50만원 미만이면 없음). 고지할 금액이 50만원 미만이면 고지하지 않아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/vat-preliminary-payment-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/vat-preliminary-payment-card-2.webp" width="800" height="487"><img src="/images/articles/vat-preliminary-payment-card-2-m.webp" width="600" height="925" alt="부가세 예정고지 대상자 기준. 개인 일반과세자와 직전 과세기간 공급가액 1억5천만원 미만인 소규모 법인은 고지할 금액이 50만원 이상일 때 예정고지를 받아요. 그 밖의 법인은 예정고지 없이 직접 예정신고하고, 간이과세자는 예정고지 대신 7월에 예정부과 세액을 내요(50만원 미만이면 없음). 고지할 금액이 50만원 미만이면 고지하지 않아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>개인 일반과세자와 소규모 법인만 예정고지를 받아요.</figcaption>
 </figure>
 
@@ -213,7 +213,7 @@ localSources:
 ## 부가세 예정고지 고지세액 확인
 
 <figure class="shot">
-  <a href="/images/articles/vat-preliminary-payment-card-3.webp" class="shot__zoom"><img src="/images/articles/vat-preliminary-payment-card-3.webp" width="800" height="455" alt="부가세 예정고지 세액 예시. 2026년 1기 납부세액이 300만원이면 50%인 150만원, 150만원이면 75만원을 예정고지로 내요. 90만원이면 절반인 45만원이 50만원 미만이라 고지 대상이 아니에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/vat-preliminary-payment-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/vat-preliminary-payment-card-3.webp" width="800" height="455"><img src="/images/articles/vat-preliminary-payment-card-3-m.webp" width="600" height="693" alt="부가세 예정고지 세액 예시. 2026년 1기 납부세액이 300만원이면 50%인 150만원, 150만원이면 75만원을 예정고지로 내요. 90만원이면 절반인 45만원이 50만원 미만이라 고지 대상이 아니에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>1천원 미만은 버리고, 4월 예정고지분을 빼기 전 금액이 기준이에요.</figcaption>
 </figure>
 
@@ -262,7 +262,7 @@ localSources:
 ### 카드로 내면 드는 비용
 
 <figure class="shot">
-  <a href="/images/articles/vat-preliminary-payment-card-4.webp" class="shot__zoom"><img src="/images/articles/vat-preliminary-payment-card-4.webp" width="800" height="453" alt="부가세 예정고지 100만원을 낼 때 비용 비교. 신용카드로 기한 안에 내면 수수료 0.7%로 7,000원, 체크카드로 기한 안에 내면 수수료 0.4%로 4,000원, 기한을 넘기면 가산세 3%로 30,000원이에요. 150만원 미만이라 월 단위 가산세는 없어요. 카드 할부와 카드대금 이자는 비교에서 뺐어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/vat-preliminary-payment-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/vat-preliminary-payment-card-4.webp" width="800" height="453"><img src="/images/articles/vat-preliminary-payment-card-4-m.webp" width="600" height="580" alt="부가세 예정고지 100만원을 낼 때 비용 비교. 신용카드로 기한 안에 내면 수수료 0.7%로 7,000원, 체크카드로 기한 안에 내면 수수료 0.4%로 4,000원, 기한을 넘기면 가산세 3%로 30,000원이에요. 150만원 미만이라 월 단위 가산세는 없어요. 카드 할부와 카드대금 이자는 비교에서 뺐어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>100만원이면 카드 수수료는 7,000원, 기한을 넘긴 가산세는 30,000원이에요.</figcaption>
 </figure>
 

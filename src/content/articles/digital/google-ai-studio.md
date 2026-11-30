@@ -111,7 +111,7 @@ localSources:
 ## 구글 AI 스튜디오 사용법
 
 <figure class="shot">
-  <a href="/images/articles/google-ai-studio-card-1.webp" class="shot__zoom"><img src="/images/articles/google-ai-studio-card-1.webp" width="800" height="774" alt="구글 AI 스튜디오 시작하는 법. 1 aistudio.google.com에 구글 계정으로 로그인해요. 2 플레이그라운드에서 새 채팅이 열려요. 3 오른쪽 실행 설정에서 모델과 시스템 요청 사항을 정해요. 4 메시지를 쓰고 실행을 눌러요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/google-ai-studio-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/google-ai-studio-card-1.webp" width="800" height="774"><img src="/images/articles/google-ai-studio-card-1-m.webp" width="600" height="939" alt="구글 AI 스튜디오 시작하는 법. 1 aistudio.google.com에 구글 계정으로 로그인해요. 2 플레이그라운드에서 새 채팅이 열려요. 3 오른쪽 실행 설정에서 모델과 시스템 요청 사항을 정해요. 4 메시지를 쓰고 실행을 눌러요." loading="lazy" decoding="async"></picture></a>
   <figcaption>따로 결제하지 않으면 무료로 쓸 수 있어요.</figcaption>
 </figure>
 
@@ -125,7 +125,7 @@ localSources:
 ## 구글 AI 스튜디오 한국어 설정
 
 <figure class="shot">
-  <a href="/images/articles/google-ai-studio-card-2.webp" class="shot__zoom"><img src="/images/articles/google-ai-studio-card-2.webp" width="800" height="570" alt="구글 AI 스튜디오 한국어로 쓰는 법. 실행 설정의 시스템 요청 사항에 항상 한국어로 답하라고 적고, 질문도 한국어로 그대로 쓰고, 메뉴가 영어로 보이면 크롬 번역을 쓰고, 결과 언어가 섞이면 다시 요청하세요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/google-ai-studio-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/google-ai-studio-card-2.webp" width="800" height="570"><img src="/images/articles/google-ai-studio-card-2-m.webp" width="600" height="702" alt="구글 AI 스튜디오 한국어로 쓰는 법. 실행 설정의 시스템 요청 사항에 항상 한국어로 답하라고 적고, 질문도 한국어로 그대로 쓰고, 메뉴가 영어로 보이면 크롬 번역을 쓰고, 결과 언어가 섞이면 다시 요청하세요." loading="lazy" decoding="async"></picture></a>
   <figcaption>시스템 요청 사항은 대화 중에도 바꿀 수 있어요.</figcaption>
 </figure>
 
@@ -142,7 +142,7 @@ localSources:
 ## 구글 AI 스튜디오 무료 크레딧
 
 <figure class="shot">
-  <a href="/images/articles/google-ai-studio-card-4.webp" class="shot__zoom"><img src="/images/articles/google-ai-studio-card-4.webp" width="800" height="570" alt="구글 AI 스튜디오 무료 크레딧 확인할 것. 300달러 웰컴 크레딧은 구글 클라우드용이고, 2026년 3월 2일 이후 만든 계정은 제미나이 API와 AI 스튜디오 요금에 쓸 수 없어요. 만든 앱 2개까지는 카드 없이 무료로 배포할 수 있고, 영상 모델 비오는 유료예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/google-ai-studio-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/google-ai-studio-card-4.webp" width="800" height="570"><img src="/images/articles/google-ai-studio-card-4-m.webp" width="600" height="748" alt="구글 AI 스튜디오 무료 크레딧 확인할 것. 300달러 웰컴 크레딧은 구글 클라우드용이고, 2026년 3월 2일 이후 만든 계정은 제미나이 API와 AI 스튜디오 요금에 쓸 수 없어요. 만든 앱 2개까지는 카드 없이 무료로 배포할 수 있고, 영상 모델 비오는 유료예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>무료 크레딧 안내를 보면 쓸 수 있는 곳부터 확인하세요.</figcaption>
 </figure>
 
@@ -153,7 +153,7 @@ localSources:
 ## 구글 AI 스튜디오 요금제와 결제하는 방법
 
 <figure class="shot">
-  <a href="/images/articles/google-ai-studio-card-3.webp" class="shot__zoom"><img src="/images/articles/google-ai-studio-card-3.webp" width="800" height="528" alt="구글 AI 스튜디오 요금. 무료는 기본 할당량을 0원에 쓰고, 구글 AI 프로와 울트라를 구독하면 더 높은 할당량을 쓰고, 유료 API 키를 연결하면 쓴 만큼 결제하며 최소 5달러를 선결제해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/google-ai-studio-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/google-ai-studio-card-3.webp" width="800" height="528"><img src="/images/articles/google-ai-studio-card-3-m.webp" width="600" height="895" alt="구글 AI 스튜디오 요금. 무료는 기본 할당량을 0원에 쓰고, 구글 AI 프로와 울트라를 구독하면 더 높은 할당량을 쓰고, 유료 API 키를 연결하면 쓴 만큼 결제하며 최소 5달러를 선결제해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>유료 API 키를 연결하지 않으면 요금이 나가지 않아요.</figcaption>
 </figure>
 

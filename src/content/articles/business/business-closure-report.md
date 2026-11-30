@@ -149,7 +149,7 @@ localSources:
 ## 개인사업자 폐업신고 방법
 
 <figure class="shot">
-  <a href="/images/articles/business-closure-report-card-1.webp" class="shot__zoom"><img src="/images/articles/business-closure-report-card-1.webp" width="800" height="455" alt="개인사업자 폐업신고 방법 세 가지. 홈택스나 손택스에 인증서로 로그인해 온라인으로 신고한다. 관할이 아니어도 가까운 세무서 민원봉사실에 방문해 신고한다. 부가세 확정신고서에 폐업 연월일과 사유를 적고 사업자등록증을 첨부하면 폐업신고서를 낸 것으로 본다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/business-closure-report-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-closure-report-card-1.webp" width="800" height="455"><img src="/images/articles/business-closure-report-card-1-m.webp" width="600" height="730" alt="개인사업자 폐업신고 방법 세 가지. 홈택스나 손택스에 인증서로 로그인해 온라인으로 신고한다. 관할이 아니어도 가까운 세무서 민원봉사실에 방문해 신고한다. 부가세 확정신고서에 폐업 연월일과 사유를 적고 사업자등록증을 첨부하면 폐업신고서를 낸 것으로 본다." loading="lazy" decoding="async"></picture></a>
   <figcaption>편한 방법 하나만 고르면 돼요.</figcaption>
 </figure>
 
@@ -188,7 +188,7 @@ localSources:
 ## 사업자 폐업신고 서류
 
 <figure class="shot">
-  <a href="/images/articles/business-closure-report-card-2.webp" class="shot__zoom"><img src="/images/articles/business-closure-report-card-2.webp" width="800" height="570" alt="사업자 폐업신고 서류 체크리스트. 휴업(폐업)신고서는 항상 필요하고 홈택스는 화면 입력으로 대신한다. 세무서에 낼 때는 사업자등록증을 첨부한다. 대리인이 방문 신고할 때는 위임장과 대리인 신분증이 필요하다. 인허가 업종이 일반 폐업신고서를 세무서에만 낼 때는 시·군·구 폐업신고 확인 서류가 필요하다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/business-closure-report-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-closure-report-card-2.webp" width="800" height="570"><img src="/images/articles/business-closure-report-card-2-m.webp" width="600" height="794" alt="사업자 폐업신고 서류 체크리스트. 휴업(폐업)신고서는 항상 필요하고 홈택스는 화면 입력으로 대신한다. 세무서에 낼 때는 사업자등록증을 첨부한다. 대리인이 방문 신고할 때는 위임장과 대리인 신분증이 필요하다. 인허가 업종이 일반 폐업신고서를 세무서에만 낼 때는 시·군·구 폐업신고 확인 서류가 필요하다." loading="lazy" decoding="async"></picture></a>
   <figcaption>내 경우에 해당하는 것만 챙기면 돼요.</figcaption>
 </figure>
 
@@ -224,7 +224,7 @@ localSources:
 ## 폐업한 뒤 남는 세금 신고
 
 <figure class="shot">
-  <a href="/images/articles/business-closure-report-card-3.webp" class="shot__zoom"><img src="/images/articles/business-closure-report-card-3.webp" width="800" height="362" alt="폐업한 뒤 남는 세금 신고 순서. 1 실제로 폐업하면 지체 없이 폐업신고를 한다. 2 폐업일이 속한 달의 다음 달 25일까지 부가세 확정신고를 한다. 3 폐업한 해의 사업소득은 다음 해 5월 1일부터 31일까지 종합소득세로 신고한다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/business-closure-report-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-closure-report-card-3.webp" width="800" height="362"><img src="/images/articles/business-closure-report-card-3-m.webp" width="600" height="746" alt="폐업한 뒤 남는 세금 신고 순서. 1 실제로 폐업하면 지체 없이 폐업신고를 한다. 2 폐업일이 속한 달의 다음 달 25일까지 부가세 확정신고를 한다. 3 폐업한 해의 사업소득은 다음 해 5월 1일부터 31일까지 종합소득세로 신고한다." loading="lazy" decoding="async"></picture></a>
   <figcaption>10월 중에 폐업했다면 부가세 기한은 11월 25일이에요.</figcaption>
 </figure>
 
@@ -241,7 +241,7 @@ localSources:
 ## 폐업신고 지원금
 
 <figure class="shot">
-  <a href="/images/articles/business-closure-report-card-4.webp" class="shot__zoom"><img src="/images/articles/business-closure-report-card-4.webp" width="800" height="419" alt="폐업신고 지원금 점포철거비 핵심 숫자. 전용면적 3.3제곱미터당 20만원 이내, 점포철거와 원상복구 비용 600만원 한도이고 부가세는 제외한다. 이미 폐업했다면 2023년 1월 1일 이후 폐업한 경우만 컨설팅, 점포철거비, 법률자문을 받을 수 있다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/business-closure-report-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-closure-report-card-4.webp" width="800" height="419"><img src="/images/articles/business-closure-report-card-4-m.webp" width="600" height="754" alt="폐업신고 지원금 점포철거비 핵심 숫자. 전용면적 3.3제곱미터당 20만원 이내, 점포철거와 원상복구 비용 600만원 한도이고 부가세는 제외한다. 이미 폐업했다면 2023년 1월 1일 이후 폐업한 경우만 컨설팅, 점포철거비, 법률자문을 받을 수 있다." loading="lazy" decoding="async"></picture></a>
   <figcaption>폐업일에 따라 한도가 다를 수 있어요.</figcaption>
 </figure>
 

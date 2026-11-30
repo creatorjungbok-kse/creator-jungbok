@@ -203,7 +203,7 @@ localSources:
 ## 현금영수증 의무발행업종 기준
 
 <figure class="shot">
-  <a href="/images/articles/cash-receipt-card-1.webp" class="shot__zoom"><img src="/images/articles/cash-receipt-card-1.webp" width="800" height="419" alt="현금영수증 의무발행 핵심 숫자. 의무발행업종은 건당 부가가치세 포함 10만원 이상이면 발급 의무가 있고, 발급하지 않으면 미발급 금액의 20%가 가산세예요. 손님 번호를 모르거나 손님이 원하지 않으면 현금을 받은 날부터 5일 안에 국세청 지정 번호 010-000-1234로 자진발급해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/cash-receipt-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/cash-receipt-card-1.webp" width="800" height="419"><img src="/images/articles/cash-receipt-card-1-m.webp" width="600" height="693" alt="현금영수증 의무발행 핵심 숫자. 의무발행업종은 건당 부가가치세 포함 10만원 이상이면 발급 의무가 있고, 발급하지 않으면 미발급 금액의 20%가 가산세예요. 손님 번호를 모르거나 손님이 원하지 않으면 현금을 받은 날부터 5일 안에 국세청 지정 번호 010-000-1234로 자진발급해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>의무발행업종의 10만원 이상 현금 거래는 손님이 요청하지 않아도 발급해야 해요.</figcaption>
 </figure>
 
@@ -337,7 +337,7 @@ localSources:
 ### 사업용 신용카드 등록부터 신고까지
 
 <figure class="shot">
-  <a href="/images/articles/cash-receipt-card-2.webp" class="shot__zoom"><img src="/images/articles/cash-receipt-card-2.webp" width="800" height="774" alt="개인사업자 본인 명의 신용카드를 사업용 신용카드로 쓰는 4단계. 1단계 홈택스·손택스에서 최대 50개까지 등록, 2단계 등록한 다음 달 중순경부터 월별 사용내역 조회, 3단계 부가세 신고 전 매입세액 공제 확인/변경에서 공제 여부 확인, 4단계 공제대상 합계금액만 신고서에 기재." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/cash-receipt-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/cash-receipt-card-2.webp" width="800" height="774"><img src="/images/articles/cash-receipt-card-2-m.webp" width="600" height="1107" alt="개인사업자 본인 명의 신용카드를 사업용 신용카드로 쓰는 4단계. 1단계 홈택스·손택스에서 최대 50개까지 등록, 2단계 등록한 다음 달 중순경부터 월별 사용내역 조회, 3단계 부가세 신고 전 매입세액 공제 확인/변경에서 공제 여부 확인, 4단계 공제대상 합계금액만 신고서에 기재." loading="lazy" decoding="async"></picture></a>
   <figcaption>등록해 두면 다음 달 중순경부터 사용내역이 보여요.</figcaption>
 </figure>
 
@@ -410,7 +410,7 @@ localSources:
 ### 2026 하반기 카드 우대수수료율 구간별
 
 <figure class="shot">
-  <a href="/images/articles/cash-receipt-card-3.webp" class="shot__zoom"><img src="/images/articles/cash-receipt-card-3.webp" width="800" height="509" alt="2026년 하반기 신용카드 우대수수료율. 2026년 8월 14일부터 연매출 3억원 이하 영세가맹점은 0.40%, 3억원 초과 5억원 이하는 1.00%, 5억원 초과 10억원 이하는 1.15%, 10억원 초과 30억원 이하는 1.45%예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/cash-receipt-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/cash-receipt-card-3.webp" width="800" height="509"><img src="/images/articles/cash-receipt-card-3-m.webp" width="600" height="796" alt="2026년 하반기 신용카드 우대수수료율. 2026년 8월 14일부터 연매출 3억원 이하 영세가맹점은 0.40%, 3억원 초과 5억원 이하는 1.00%, 5억원 초과 10억원 이하는 1.15%, 10억원 초과 30억원 이하는 1.45%예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>연매출 3억원 이하 영세가맹점은 신용카드 0.40%예요.</figcaption>
 </figure>
 
@@ -440,7 +440,7 @@ localSources:
 새로 문을 연 카드가맹점은 카드사가 국세청 과세자료 등으로 매출을 확인하기 전까지 **일반가맹점 수수료율**을 내요. 그 뒤 반기 선정에서 영세·중소가맹점으로 확인되면 우대수수료율을 소급 적용해 차액을 돌려줘요.
 
 <figure class="shot">
-  <a href="/images/articles/cash-receipt-card-4.webp" class="shot__zoom"><img src="/images/articles/cash-receipt-card-4.webp" width="800" height="391" alt="신규 가맹점 카드수수료 환급 계산 예시. 1월 1일 개업해 약 7개월간 신용카드 매출이 1.4억원이고 일반 수수료율 2.2%를 적용받았다면, 1.4억원에 2.2%에서 0.4%를 뺀 차이를 곱해 252만원을 돌려받아요. 매출이 모두 신용카드라고 가정한 금융위원회 예시예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/cash-receipt-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/cash-receipt-card-4.webp" width="800" height="391"><img src="/images/articles/cash-receipt-card-4-m.webp" width="600" height="816" alt="신규 가맹점 카드수수료 환급 계산 예시. 1월 1일 개업해 약 7개월간 신용카드 매출이 1.4억원이고 일반 수수료율 2.2%를 적용받았다면, 1.4억원에 2.2%에서 0.4%를 뺀 차이를 곱해 252만원을 돌려받아요. 매출이 모두 신용카드라고 가정한 금융위원회 예시예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>환급액은 카드매출액에 일반 수수료율과 우대수수료율의 차이를 곱해요.</figcaption>
 </figure>
 

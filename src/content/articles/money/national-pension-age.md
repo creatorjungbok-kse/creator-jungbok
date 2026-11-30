@@ -114,7 +114,7 @@ localSources:
 ## 국민연금 수령나이 출생연도별 표
 
 <figure class="shot">
-  <a href="/images/articles/national-pension-age-card-1.webp" class="shot__zoom"><img src="/images/articles/national-pension-age-card-1.webp" width="800" height="419" alt="1969년 이후 출생자 기준 국민연금 수령나이. 조기 수령은 60세부터이고 1년에 6%씩 줄어요. 정상 수령은 65세부터이고 가입기간 10년 이상이어야 해요. 연기 수령은 최대 70세까지이고 1년에 7.2%씩 더해져요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-pension-age-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-pension-age-card-1.webp" width="800" height="419"><img src="/images/articles/national-pension-age-card-1-m.webp" width="600" height="693" alt="1969년 이후 출생자 기준 국민연금 수령나이. 조기 수령은 60세부터이고 1년에 6%씩 줄어요. 정상 수령은 65세부터이고 가입기간 10년 이상이어야 해요. 연기 수령은 최대 70세까지이고 1년에 7.2%씩 더해져요." loading="lazy" decoding="async"></picture></a>
   <figcaption>1969년 이후 출생자는 60세, 65세, 70세 중에서 받기 시작하는 시점을 골라요.</figcaption>
 </figure>
 
@@ -138,7 +138,7 @@ localSources:
 ## 국민연금 수령나이 되면 들어오는 날
 
 <figure class="shot">
-  <a href="/images/articles/national-pension-age-card-2.webp" class="shot__zoom"><img src="/images/articles/national-pension-age-card-2.webp" width="800" height="362" alt="국민연금이 들어오는 순서. 1단계 출생연도별 수령 나이가 되는 생일, 2단계 저절로 들어오지 않으니 국민연금공단에 청구, 3단계 생일 다음 달부터 지급되고 1일생은 공단에서 확인, 4단계 매월 25일 입금되고 토요일이나 공휴일이면 그 전날이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-pension-age-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-pension-age-card-2.webp" width="800" height="362"><img src="/images/articles/national-pension-age-card-2-m.webp" width="600" height="878" alt="국민연금이 들어오는 순서. 1단계 출생연도별 수령 나이가 되는 생일, 2단계 저절로 들어오지 않으니 국민연금공단에 청구, 3단계 생일 다음 달부터 지급되고 1일생은 공단에서 확인, 4단계 매월 25일 입금되고 토요일이나 공휴일이면 그 전날이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>수령 나이가 되면 직접 청구하고, 보통 생일 다음 달부터 매월 25일에 받아요.</figcaption>
 </figure>
 
@@ -153,7 +153,7 @@ localSources:
 ## 국민연금 수령나이보다 일찍 받는 조기노령연금
 
 <figure class="shot">
-  <a href="/images/articles/national-pension-age-card-3.webp" class="shot__zoom"><img src="/images/articles/national-pension-age-card-3.webp" width="800" height="565" alt="조기노령연금 받는 비율. 기본연금액 기준으로 1년 일찍 받으면 94%, 2년 88%, 3년 82%, 4년 76%, 5년 일찍 받으면 70%예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-pension-age-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-pension-age-card-3.webp" width="800" height="565"><img src="/images/articles/national-pension-age-card-3-m.webp" width="600" height="816" alt="조기노령연금 받는 비율. 기본연금액 기준으로 1년 일찍 받으면 94%, 2년 88%, 3년 82%, 4년 76%, 5년 일찍 받으면 70%예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>줄어든 비율은 평생 그대로 적용돼요.</figcaption>
 </figure>
 
@@ -188,7 +188,7 @@ localSources:
 ## 국민연금 수령나이에 일할 때와 가입기간이 모자랄 때
 
 <figure class="shot">
-  <a href="/images/articles/national-pension-age-card-4.webp" class="shot__zoom"><img src="/images/articles/national-pension-age-card-4.webp" width="800" height="455" alt="2026년 기준 일하면서 국민연금을 받을 때 수령 시작 후 5년 동안의 감액 기준. 월평균 소득금액이 5,193,511원(A값 3,193,511원 더하기 200만원) 이상일 때만 줄고, 근로소득만 있다면 12개월 근무 기준 월급 약 632만원 이상부터 해당하며, 줄어드는 금액은 연금의 절반을 넘지 않아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/national-pension-age-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/national-pension-age-card-4.webp" width="800" height="455"><img src="/images/articles/national-pension-age-card-4-m.webp" width="600" height="693" alt="2026년 기준 일하면서 국민연금을 받을 때 수령 시작 후 5년 동안의 감액 기준. 월평균 소득금액이 5,193,511원(A값 3,193,511원 더하기 200만원) 이상일 때만 줄고, 근로소득만 있다면 12개월 근무 기준 월급 약 632만원 이상부터 해당하며, 줄어드는 금액은 연금의 절반을 넘지 않아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>세전 월급이 아니라 소득금액으로 따져요.</figcaption>
 </figure>
 

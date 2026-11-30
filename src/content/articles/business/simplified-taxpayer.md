@@ -227,7 +227,7 @@ localSources:
 ## 간이과세자 기준과 받을 수 없는 경우
 
 <figure class="shot">
-  <a href="/images/articles/simplified-taxpayer-card-1.webp" class="shot__zoom"><img src="/images/articles/simplified-taxpayer-card-1.webp" width="800" height="774" alt="간이과세자 기준 확인 순서. 1 개인사업자인지 본다, 법인은 간이과세를 받을 수 없다. 2 직전 연도 공급대가가 1억400만원 미만인지 본다, 부동산임대업과 과세유흥장소는 4,800만원 미만. 3 간이과세 배제 업종이 아닌지 본다, 주로 최종소비자를 상대하는 사업은 예외가 있다. 4 일반과세 사업장, 일반과세자 사업 인수, 복식부기의무 같은 다른 배제 사유가 없는지 본다. 하나라도 아니면 원칙적으로 일반과세자다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/simplified-taxpayer-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/simplified-taxpayer-card-1.webp" width="800" height="774"><img src="/images/articles/simplified-taxpayer-card-1-m.webp" width="600" height="1041" alt="간이과세자 기준 확인 순서. 1 개인사업자인지 본다, 법인은 간이과세를 받을 수 없다. 2 직전 연도 공급대가가 1억400만원 미만인지 본다, 부동산임대업과 과세유흥장소는 4,800만원 미만. 3 간이과세 배제 업종이 아닌지 본다, 주로 최종소비자를 상대하는 사업은 예외가 있다. 4 일반과세 사업장, 일반과세자 사업 인수, 복식부기의무 같은 다른 배제 사유가 없는지 본다. 하나라도 아니면 원칙적으로 일반과세자다." loading="lazy" decoding="async"></picture></a>
   <figcaption>네 가지를 모두 통과해야 간이과세를 받아요. 최종 판단은 세무서 안내를 따라요.</figcaption>
 </figure>
 
@@ -260,7 +260,7 @@ localSources:
 ## 간이과세자 일반과세자 차이
 
 <figure class="shot">
-  <a href="/images/articles/simplified-taxpayer-card-3.webp" class="shot__zoom"><img src="/images/articles/simplified-taxpayer-card-3.webp" width="800" height="566" alt="간이과세자와 일반과세자 차이. 일반과세자는 과세기간 6개월, 매출세액 10%에서 매입세액을 빼고, 사업용 매입세액을 공제받으며, 공제가 더 크면 환급받고, 원칙적으로 세금계산서를 발급한다. 간이과세자는 과세기간 1년, 공급대가에 업종별 부가가치율과 10%를 곱하고, 세금계산서 등을 받은 매입액의 0.5%만 공제받으며, 환급이 없고, 해당 과세기간 공급대가가 4,800만원 미만이면 납부가 면제된다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/simplified-taxpayer-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/simplified-taxpayer-card-3.webp" width="800" height="566"><img src="/images/articles/simplified-taxpayer-card-3-m.webp" width="600" height="1133" alt="간이과세자와 일반과세자 차이. 일반과세자는 과세기간 6개월, 매출세액 10%에서 매입세액을 빼고, 사업용 매입세액을 공제받으며, 공제가 더 크면 환급받고, 원칙적으로 세금계산서를 발급한다. 간이과세자는 과세기간 1년, 공급대가에 업종별 부가가치율과 10%를 곱하고, 세금계산서 등을 받은 매입액의 0.5%만 공제받으며, 환급이 없고, 해당 과세기간 공급대가가 4,800만원 미만이면 납부가 면제된다." loading="lazy" decoding="async"></picture></a>
   <figcaption>가장 큰 차이는 환급과 세금계산서예요.</figcaption>
 </figure>
 
@@ -283,7 +283,7 @@ localSources:
 ### 간이과세자 일반과세자 세금 차이
 
 <figure class="shot">
-  <a href="/images/articles/simplified-taxpayer-card-2.webp" class="shot__zoom"><img src="/images/articles/simplified-taxpayer-card-2.webp" width="800" height="565" alt="매출 대비 매입 비율이 이 수치를 넘으면 일반과세자의 부가세가 더 적어진다. 부가가치율 15%는 약 88.4%, 20%는 약 82.5%, 25%는 약 76.7%, 30%는 약 70.9%, 40%는 약 59.3%. 매출과 매입이 모두 과세 거래이고 적격 증빙을 갖췄다고 가정한 단순 계산이다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/simplified-taxpayer-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/simplified-taxpayer-card-2.webp" width="800" height="565"><img src="/images/articles/simplified-taxpayer-card-2-m.webp" width="600" height="915" alt="매출 대비 매입 비율이 이 수치를 넘으면 일반과세자의 부가세가 더 적어진다. 부가가치율 15%는 약 88.4%, 20%는 약 82.5%, 25%는 약 76.7%, 30%는 약 70.9%, 40%는 약 59.3%. 매출과 매입이 모두 과세 거래이고 적격 증빙을 갖췄다고 가정한 단순 계산이다." loading="lazy" decoding="async"></picture></a>
   <figcaption>납부면제, 카드 발행세액공제, 면세 매입, 소득세는 넣지 않은 단순 계산이에요.</figcaption>
 </figure>
 
@@ -361,7 +361,7 @@ IT 외주는 정보통신업이고 다른 배제 사유가 없다고 가정한 �
 ## 간이과세자 일반과세자 전환 기준
 
 <figure class="shot">
-  <a href="/images/articles/simplified-taxpayer-card-4.webp" class="shot__zoom"><img src="/images/articles/simplified-taxpayer-card-4.webp" width="800" height="419" alt="간이과세자 일반과세자 전환 기준. 유형 변경은 1월부터 12월 매출로 판단해 다음 해 7월 1일부터 적용된다. 간이과세포기신고는 적용받으려는 달의 전달 마지막 날까지 한다. 포기하면 원칙적으로 3년 동안 다시 간이과세를 받을 수 없다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/simplified-taxpayer-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/simplified-taxpayer-card-4.webp" width="800" height="419"><img src="/images/articles/simplified-taxpayer-card-4-m.webp" width="600" height="754" alt="간이과세자 일반과세자 전환 기준. 유형 변경은 1월부터 12월 매출로 판단해 다음 해 7월 1일부터 적용된다. 간이과세포기신고는 적용받으려는 달의 전달 마지막 날까지 한다. 포기하면 원칙적으로 3년 동안 다시 간이과세를 받을 수 없다." loading="lazy" decoding="async"></picture></a>
   <figcaption>스스로 바꾸려면 간이과세포기신고를 하고, 3년 제한을 함께 따져 봐요.</figcaption>
 </figure>
 

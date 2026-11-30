@@ -166,7 +166,7 @@ localSources:
 ### 이자에서 떼는 세금 15.4%
 
 <figure class="shot">
-  <a href="/images/articles/savings-interest-calculator-card-1.webp" class="shot__zoom"><img src="/images/articles/savings-interest-calculator-card-1.webp" width="800" height="391" alt="예금 1,000만원을 연 3%로 1년 맡긴 경우 세금 계산. 세전 이자 300,000원에서 이자소득세 14%인 42,000원과 지방소득세 1.4%인 4,200원, 합계 46,200원을 떼면 세후 이자는 253,800원이고 만기 수령액은 10,253,800원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/savings-interest-calculator-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/savings-interest-calculator-card-1.webp" width="800" height="391"><img src="/images/articles/savings-interest-calculator-card-1-m.webp" width="600" height="816" alt="예금 1,000만원을 연 3%로 1년 맡긴 경우 세금 계산. 세전 이자 300,000원에서 이자소득세 14%인 42,000원과 지방소득세 1.4%인 4,200원, 합계 46,200원을 떼면 세후 이자는 253,800원이고 만기 수령액은 10,253,800원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>1,000만원을 연 3%로 1년 맡기면 손에 쥐는 이자는 253,800원이에요.</figcaption>
 </figure>
 
@@ -179,7 +179,7 @@ localSources:
 ## 적금 이자가 생각보다 적은 이유
 
 <figure class="shot">
-  <a href="/images/articles/savings-interest-calculator-card-2.webp" class="shot__zoom"><img src="/images/articles/savings-interest-calculator-card-2.webp" width="800" height="496" alt="연 3.5% 1년 단리로 원금 합계 600만원을 넣은 경우 비교. 적금 월 50만원은 첫 달 돈은 12개월, 마지막 달 돈은 1개월만 맡겨져 세전 이자 113,750원, 세후 이자 96,240원이에요. 예금 600만원은 처음부터 12개월 내내 맡겨져 세전 이자 210,000원, 세후 이자 177,660원이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/savings-interest-calculator-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/savings-interest-calculator-card-2.webp" width="800" height="496"><img src="/images/articles/savings-interest-calculator-card-2-m.webp" width="600" height="1007" alt="연 3.5% 1년 단리로 원금 합계 600만원을 넣은 경우 비교. 적금 월 50만원은 첫 달 돈은 12개월, 마지막 달 돈은 1개월만 맡겨져 세전 이자 113,750원, 세후 이자 96,240원이에요. 예금 600만원은 처음부터 12개월 내내 맡겨져 세전 이자 210,000원, 세후 이자 177,660원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>원금 합계가 같아도 적금 이자는 예금의 절반쯤이에요.</figcaption>
 </figure>
 
@@ -192,7 +192,7 @@ localSources:
 ### 적금 이자 계산 방법
 
 <figure class="shot">
-  <a href="/images/articles/savings-interest-calculator-card-3.webp" class="shot__zoom"><img src="/images/articles/savings-interest-calculator-card-3.webp" width="800" height="774" alt="단리 적금 이자 계산 4단계, 월 50만원 연 3.5% 12개월 예시. 1단계 월 납입액 × 연 이율 ÷ 12는 500,000 × 0.035 ÷ 12 = 1,458.33원, 2단계 n(n+1)/2는 12 × 13 ÷ 2 = 78, 3단계 세전 이자는 1,458.33 × 78 = 113,750원, 4단계 세금 15.4%를 떼면 세후 이자 96,240원." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/savings-interest-calculator-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/savings-interest-calculator-card-3.webp" width="800" height="774"><img src="/images/articles/savings-interest-calculator-card-3-m.webp" width="600" height="969" alt="단리 적금 이자 계산 4단계, 월 50만원 연 3.5% 12개월 예시. 1단계 월 납입액 × 연 이율 ÷ 12는 500,000 × 0.035 ÷ 12 = 1,458.33원, 2단계 n(n+1)/2는 12 × 13 ÷ 2 = 78, 3단계 세전 이자는 1,458.33 × 78 = 113,750원, 4단계 세금 15.4%를 떼면 세후 이자 96,240원." loading="lazy" decoding="async"></picture></a>
   <figcaption>12개월이면 월 납입액에 연 이율을 곱한 값의 6.5배가 세전 이자예요.</figcaption>
 </figure>
 
@@ -255,7 +255,7 @@ localSources:
 ### 조합 예탁금
 
 <figure class="shot">
-  <a href="/images/articles/savings-interest-calculator-card-4.webp" class="shot__zoom"><img src="/images/articles/savings-interest-calculator-card-4.webp" width="800" height="528" alt="조합 예탁금 이자 세금. 2025년 12월 31일까지 가입하면 이자소득세 0%, 농어촌특별세 1.4%로 합계 1.4%예요. 2026년부터 2028년 사이에 가입한 특례 대상도 1.4%예요. 특례 대상이 아니면 2026년 가입은 이자소득세 5%와 농어촌특별세 0.9%로 5.9%, 2027년 이후 가입은 이자소득세 9%와 농어촌특별세 0.5%로 9.5%예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/savings-interest-calculator-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/savings-interest-calculator-card-4.webp" width="800" height="528"><img src="/images/articles/savings-interest-calculator-card-4-m.webp" width="600" height="849" alt="조합 예탁금 이자 세금. 2025년 12월 31일까지 가입하면 이자소득세 0%, 농어촌특별세 1.4%로 합계 1.4%예요. 2026년부터 2028년 사이에 가입한 특례 대상도 1.4%예요. 특례 대상이 아니면 2026년 가입은 이자소득세 5%와 농어촌특별세 0.9%로 5.9%, 2027년 이후 가입은 이자소득세 9%와 농어촌특별세 0.5%로 9.5%예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>특례 대상도 2029년 가입분은 5.9%, 2030년 이후 가입분은 9.5%가 돼요.</figcaption>
 </figure>
 

@@ -111,7 +111,7 @@ AI 이미지 하면 미드저니가 빠지지 않죠. 그런데 무료 체험이
 ## 미드저니 가격 요금제 비교
 
 <figure class="shot">
-  <a href="/images/articles/midjourney-card-1.webp" class="shot__zoom"><img src="/images/articles/midjourney-card-1.webp" width="800" height="528" alt="미드저니 요금제 가격. 베이직은 이미지 약 200번에 월 10달러, 스탠다드는 패스트 15시간에 월 30달러, 프로는 패스트 30시간에 월 60달러, 메가는 패스트 60시간에 월 120달러예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/midjourney-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/midjourney-card-1.webp" width="800" height="528"><img src="/images/articles/midjourney-card-1-m.webp" width="600" height="886" alt="미드저니 요금제 가격. 베이직은 이미지 약 200번에 월 10달러, 스탠다드는 패스트 15시간에 월 30달러, 프로는 패스트 30시간에 월 60달러, 메가는 패스트 60시간에 월 120달러예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>연간 결제하면 20% 할인돼요.</figcaption>
 </figure>
 
@@ -127,7 +127,7 @@ AI 이미지 하면 미드저니가 빠지지 않죠. 그런데 무료 체험이
 ## 미드저니 한도 다 쓴 뒤 릴렉스 모드로 쓰는 법
 
 <figure class="shot">
-  <a href="/images/articles/midjourney-card-2.webp" class="shot__zoom"><img src="/images/articles/midjourney-card-2.webp" width="800" height="496" alt="패스트와 릴렉스 차이. 패스트는 한 달 한도 안에서 바로 만들어지고 다 쓰면 다음 달까지 기다려야 하며 남은 시간은 이월되지 않아요. 릴렉스는 스탠다드부터 무제한으로 만들 수 있지만 0분에서 10분 기다려야 하고 영상은 프로부터 SD 화질만 돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/midjourney-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/midjourney-card-2.webp" width="800" height="496"><img src="/images/articles/midjourney-card-2-m.webp" width="600" height="946" alt="패스트와 릴렉스 차이. 패스트는 한 달 한도 안에서 바로 만들어지고 다 쓰면 다음 달까지 기다려야 하며 남은 시간은 이월되지 않아요. 릴렉스는 스탠다드부터 무제한으로 만들 수 있지만 0분에서 10분 기다려야 하고 영상은 프로부터 SD 화질만 돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>베이직은 릴렉스 모드가 없어요.</figcaption>
 </figure>
 
@@ -144,7 +144,7 @@ AI 이미지 하면 미드저니가 빠지지 않죠. 그런데 무료 체험이
 ## 미드저니 이미지로 영상 만드는 법
 
 <figure class="shot">
-  <a href="/images/articles/midjourney-card-3.webp" class="shot__zoom"><img src="/images/articles/midjourney-card-3.webp" width="800" height="774" alt="미드저니 이미지로 영상 만들기. 1 프롬프트로 이미지를 만들어요. 2 Animate를 눌러 자동이나 수동을 골라요. 3 5초 영상 4개가 한 번에 만들어져요. 4 Extend로 4초씩 최대 4번 늘려요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/midjourney-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/midjourney-card-3.webp" width="800" height="774"><img src="/images/articles/midjourney-card-3-m.webp" width="600" height="939" alt="미드저니 이미지로 영상 만들기. 1 프롬프트로 이미지를 만들어요. 2 Animate를 눌러 자동이나 수동을 골라요. 3 5초 영상 4개가 한 번에 만들어져요. 4 Extend로 4초씩 최대 4번 늘려요." loading="lazy" decoding="async"></picture></a>
   <figcaption>영상 1번은 이미지보다 약 8배 크레딧이 들어요.</figcaption>
 </figure>
 

@@ -130,7 +130,7 @@ localSources:
 ## 중소기업확인서 발급처와 소요시간
 
 <figure class="shot">
-  <a href="/images/articles/sme-confirmation-card-1.webp" class="shot__zoom"><img src="/images/articles/sme-confirmation-card-1.webp" width="800" height="419" alt="중소기업확인서 발급 한눈에. 중소기업현황정보시스템에서 온라인으로 신청하고 수수료는 없다. 발급 소요시간은 토요일과 공휴일을 빼고 3일이다. 유효기간은 1년이고 12월 결산 기업은 4월 1일부터 다음 해 3월 31일까지다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/sme-confirmation-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/sme-confirmation-card-1.webp" width="800" height="419"><img src="/images/articles/sme-confirmation-card-1-m.webp" width="600" height="754" alt="중소기업확인서 발급 한눈에. 중소기업현황정보시스템에서 온라인으로 신청하고 수수료는 없다. 발급 소요시간은 토요일과 공휴일을 빼고 3일이다. 유효기간은 1년이고 12월 결산 기업은 4월 1일부터 다음 해 3월 31일까지다." loading="lazy" decoding="async"></picture></a>
   <figcaption>소상공인확인서도 같은 절차로 신청해요.</figcaption>
 </figure>
 
@@ -150,7 +150,7 @@ localSources:
 시스템 첫 화면 가운데에 발급 순서가 STEP 01부터 STEP 05까지 버튼으로 나와 있어요. 왼쪽부터 차례로 누르면 끝이에요.
 
 <figure class="shot">
-  <a href="/images/articles/sme-confirmation-card-2.webp" class="shot__zoom"><img src="/images/articles/sme-confirmation-card-2.webp" width="800" height="913" alt="중소기업확인서 발급방법 5단계. STEP 01 온라인 자료제출에서 내 유형에 맞는 신고 자료를 전송한다. 유형 1은 생략하고 회원가입 없이 국세청에 등록된 인증서로 한다. STEP 02 제출자료 조회에서 보낸 자료가 조회되는지 확인한다. STEP 03 신청서 작성에서 기업 정보와 용도를 넣고 제출한다. STEP 04 진행상황 확인에서 자료 보완 요청이나 현장 확인이 있는지 본다. STEP 05 확인서 출력/수정에서 발급된 확인서를 출력한다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/sme-confirmation-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/sme-confirmation-card-2.webp" width="800" height="913"><img src="/images/articles/sme-confirmation-card-2-m.webp" width="600" height="1146" alt="중소기업확인서 발급방법 5단계. STEP 01 온라인 자료제출에서 내 유형에 맞는 신고 자료를 전송한다. 유형 1은 생략하고 회원가입 없이 국세청에 등록된 인증서로 한다. STEP 02 제출자료 조회에서 보낸 자료가 조회되는지 확인한다. STEP 03 신청서 작성에서 기업 정보와 용도를 넣고 제출한다. STEP 04 진행상황 확인에서 자료 보완 요청이나 현장 확인이 있는지 본다. STEP 05 확인서 출력/수정에서 발급된 확인서를 출력한다." loading="lazy" decoding="async"></picture></a>
   <figcaption>자료가 다 들어온 걸 확인한 뒤에 신청서를 내요.</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ STEP 01을 누르면 온라인 자료제출 화면이 나와요. 법인기업과
 ## 중소기업확인서 유효기간과 갱신하는 법
 
 <figure class="shot">
-  <a href="/images/articles/sme-confirmation-card-3.webp" class="shot__zoom"><img src="/images/articles/sme-confirmation-card-3.webp" width="800" height="362" alt="12월 결산 기업의 중소기업확인서 유효기간. 1 직전 사업연도 말일은 12월 31일이다. 2 그날에서 3개월이 지난 4월 1일부터 유효기간이 시작되고 신규·갱신 신청도 이때부터 한다. 3 유효기간은 다음 해 3월 31일에 끝난다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/sme-confirmation-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/sme-confirmation-card-3.webp" width="800" height="362"><img src="/images/articles/sme-confirmation-card-3-m.webp" width="600" height="709" alt="12월 결산 기업의 중소기업확인서 유효기간. 1 직전 사업연도 말일은 12월 31일이다. 2 그날에서 3개월이 지난 4월 1일부터 유효기간이 시작되고 신규·갱신 신청도 이때부터 한다. 3 유효기간은 다음 해 3월 31일에 끝난다." loading="lazy" decoding="async"></picture></a>
   <figcaption>2026년 확인서는 2027년 3월 31일까지 유효해요.</figcaption>
 </figure>
 
@@ -288,7 +288,7 @@ STEP 01을 누르면 온라인 자료제출 화면이 나와요. 법인기업과
 한 달 소정근로시간이 **60시간 이상**인 단시간근로자는 1명을 0.5명으로 세요. 인원은 원칙적으로 직전 사업연도 매월 말일 인원을 합해 12로 나눈 평균이에요. 창업한 지 12개월이 안 됐다면 창업한 달부터 계산하는 식으로 기간이 달라져요.
 
 <figure class="shot">
-  <a href="/images/articles/sme-confirmation-card-4.webp" class="shot__zoom"><img src="/images/articles/sme-confirmation-card-4.webp" width="800" height="391" alt="소상공인 상시근로자 계산 예시. 음식점이 매월 정규직 3명과 한 달 60시간 이상 일하는 단시간근로자 2명을 유지했다고 가정하면 3명에 0.5명 곱하기 2명을 더해 상시근로자는 4명이다. 음식점은 그 밖의 업종이라 5명 미만 기준을 충족한다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/sme-confirmation-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/sme-confirmation-card-4.webp" width="800" height="391"><img src="/images/articles/sme-confirmation-card-4-m.webp" width="600" height="816" alt="소상공인 상시근로자 계산 예시. 음식점이 매월 정규직 3명과 한 달 60시간 이상 일하는 단시간근로자 2명을 유지했다고 가정하면 3명에 0.5명 곱하기 2명을 더해 상시근로자는 4명이다. 음식점은 그 밖의 업종이라 5명 미만 기준을 충족한다." loading="lazy" decoding="async"></picture></a>
   <figcaption>60시간 이상 단시간근로자는 1명을 0.5명으로 세요.</figcaption>
 </figure>
 

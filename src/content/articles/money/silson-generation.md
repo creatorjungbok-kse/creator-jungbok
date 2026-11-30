@@ -126,7 +126,7 @@ localSources:
 ## 실손보험 세대 구분 기준
 
 <figure class="shot">
-  <a href="/images/articles/silson-generation-card-1.webp" class="shot__zoom"><img src="/images/articles/silson-generation-card-1.webp" width="800" height="601" alt="가입 시기로 보는 실손보험 세대. 1세대 구실손은 2009년 9월까지, 2세대 표준화 실손은 2009년 10월부터 2017년 3월까지, 3세대 착한실손은 2017년 4월부터 2021년 6월까지, 4세대 실손은 2021년 7월 1일부터 2026년 5월 5일까지, 5세대 실손은 2026년 5월 6일부터 가입한 계약이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson-generation-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson-generation-card-1.webp" width="800" height="601"><img src="/images/articles/silson-generation-card-1-m.webp" width="600" height="1005" alt="가입 시기로 보는 실손보험 세대. 1세대 구실손은 2009년 9월까지, 2세대 표준화 실손은 2009년 10월부터 2017년 3월까지, 3세대 착한실손은 2017년 4월부터 2021년 6월까지, 4세대 실손은 2021년 7월 1일부터 2026년 5월 5일까지, 5세대 실손은 2026년 5월 6일부터 가입한 계약이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>다음 세대가 시작되기 전날까지가 앞 세대예요.</figcaption>
 </figure>
 
@@ -154,7 +154,7 @@ localSources:
 | 보험료 수준 | 가장 비쌈 | 비쌈 | 중간 | 쌈 | 가장 쌈 |
 
 <figure class="shot">
-  <a href="/images/articles/silson-generation-card-2.webp" class="shot__zoom"><img src="/images/articles/silson-generation-card-2.webp" width="800" height="509" alt="실손보험 세대별 월 보험료 예시. 2021년 6월 금융위원회 자료에서 40세 남성 기준 손해보험사 평균 월 보험료는 1세대 40,749원, 2세대 24,738원, 3세대 13,326원, 4세대 11,982원이었어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson-generation-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson-generation-card-2.webp" width="800" height="509"><img src="/images/articles/silson-generation-card-2-m.webp" width="600" height="735" alt="실손보험 세대별 월 보험료 예시. 2021년 6월 금융위원회 자료에서 40세 남성 기준 손해보험사 평균 월 보험료는 1세대 40,749원, 2세대 24,738원, 3세대 13,326원, 4세대 11,982원이었어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>5세대는 4세대보다 약 30%, 1·2세대보다 절반 이상 싸다고 안내됐어요.</figcaption>
 </figure>
 
@@ -188,7 +188,7 @@ localSources:
 5세대는 2026년 5월 6일부터 팔리고 있어요. 비급여를 **중증과 비중증으로 나눈 게** 제일 큰 차이예요.
 
 <figure class="shot">
-  <a href="/images/articles/silson-generation-card-3.webp" class="shot__zoom"><img src="/images/articles/silson-generation-card-3.webp" width="800" height="496" alt="5세대 실손보험 비급여 특약 비교. 중증 비급여 특약1은 암, 뇌혈관·심장질환, 희귀난치성질환 등 산정특례 질환이 대상이고 자기부담률 30%, 연간 한도 5천만원, 상급·종합병원 입원 때 연간 자기부담 500만원 상한이 있어요. 비중증 비급여 특약2는 그 밖의 비급여로 자기부담률 50%, 연간 한도 1천만원이고 근골격계 물리치료, 체외충격파, 비급여 주사제, 미등재 신의료기술 등은 보장하지 않아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson-generation-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson-generation-card-3.webp" width="800" height="496"><img src="/images/articles/silson-generation-card-3-m.webp" width="600" height="946" alt="5세대 실손보험 비급여 특약 비교. 중증 비급여 특약1은 암, 뇌혈관·심장질환, 희귀난치성질환 등 산정특례 질환이 대상이고 자기부담률 30%, 연간 한도 5천만원, 상급·종합병원 입원 때 연간 자기부담 500만원 상한이 있어요. 비중증 비급여 특약2는 그 밖의 비급여로 자기부담률 50%, 연간 한도 1천만원이고 근골격계 물리치료, 체외충격파, 비급여 주사제, 미등재 신의료기술 등은 보장하지 않아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>중증은 상급·종합병원 입원 기준으로 자기부담 상한이 있어요.</figcaption>
 </figure>
 
@@ -221,7 +221,7 @@ localSources:
 ## 실손보험 세대 전환 전에 따져 볼 것
 
 <figure class="shot">
-  <a href="/images/articles/silson-generation-card-4.webp" class="shot__zoom"><img src="/images/articles/silson-generation-card-4.webp" width="800" height="487" alt="실손보험 세대 전환 판단 기준. 병원에 거의 가지 않고 보험료가 부담된다면 전환이나 할인 특약을 따져 볼 만해요. 도수치료·체외충격파를 자주 받거나 비급여 치료비가 많은 편이거나 지병으로 꾸준히 병원에 다닌다면 신중하게 비교하세요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/silson-generation-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/silson-generation-card-4.webp" width="800" height="487"><img src="/images/articles/silson-generation-card-4-m.webp" width="600" height="800" alt="실손보험 세대 전환 판단 기준. 병원에 거의 가지 않고 보험료가 부담된다면 전환이나 할인 특약을 따져 볼 만해요. 도수치료·체외충격파를 자주 받거나 비급여 치료비가 많은 편이거나 지병으로 꾸준히 병원에 다닌다면 신중하게 비교하세요." loading="lazy" decoding="async"></picture></a>
   <figcaption>보험료가 싸다고 무조건 바꾸는 게 좋은 건 아니에요.</figcaption>
 </figure>
 

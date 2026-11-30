@@ -192,7 +192,7 @@ localSources:
 ## 퇴직금 받을 수 있나 조건 2가지
 
 <figure class="shot">
-  <a href="/images/articles/severance-pay-card-1.webp" class="shot__zoom"><img src="/images/articles/severance-pay-card-1.webp" width="800" height="487" alt="퇴직금 받는 조건 2가지. 계속근로기간 1년 이상이고 4주간 평균 1주 소정근로시간이 15시간 이상이면 받는다. 5인 미만 사업장과 아르바이트·임시직·계약직도 대상이다. 계속근로 1년 미만이거나 4주 평균 주 15시간 미만이면 법정 퇴직급여 대상이 아니고, 동거하는 친족만 쓰는 사업도 제외된다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/severance-pay-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-pay-card-1.webp" width="800" height="487"><img src="/images/articles/severance-pay-card-1-m.webp" width="600" height="864" alt="퇴직금 받는 조건 2가지. 계속근로기간 1년 이상이고 4주간 평균 1주 소정근로시간이 15시간 이상이면 받는다. 5인 미만 사업장과 아르바이트·임시직·계약직도 대상이다. 계속근로 1년 미만이거나 4주 평균 주 15시간 미만이면 법정 퇴직급여 대상이 아니고, 동거하는 친족만 쓰는 사업도 제외된다." loading="lazy" decoding="async"></picture></a>
   <figcaption>근로계약서나 4대보험이 없어도 조건을 채우면 대상이에요.</figcaption>
 </figure>
 
@@ -223,7 +223,7 @@ localSources:
 ## 퇴직금 얼마인지 계산 원리
 
 <figure class="shot">
-  <a href="/images/articles/severance-pay-card-2.webp" class="shot__zoom"><img src="/images/articles/severance-pay-card-2.webp" width="800" height="391" alt="퇴직금 계산 원리. 퇴직금은 평균임금 곱하기 30일 곱하기 계속근로일수 나누기 365로 구하고 결과는 세전 금액이다. 평균임금은 퇴직일 이전 3개월 동안 받은 임금 총액을 그 3개월의 총 일수로 나눈 금액이고, 통상임금보다 적으면 통상임금을 쓴다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/severance-pay-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-pay-card-2.webp" width="800" height="391"><img src="/images/articles/severance-pay-card-2-m.webp" width="600" height="873" alt="퇴직금 계산 원리. 퇴직금은 평균임금 곱하기 30일 곱하기 계속근로일수 나누기 365로 구하고 결과는 세전 금액이다. 평균임금은 퇴직일 이전 3개월 동안 받은 임금 총액을 그 3개월의 총 일수로 나눈 금액이고, 통상임금보다 적으면 통상임금을 쓴다." loading="lazy" decoding="async"></picture></a>
   <figcaption>평균임금이 통상임금보다 적으면 통상임금을 써요.</figcaption>
 </figure>
 
@@ -262,7 +262,7 @@ localSources:
 ## 퇴직금 세전·세후 차이
 
 <figure class="shot">
-  <a href="/images/articles/severance-pay-card-3.webp" class="shot__zoom"><img src="/images/articles/severance-pay-card-3.webp" width="800" height="455" alt="퇴직금 세전 세후 예시, 근속 5년. 월급 300만원이면 세전 1,500만원에서 세금 176,000원(1.2%)을 떼고 14,824,000원을 받는다. 월급 500만원이면 세전 2,500만원에서 세금 522,500원(2.1%)을 떼고 24,477,500원을 받는다. IRP 계좌로 받으면 회사가 세금을 떼지 않아 세전 금액이 그대로 들어온다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/severance-pay-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-pay-card-3.webp" width="800" height="455"><img src="/images/articles/severance-pay-card-3-m.webp" width="600" height="806" alt="퇴직금 세전 세후 예시, 근속 5년. 월급 300만원이면 세전 1,500만원에서 세금 176,000원(1.2%)을 떼고 14,824,000원을 받는다. 월급 500만원이면 세전 2,500만원에서 세금 522,500원(2.1%)을 떼고 24,477,500원을 받는다. IRP 계좌로 받으면 회사가 세금을 떼지 않아 세전 금액이 그대로 들어온다." loading="lazy" decoding="async"></picture></a>
   <figcaption>퇴직금 세금은 월급 세금보다 생각보다 적어요.</figcaption>
 </figure>
 
@@ -342,7 +342,7 @@ DC형이라면 받는 돈이 회사가 넣은 부담금과 운용 결과로 정�
 ## 퇴직금 미지급 신고 방법
 
 <figure class="shot">
-  <a href="/images/articles/severance-pay-card-4.webp" class="shot__zoom"><img src="/images/articles/severance-pay-card-4.webp" width="800" height="913" alt="퇴직금 미지급 신고 다섯 단계. 1단계 고용노동부 고객상담센터 1350에서 상담한다. 2단계 노동포털 온라인 또는 관할 고용노동관서에 진정을 낸다. 3단계 근로감독관이 조사하며 처리기간은 토요일·공휴일을 빼고 25일이다. 4단계 체불이 확인되면 시정지시를 하고 지키지 않으면 형사사건으로 넘어간다. 5단계 회사가 도산·파산했거나 판결 등을 받은 경우 국가가 먼저 지급하는 대지급금을 신청할 수 있다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/severance-pay-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-pay-card-4.webp" width="800" height="913"><img src="/images/articles/severance-pay-card-4-m.webp" width="600" height="1131" alt="퇴직금 미지급 신고 다섯 단계. 1단계 고용노동부 고객상담센터 1350에서 상담한다. 2단계 노동포털 온라인 또는 관할 고용노동관서에 진정을 낸다. 3단계 근로감독관이 조사하며 처리기간은 토요일·공휴일을 빼고 25일이다. 4단계 체불이 확인되면 시정지시를 하고 지키지 않으면 형사사건으로 넘어간다. 5단계 회사가 도산·파산했거나 판결 등을 받은 경우 국가가 먼저 지급하는 대지급금을 신청할 수 있다." loading="lazy" decoding="async"></picture></a>
   <figcaption>상담, 진정, 조사, 시정지시, 대지급금 순서로 진행돼요.</figcaption>
 </figure>
 

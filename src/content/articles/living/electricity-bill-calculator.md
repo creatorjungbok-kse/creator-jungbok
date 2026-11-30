@@ -190,7 +190,7 @@ localSources:
 ## 전기요금 누진제 구간과 단가
 
 <figure class="shot">
-  <a href="/images/articles/electricity-bill-calculator-card-1.webp" class="shot__zoom"><img src="/images/articles/electricity-bill-calculator-card-1.webp" width="800" height="419" alt="주택용 저압 전기요금 누진제 3구간 단가. 1구간은 200kWh까지 kWh당 120.0원, 기본요금 910원. 2구간은 201kWh부터 400kWh까지 kWh당 214.6원, 기본요금 1,600원. 3구간은 400kWh 초과 kWh당 307.3원, 기본요금 7,300원. 7월과 8월에는 구간 기준이 300kWh, 450kWh로 넓어진다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/electricity-bill-calculator-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/electricity-bill-calculator-card-1.webp" width="800" height="419"><img src="/images/articles/electricity-bill-calculator-card-1-m.webp" width="600" height="791" alt="주택용 저압 전기요금 누진제 3구간 단가. 1구간은 200kWh까지 kWh당 120.0원, 기본요금 910원. 2구간은 201kWh부터 400kWh까지 kWh당 214.6원, 기본요금 1,600원. 3구간은 400kWh 초과 kWh당 307.3원, 기본요금 7,300원. 7월과 8월에는 구간 기준이 300kWh, 450kWh로 넓어진다." loading="lazy" decoding="async"></picture></a>
   <figcaption>7월과 8월에는 구간 기준만 넓어지고 단가는 같아요.</figcaption>
 </figure>
 
@@ -233,7 +233,7 @@ localSources:
 ### 400kWh에서 1kWh만 넘어도 오르는 이유
 
 <figure class="shot">
-  <a href="/images/articles/electricity-bill-calculator-card-2.webp" class="shot__zoom"><img src="/images/articles/electricity-bill-calculator-card-2.webp" width="800" height="456" alt="7월과 8월이 아닌 달에 400kWh와 401kWh를 쓴 경우 비교. 400kWh는 기본요금 1,600원, 전력량요금 66,920원으로 합계 68,520원. 401kWh는 기본요금 7,300원, 전력량요금 67,227원으로 합계 74,527원. 1kWh 차이로 6,007원이 늘어난다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/electricity-bill-calculator-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/electricity-bill-calculator-card-2.webp" width="800" height="456"><img src="/images/articles/electricity-bill-calculator-card-2-m.webp" width="600" height="881" alt="7월과 8월이 아닌 달에 400kWh와 401kWh를 쓴 경우 비교. 400kWh는 기본요금 1,600원, 전력량요금 66,920원으로 합계 68,520원. 401kWh는 기본요금 7,300원, 전력량요금 67,227원으로 합계 74,527원. 1kWh 차이로 6,007원이 늘어난다." loading="lazy" decoding="async"></picture></a>
   <figcaption>1kWh 차이인데 합계가 6,007원 늘어나요.</figcaption>
 </figure>
 
@@ -283,7 +283,7 @@ localSources:
 ### 복지할인 한도
 
 <figure class="shot">
-  <a href="/images/articles/electricity-bill-calculator-card-3.webp" class="shot__zoom"><img src="/images/articles/electricity-bill-calculator-card-3.webp" width="800" height="528" alt="전기요금 복지할인 기타 계절 월 한도. 장애인과 유공자, 생계·의료급여 수급자는 월 16,000원, 주거·교육급여 수급자는 월 10,000원, 차상위계층은 월 8,000원, 대가족·3자녀·출산가구는 요금의 30%로 월 16,000원 한도. 여름철인 6월부터 8월까지는 한도가 따로 있다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/electricity-bill-calculator-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/electricity-bill-calculator-card-3.webp" width="800" height="528"><img src="/images/articles/electricity-bill-calculator-card-3-m.webp" width="600" height="970" alt="전기요금 복지할인 기타 계절 월 한도. 장애인과 유공자, 생계·의료급여 수급자는 월 16,000원, 주거·교육급여 수급자는 월 10,000원, 차상위계층은 월 8,000원, 대가족·3자녀·출산가구는 요금의 30%로 월 16,000원 한도. 여름철인 6월부터 8월까지는 한도가 따로 있다." loading="lazy" decoding="async"></picture></a>
   <figcaption>여름철에는 수급자·차상위 등의 한도가 올라가요.</figcaption>
 </figure>
 
@@ -310,7 +310,7 @@ localSources:
 ## 전기요금 복지할인 신청 방법
 
 <figure class="shot">
-  <a href="/images/articles/electricity-bill-calculator-card-4.webp" class="shot__zoom"><img src="/images/articles/electricity-bill-calculator-card-4.webp" width="800" height="570" alt="전기요금 복지할인 신청 방법. 한전ON(online.kepco.co.kr)에 가입한 뒤 온라인으로 신청, 한전 고객센터 국번 없이 123으로 전화, 가까운 행정복지센터나 한전 사업소 방문, 메일이나 우편, 팩스로도 신청한다. 신청은 상시 가능하고 신청한 달 요금부터 할인된다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/electricity-bill-calculator-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/electricity-bill-calculator-card-4.webp" width="800" height="570"><img src="/images/articles/electricity-bill-calculator-card-4-m.webp" width="600" height="809" alt="전기요금 복지할인 신청 방법. 한전ON(online.kepco.co.kr)에 가입한 뒤 온라인으로 신청, 한전 고객센터 국번 없이 123으로 전화, 가까운 행정복지센터나 한전 사업소 방문, 메일이나 우편, 팩스로도 신청한다. 신청은 상시 가능하고 신청한 달 요금부터 할인된다." loading="lazy" decoding="async"></picture></a>
   <figcaption>지난달 요금으로 소급되지 않아요.</figcaption>
 </figure>
 

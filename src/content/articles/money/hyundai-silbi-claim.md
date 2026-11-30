@@ -115,7 +115,7 @@ localSources:
 ## 현대해상 실비보험 청구 방법 한눈에 보기
 
 <figure class="shot">
-  <a href="/images/articles/hyundai-silbi-claim-card-1.webp" class="shot__zoom"><img src="/images/articles/hyundai-silbi-claim-card-1.webp" width="800" height="601" alt="현대해상 실비 청구 방법 5가지. 모바일 앱은 현대해상 앱에 서류 사진을 올려 가장 빠르다. 홈페이지는 www.hi.co.kr에서 보험금 청구로 PC 파일을 올린다. 실손24는 참여 병원을 고르면 서류 없이 청구된다. 우편은 청구서와 원본서류를 보내며 1,000만원이 넘는 청구에 쓴다. 방문은 가까운 고객지원팀에 직접 접수한다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/hyundai-silbi-claim-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/hyundai-silbi-claim-card-1.webp" width="800" height="601"><img src="/images/articles/hyundai-silbi-claim-card-1-m.webp" width="600" height="1142" alt="현대해상 실비 청구 방법 5가지. 모바일 앱은 현대해상 앱에 서류 사진을 올려 가장 빠르다. 홈페이지는 www.hi.co.kr에서 보험금 청구로 PC 파일을 올린다. 실손24는 참여 병원을 고르면 서류 없이 청구된다. 우편은 청구서와 원본서류를 보내며 1,000만원이 넘는 청구에 쓴다. 방문은 가까운 고객지원팀에 직접 접수한다." loading="lazy" decoding="async"></picture></a>
   <figcaption>1,000만원 이하면 앱이 제일 편해요.</figcaption>
 </figure>
 
@@ -136,7 +136,7 @@ localSources:
 ## 현대해상 실비보험 청구 어플 방법
 
 <figure class="shot">
-  <a href="/images/articles/hyundai-silbi-claim-card-2.webp" class="shot__zoom"><img src="/images/articles/hyundai-silbi-claim-card-2.webp" width="800" height="913" alt="현대해상 어플로 실비 청구하는 순서. 1 보험금 청구 메뉴에서 질병/상해 보험금 청구를 고른다. 2 간편인증, 카카오페이, 휴대전화 인증 등으로 로그인한다. 3 본인, 배우자, 자녀 등 치료받은 사람을 청구 대상으로 고른다. 4 개인정보처리에 동의하고 병원 간 날짜, 사유, 병원, 받을 계좌를 입력한다. 5 서류를 바로 찍거나 앨범에서 골라 올린다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/hyundai-silbi-claim-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/hyundai-silbi-claim-card-2.webp" width="800" height="913"><img src="/images/articles/hyundai-silbi-claim-card-2-m.webp" width="600" height="1235" alt="현대해상 어플로 실비 청구하는 순서. 1 보험금 청구 메뉴에서 질병/상해 보험금 청구를 고른다. 2 간편인증, 카카오페이, 휴대전화 인증 등으로 로그인한다. 3 본인, 배우자, 자녀 등 치료받은 사람을 청구 대상으로 고른다. 4 개인정보처리에 동의하고 병원 간 날짜, 사유, 병원, 받을 계좌를 입력한다. 5 서류를 바로 찍거나 앨범에서 골라 올린다." loading="lazy" decoding="async"></picture></a>
   <figcaption>현대해상 활용백서의 모바일 청구 안내를 순서대로 정리했어요.</figcaption>
 </figure>
 
@@ -156,7 +156,7 @@ localSources:
 ## 현대해상 실비 청구 서류
 
 <figure class="shot">
-  <a href="/images/articles/hyundai-silbi-claim-card-3.webp" class="shot__zoom"><img src="/images/articles/hyundai-silbi-claim-card-3.webp" width="800" height="456" alt="현대해상 실비 청구 서류. 공통으로 진료비 영수증과 약을 처방받았다면 약제비 영수증을 낸다. 입원은 진단명이 포함된 진단서나 입퇴원확인서 중 1개와 진료비 세부(산정)내역서. 통원은 질병분류코드가 적힌 처방전과 진료비 세부(산정)내역서." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/hyundai-silbi-claim-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/hyundai-silbi-claim-card-3.webp" width="800" height="456"><img src="/images/articles/hyundai-silbi-claim-card-3-m.webp" width="600" height="819" alt="현대해상 실비 청구 서류. 공통으로 진료비 영수증과 약을 처방받았다면 약제비 영수증을 낸다. 입원은 진단명이 포함된 진단서나 입퇴원확인서 중 1개와 진료비 세부(산정)내역서. 통원은 질병분류코드가 적힌 처방전과 진료비 세부(산정)내역서." loading="lazy" decoding="async"></picture></a>
   <figcaption>입원이냐 통원이냐에 따라 서류가 달라요.</figcaption>
 </figure>
 
@@ -186,7 +186,7 @@ localSources:
 ## 현대해상 실비보험 청구 금액 기준과 우편 주소
 
 <figure class="shot">
-  <a href="/images/articles/hyundai-silbi-claim-card-4.webp" class="shot__zoom"><img src="/images/articles/hyundai-silbi-claim-card-4.webp" width="800" height="419" alt="현대해상 실비 청구 기준 숫자. 앱과 홈페이지 온라인 청구는 청구금액 1,000만원 이하만 가능하다. 청구 기간은 사고 발생일부터 3년이다. 질병과 상해 보험금은 최종 서류 접수일부터 3영업일 안에 지급될 예정이다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/hyundai-silbi-claim-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/hyundai-silbi-claim-card-4.webp" width="800" height="419"><img src="/images/articles/hyundai-silbi-claim-card-4-m.webp" width="600" height="754" alt="현대해상 실비 청구 기준 숫자. 앱과 홈페이지 온라인 청구는 청구금액 1,000만원 이하만 가능하다. 청구 기간은 사고 발생일부터 3년이다. 질병과 상해 보험금은 최종 서류 접수일부터 3영업일 안에 지급될 예정이다." loading="lazy" decoding="async"></picture></a>
   <figcaption>조사나 확인이 필요하면 지급이 더 걸려요.</figcaption>
 </figure>
 
