@@ -112,7 +112,7 @@ localSources:
 ## 에이닷 전화 아이폰 통화녹음 되는 조건
 
 <figure class="shot">
-  <a href="/images/articles/adot-phone-card-1.webp" class="shot__zoom"><img src="/images/articles/adot-phone-card-1.webp" width="600" height="902" alt="에이닷 전화 통화녹음 되는 사람. SKT 휴대폰 고객은 아이폰은 에이닷 앱 전화로, 안드로이드는 에이닷 전화 앱으로 녹음과 요약을 모두 써요. 다른 통신사 고객은 아이폰 통화녹음은 안 되고 통화 요약은 계속 쓸 수 있어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/adot-phone-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/adot-phone-card-1-pc.webp" width="800" height="363"><img src="/images/articles/adot-phone-card-1.webp" width="600" height="902" alt="에이닷 전화 통화녹음 되는 사람. SKT 휴대폰 고객은 아이폰은 에이닷 앱 전화로, 안드로이드는 에이닷 전화 앱으로 녹음과 요약을 모두 써요. 다른 통신사 고객은 아이폰 통화녹음은 안 되고 통화 요약은 계속 쓸 수 있어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>아이폰 통화녹음은 SKT 고객만 돼요.</figcaption>
 </figure>
 
@@ -133,7 +133,7 @@ localSources:
 ## 에이닷 전화 해제하는 법
 
 <figure class="shot">
-  <a href="/images/articles/adot-phone-card-2.webp" class="shot__zoom"><img src="/images/articles/adot-phone-card-2.webp" width="600" height="1310" alt="에이닷 전화 해제하는 법. 안드로이드는 설정에서 기본 앱을 검색해 전화 앱을 원래 앱으로 바꿔요. 아이폰은 설정, 앱, 전화, 전화 차단 및 발신자 확인에서 에이닷 전화 수신 정보 안내 및 차단을 꺼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/adot-phone-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/adot-phone-card-2-pc.webp" width="800" height="318"><img src="/images/articles/adot-phone-card-2.webp" width="600" height="1310" alt="에이닷 전화 해제하는 법. 안드로이드는 설정에서 기본 앱을 검색해 전화 앱을 원래 앱으로 바꿔요. 아이폰은 설정, 앱, 전화, 전화 차단 및 발신자 확인에서 에이닷 전화 수신 정보 안내 및 차단을 꺼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>해제해도 앱은 지우기 전까지 남아 있어요.</figcaption>
 </figure>
 
@@ -149,7 +149,7 @@ localSources:
 ## 에이닷 전화 요약 오류 해결하는 법
 
 <figure class="shot">
-  <a href="/images/articles/adot-phone-card-3.webp" class="shot__zoom"><img src="/images/articles/adot-phone-card-3.webp" width="600" height="917" alt="에이닷 전화 오류 날 때 확인할 것. 모바일 데이터를 켜고 SKT 인증을 하고, 신호가 약한 곳에서는 끊길 수 있어요. 폰이 안드로이드 10, iOS 16 이상인지 보고, 그래도 안 되면 앱 1:1 문의를 해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/adot-phone-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/adot-phone-card-3-pc.webp" width="800" height="333"><img src="/images/articles/adot-phone-card-3.webp" width="600" height="917" alt="에이닷 전화 오류 날 때 확인할 것. 모바일 데이터를 켜고 SKT 인증을 하고, 신호가 약한 곳에서는 끊길 수 있어요. 폰이 안드로이드 10, iOS 16 이상인지 보고, 그래도 안 되면 앱 1:1 문의를 해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>SKT 전용 기능은 모바일 데이터로 인증해야 써요.</figcaption>
 </figure>
 

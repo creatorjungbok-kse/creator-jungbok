@@ -304,6 +304,13 @@ const range = (l: { min: number; max: number; unit: string }) => `${l.min.toLoca
     }
   }
 
+  /* fieldset은 기본으로 내용 폭보다 줄지 않아 휴대폰에서 입력칸이 화면 밖으로 밀려남 → 줄어들 수 있게 */
+  .mv-plan,
+  .mv-plan fieldset,
+  .mv-plan .tool-field {
+    min-width: 0;
+  }
+
   .mv-plan {
     display: grid;
     gap: var(--space-3);

@@ -126,7 +126,7 @@ localSources:
 ## 숨고 고수 등록 방법
 
 <figure class="shot">
-  <a href="/images/articles/soomgo-card-1.webp" class="shot__zoom"><img src="/images/articles/soomgo-card-1.webp" width="600" height="930" alt="숨고 고수 등록하는 법. 1 고수가입을 눌러요. 2 본인인증을 해요. 3 대표서비스를 골라요. 4 인테리어, 법률, 부동산, 이사 같은 필수인증 서비스는 사업자등록증을 올리고 3~5 영업일 검수를 받아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/soomgo-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/soomgo-card-1-pc.webp" width="800" height="352"><img src="/images/articles/soomgo-card-1.webp" width="600" height="930" alt="숨고 고수 등록하는 법. 1 고수가입을 눌러요. 2 본인인증을 해요. 3 대표서비스를 골라요. 4 인테리어, 법률, 부동산, 이사 같은 필수인증 서비스는 사업자등록증을 올리고 3~5 영업일 검수를 받아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>검수 결과는 카카오톡 알림톡이나 앱 알림으로 와요.</figcaption>
 </figure>
 
@@ -142,7 +142,7 @@ localSources:
 ## 숨고 견적서 보내는 법
 
 <figure class="shot">
-  <a href="/images/articles/soomgo-card-2.webp" class="shot__zoom"><img src="/images/articles/soomgo-card-2.webp" width="600" height="930" alt="숨고 견적서 보내는 법. 1 받은 요청을 눌러요. 2 요청서를 확인해요. 3 필요한 숨고캐시를 확인해요. 서비스와 지역마다 달라요. 4 1시간당 또는 총비용으로 금액을 입력하고 보내요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/soomgo-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/soomgo-card-2-pc.webp" width="800" height="331"><img src="/images/articles/soomgo-card-2.webp" width="600" height="930" alt="숨고 견적서 보내는 법. 1 받은 요청을 눌러요. 2 요청서를 확인해요. 3 필요한 숨고캐시를 확인해요. 서비스와 지역마다 달라요. 4 1시간당 또는 총비용으로 금액을 입력하고 보내요." loading="lazy" decoding="async"></picture></a>
   <figcaption>견적금액은 1,000원 이상으로 입력해요.</figcaption>
 </figure>
 
@@ -158,7 +158,7 @@ localSources:
 ## 숨고 견적서 비용과 수수료
 
 <figure class="shot">
-  <a href="/images/articles/soomgo-card-3.webp" class="shot__zoom"><img src="/images/articles/soomgo-card-3.webp" width="600" height="884" alt="숨고 비용과 수수료. 견적 발송에는 서비스와 지역마다 다른 숨고캐시가 들어요. 앱에서 캐시를 충전하면 30% 수수료가 붙고 웹에서는 없어요. 숨고페이는 고객이 3.5%를 내고 고수에게는 거래 수수료가 없어요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/soomgo-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/soomgo-card-3-pc.webp" width="800" height="308"><img src="/images/articles/soomgo-card-3.webp" width="600" height="884" alt="숨고 비용과 수수료. 견적 발송에는 서비스와 지역마다 다른 숨고캐시가 들어요. 앱에서 캐시를 충전하면 30% 수수료가 붙고 웹에서는 없어요. 숨고페이는 고객이 3.5%를 내고 고수에게는 거래 수수료가 없어요." loading="lazy" decoding="async"></picture></a>
   <figcaption>숨고페이로 거래하면 숨고보증도 받아요.</figcaption>
 </figure>
 

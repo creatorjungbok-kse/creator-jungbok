@@ -101,7 +101,7 @@ localSources:
 ## 그록 AI 무료 사용법
 
 <figure class="shot">
-  <a href="/images/articles/grok-ai-card-2.webp" class="shot__zoom"><img src="/images/articles/grok-ai-card-2.webp" width="600" height="895" alt="그록 AI 무료로 시작하는 법. 1 grok.com에 들어가거나 앱을 깔아요. 2 계정을 만들고 로그인해요. 3 질문을 입력해요. 무료는 횟수 제한이 있어요. 4 다 쓰면 사용량이 다시 채워질 때까지 기다려요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/grok-ai-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/grok-ai-card-2-pc.webp" width="800" height="318"><img src="/images/articles/grok-ai-card-2.webp" width="600" height="895" alt="그록 AI 무료로 시작하는 법. 1 grok.com에 들어가거나 앱을 깔아요. 2 계정을 만들고 로그인해요. 3 질문을 입력해요. 무료는 횟수 제한이 있어요. 4 다 쓰면 사용량이 다시 채워질 때까지 기다려요." loading="lazy" decoding="async"></picture></a>
   <figcaption>13세부터 17세는 보호자 동의가 필요해요.</figcaption>
 </figure>
 
@@ -114,7 +114,7 @@ Free 요금제는 0달러예요. 다만 채팅과 에이전트 요청에 **횟�
 ## 그록 AI 요금제 가격
 
 <figure class="shot">
-  <a href="/images/articles/grok-ai-card-1.webp" class="shot__zoom"><img src="/images/articles/grok-ai-card-1.webp" width="600" height="988" alt="그록 AI 요금제 가격. Free 0달러, Plus 월 8달러, Premium 월 30달러, Super 월 100달러, Ultra 월 200달러예요. 2026년 11월 29일 기준이고 세금은 별도예요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/grok-ai-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/grok-ai-card-1-pc.webp" width="800" height="444"><img src="/images/articles/grok-ai-card-1.webp" width="600" height="988" alt="그록 AI 요금제 가격. Free 0달러, Plus 월 8달러, Premium 월 30달러, Super 월 100달러, Ultra 월 200달러예요. 2026년 11월 29일 기준이고 세금은 별도예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>가격은 달러 기준이고 세금이 따로 붙어요.</figcaption>
 </figure>
 
@@ -141,7 +141,7 @@ Plus는 X에서 글을 많이 쓰는 사람에게 맞아요. 프리미엄 체크
 ## 그록 AI 해지와 환불 방법
 
 <figure class="shot">
-  <a href="/images/articles/grok-ai-card-3.webp" class="shot__zoom"><img src="/images/articles/grok-ai-card-3.webp" width="600" height="839" alt="그록 AI 해지와 환불. 애플 앱으로 결제하면 앱스토어 구독에서, 구글 앱으로 결제하면 플레이 스토어에서, 웹으로 결제하면 계정 설정에서 해지해요. 결제는 환불되지 않는 게 원칙이고 남은 기간도 환불 안 돼요. 갱신 24시간 전까지 해지해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/grok-ai-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/grok-ai-card-3-pc.webp" width="800" height="329"><img src="/images/articles/grok-ai-card-3.webp" width="600" height="839" alt="그록 AI 해지와 환불. 애플 앱으로 결제하면 앱스토어 구독에서, 구글 앱으로 결제하면 플레이 스토어에서, 웹으로 결제하면 계정 설정에서 해지해요. 결제는 환불되지 않는 게 원칙이고 남은 기간도 환불 안 돼요. 갱신 24시간 전까지 해지해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>해지해도 결제한 기간 끝까지는 써요.</figcaption>
 </figure>
 

@@ -77,7 +77,10 @@ const { id, title, validUntil, reviewFrom, reviewNote } = Astro.props;
 
   .tool-field {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    min-width: 0;
   }
+
 
   /* 알약 모양 선택지(라디오) */
   .tool-choices {

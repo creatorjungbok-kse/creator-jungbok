@@ -108,7 +108,7 @@ PPT 하나 만드는 데 몇 시간씩 걸려서 지치셨나요? 미리캔버�
 ## 미리캔버스 무료와 Pro 차이
 
 <figure class="shot">
-  <a href="/images/articles/miricanvas-card-1.webp" class="shot__zoom"><img src="/images/articles/miricanvas-card-1.webp" width="600" height="702" alt="미리캔버스 요금제 가격. 무료는 0원으로 템플릿 5만 개 이상과 1GB 저장공간이에요. Pro는 월간 14,900원, 연간 160,800원으로 월 13,400원 꼴이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/miricanvas-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/miricanvas-card-1-pc.webp" width="800" height="308"><img src="/images/articles/miricanvas-card-1.webp" width="600" height="702" alt="미리캔버스 요금제 가격. 무료는 0원으로 템플릿 5만 개 이상과 1GB 저장공간이에요. Pro는 월간 14,900원, 연간 160,800원으로 월 13,400원 꼴이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>무료만으로도 썸네일과 카드뉴스는 충분히 만들어요.</figcaption>
 </figure>
 
@@ -121,7 +121,7 @@ PPT 하나 만드는 데 몇 시간씩 걸려서 지치셨나요? 미리캔버�
 ## 미리캔버스 AI PPT 무료로 만드는 법
 
 <figure class="shot">
-  <a href="/images/articles/miricanvas-card-2.webp" class="shot__zoom"><img src="/images/articles/miricanvas-card-2.webp" width="600" height="895" alt="미리캔버스 AI PPT 만드는 법. 1 AI 프레젠테이션을 열고 주제를 입력해요. 2 개요를 확인하고 고쳐요. 3 템플릿을 골라요. 4 편집한 뒤 PPTX로 저장해요. 무료는 매월 5회, 1회 최대 30장이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/miricanvas-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/miricanvas-card-2-pc.webp" width="800" height="318"><img src="/images/articles/miricanvas-card-2.webp" width="600" height="895" alt="미리캔버스 AI PPT 만드는 법. 1 AI 프레젠테이션을 열고 주제를 입력해요. 2 개요를 확인하고 고쳐요. 3 템플릿을 골라요. 4 편집한 뒤 PPTX로 저장해요. 무료는 매월 5회, 1회 최대 30장이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>PDF, PNG, JPG, MP4, GIF로도 저장돼요.</figcaption>
 </figure>
 
@@ -137,7 +137,7 @@ AI 프레젠테이션은 주제만 넣으면 개요부터 디자인까지 초안
 ## 미리캔버스 공동작업 초대하는 법
 
 <figure class="shot">
-  <a href="/images/articles/miricanvas-card-3.webp" class="shot__zoom"><img src="/images/articles/miricanvas-card-3.webp" width="600" height="956" alt="미리캔버스 공동작업 초대하는 법. 1 디자인에서 공유 버튼을 눌러요. 2 이메일이나 이름으로 팀원을 추가해요. 3 편집, 댓글, 보기 권한 중 하나를 골라요. 4 댓글 모드로 의견을 받아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/miricanvas-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/miricanvas-card-3-pc.webp" width="800" height="352"><img src="/images/articles/miricanvas-card-3.webp" width="600" height="956" alt="미리캔버스 공동작업 초대하는 법. 1 디자인에서 공유 버튼을 눌러요. 2 이메일이나 이름으로 팀원을 추가해요. 3 편집, 댓글, 보기 권한 중 하나를 골라요. 4 댓글 모드로 의견을 받아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>보기만 하는 사람도 동시 접속 인원에 포함돼요.</figcaption>
 </figure>
 

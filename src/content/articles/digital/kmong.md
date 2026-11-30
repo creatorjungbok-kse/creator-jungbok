@@ -114,7 +114,7 @@ localSources:
 ## 크몽 부업 시작하는 법
 
 <figure class="shot">
-  <a href="/images/articles/kmong-card-1.webp" class="shot__zoom"><img src="/images/articles/kmong-card-1.webp" width="600" height="891" alt="크몽 부업 시작하는 법. 1 본인 인증으로 전문가 등록을 해요. 2 서비스를 등록해요. 3 심사를 받아요. 4 거래 후 구매가 확정되면 2일 안에 정산돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/kmong-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/kmong-card-1-pc.webp" width="800" height="352"><img src="/images/articles/kmong-card-1.webp" width="600" height="891" alt="크몽 부업 시작하는 법. 1 본인 인증으로 전문가 등록을 해요. 2 서비스를 등록해요. 3 심사를 받아요. 4 거래 후 구매가 확정되면 2일 안에 정산돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>전자책도 서비스로 등록해 팔아요.</figcaption>
 </figure>
 
@@ -132,7 +132,7 @@ localSources:
 ## 크몽 수수료 계산하는 법
 
 <figure class="shot">
-  <a href="/images/articles/kmong-card-2.webp" class="shot__zoom"><img src="/images/articles/kmong-card-2.webp" width="600" height="988" alt="크몽에서 350만원을 팔 때 수수료. 70만원까지 16.4%, 다음 130만원 9.4%, 다음 150만원 4.4%의 서비스 이용료와 결제망 이용료 3.3%, 부가세를 빼면 3,039,650원을 받아요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/kmong-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/kmong-card-2-pc.webp" width="800" height="444"><img src="/images/articles/kmong-card-2.webp" width="600" height="988" alt="크몽에서 350만원을 팔 때 수수료. 70만원까지 16.4%, 다음 130만원 9.4%, 다음 150만원 4.4%의 서비스 이용료와 결제망 이용료 3.3%, 부가세를 빼면 3,039,650원을 받아요." loading="lazy" decoding="async"></picture></a>
   <figcaption>수익금 계산기에서 미리 확인할 수 있어요.</figcaption>
 </figure>
 
@@ -162,7 +162,7 @@ localSources:
 ## 크몽 환불받는 법
 
 <figure class="shot">
-  <a href="/images/articles/kmong-card-3.webp" class="shot__zoom"><img src="/images/articles/kmong-card-3.webp" width="600" height="970" alt="크몽 환불 되는 경우. 전자책은 단순 변심으로 환불이 안 되고, 자료와 템플릿은 파일이 안 열리거나 설명보다 적으면 요청할 수 있어요. 일반 서비스는 받은 뒤 7일 안에 수정 요청을 하지 않으면 자동으로 구매 확정돼요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/kmong-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/kmong-card-3-pc.webp" width="800" height="314"><img src="/images/articles/kmong-card-3.webp" width="600" height="970" alt="크몽 환불 되는 경우. 전자책은 단순 변심으로 환불이 안 되고, 자료와 템플릿은 파일이 안 열리거나 설명보다 적으면 요청할 수 있어요. 일반 서비스는 받은 뒤 7일 안에 수정 요청을 하지 않으면 자동으로 구매 확정돼요." loading="lazy" decoding="async"></picture></a>
   <figcaption>구매 확정을 누르면 환불이 어려워요.</figcaption>
 </figure>
 

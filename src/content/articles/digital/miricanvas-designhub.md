@@ -124,7 +124,7 @@ localSources:
 ## 디자인허브 기여자 등록 방법
 
 <figure class="shot">
-  <a href="/images/articles/miricanvas-designhub-card-1.webp" class="shot__zoom"><img src="/images/articles/miricanvas-designhub-card-1.webp" width="600" height="995" alt="디자인허브 기여자 가입하는 법. 1 디자인허브에 접속해 회원가입을 눌러요. 2 영어 닉네임, 이메일, 비밀번호를 입력해요. 3 기여자로 가입하기를 눌러요. 4 메일의 이메일 인증을 누르면 끝이에요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/miricanvas-designhub-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/miricanvas-designhub-card-1-pc.webp" width="800" height="352"><img src="/images/articles/miricanvas-designhub-card-1.webp" width="600" height="995" alt="디자인허브 기여자 가입하는 법. 1 디자인허브에 접속해 회원가입을 눌러요. 2 영어 닉네임, 이메일, 비밀번호를 입력해요. 3 기여자로 가입하기를 눌러요. 4 메일의 이메일 인증을 누르면 끝이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>한 사람당 기여자 계정은 하나만 만들 수 있어요.</figcaption>
 </figure>
 
@@ -140,7 +140,7 @@ localSources:
 ## 디자인허브 수익과 정산
 
 <figure class="shot">
-  <a href="/images/articles/miricanvas-designhub-card-2.webp" class="shot__zoom"><img src="/images/articles/miricanvas-designhub-card-2.webp" width="600" height="964" alt="디자인허브 수익과 정산. 사용자가 내 콘텐츠를 쓴 문서를 다운로드하거나 인쇄하면 로열티가 생겨요. 미지급 로열티가 10만원에 닿으면 다음 달 25일에 송금되고, 서류는 그 달 10일 전까지 내야 해요. 개인은 3.3%를 떼고, 사업자는 세금계산서를 발행해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/miricanvas-designhub-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/miricanvas-designhub-card-2-pc.webp" width="800" height="430"><img src="/images/articles/miricanvas-designhub-card-2.webp" width="600" height="964" alt="디자인허브 수익과 정산. 사용자가 내 콘텐츠를 쓴 문서를 다운로드하거나 인쇄하면 로열티가 생겨요. 미지급 로열티가 10만원에 닿으면 다음 달 25일에 송금되고, 서류는 그 달 10일 전까지 내야 해요. 개인은 3.3%를 떼고, 사업자는 세금계산서를 발행해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>10만원이 안 되면 다음 달로 쌓여요.</figcaption>
 </figure>
 
@@ -165,7 +165,7 @@ localSources:
 ## 디자인허브 승인 받는 팁
 
 <figure class="shot">
-  <a href="/images/articles/miricanvas-designhub-card-3.webp" class="shot__zoom"><img src="/images/articles/miricanvas-designhub-card-3.webp" width="600" height="845" alt="디자인허브 심사 승인 받는 팁. 심사 대기 콘텐츠는 처음에 최대 20개까지예요. AI로 만든 콘텐츠는 AI 표시를 하고, 남의 로고나 캐릭터는 넣지 말고, 반려되면 사유를 확인하고 다시 제출해요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/miricanvas-designhub-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/miricanvas-designhub-card-3-pc.webp" width="800" height="310"><img src="/images/articles/miricanvas-designhub-card-3.webp" width="600" height="845" alt="디자인허브 심사 승인 받는 팁. 심사 대기 콘텐츠는 처음에 최대 20개까지예요. AI로 만든 콘텐츠는 AI 표시를 하고, 남의 로고나 캐릭터는 넣지 말고, 반려되면 사유를 확인하고 다시 제출해요." loading="lazy" decoding="async"></picture></a>
   <figcaption>같은 사유로 반복 반려되면 제출 수량이 줄 수 있어요.</figcaption>
 </figure>
 
