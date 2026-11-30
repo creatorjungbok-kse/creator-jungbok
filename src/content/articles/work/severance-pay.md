@@ -223,7 +223,7 @@ localSources:
 ## 퇴직금 얼마인지 계산 원리
 
 <figure class="shot">
-  <a href="/images/articles/severance-pay-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-pay-card-2.webp" width="800" height="391"><img src="/images/articles/severance-pay-card-2-m.webp" width="600" height="873" alt="퇴직금 계산 원리. 퇴직금은 평균임금 곱하기 30일 곱하기 계속근로일수 나누기 365로 구하고 결과는 세전 금액이다. 평균임금은 퇴직일 이전 3개월 동안 받은 임금 총액을 그 3개월의 총 일수로 나눈 금액이고, 통상임금보다 적으면 통상임금을 쓴다." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/severance-pay-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-pay-card-2.webp" width="800" height="391"><img src="/images/articles/severance-pay-card-2-m.webp" width="600" height="920" alt="퇴직금 계산 원리. 퇴직금은 평균임금 곱하기 30일 곱하기 계속근로일수 나누기 365로 구하고 결과는 세전 금액이다. 평균임금은 퇴직일 이전 3개월 동안 받은 임금 총액을 그 3개월의 총 일수로 나눈 금액이고, 통상임금보다 적으면 통상임금을 쓴다." loading="lazy" decoding="async"></picture></a>
   <figcaption>평균임금이 통상임금보다 적으면 통상임금을 써요.</figcaption>
 </figure>
 

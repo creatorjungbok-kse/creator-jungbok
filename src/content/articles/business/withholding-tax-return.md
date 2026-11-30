@@ -270,7 +270,7 @@ localSources:
 ## 원천세 신고 누락하거나 안 하면
 
 <figure class="shot">
-  <a href="/images/articles/withholding-tax-return-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/withholding-tax-return-card-4.webp" width="800" height="391"><img src="/images/articles/withholding-tax-return-card-4-m.webp" width="600" height="777" alt="원천세 가산세 계산 예시. 고지 전에 스스로 낸 경우 미납세액 100만원을 30일 늦게 내면 미납세액의 3%인 30,000원과 하루 0.022%에 30일을 곱한 6,600원을 더해 가산세 36,600원이에요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/withholding-tax-return-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/withholding-tax-return-card-4.webp" width="800" height="391"><img src="/images/articles/withholding-tax-return-card-4-m.webp" width="600" height="824" alt="원천세 가산세 계산 예시. 고지 전에 스스로 낸 경우 미납세액 100만원을 30일 늦게 내면 미납세액의 3%인 30,000원과 하루 0.022%에 30일을 곱한 6,600원을 더해 가산세 36,600원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>두 금액의 합은 미납세액의 10%를 넘지 않아요.</figcaption>
 </figure>
 

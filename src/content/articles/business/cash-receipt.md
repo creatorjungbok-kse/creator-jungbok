@@ -440,7 +440,7 @@ localSources:
 새로 문을 연 카드가맹점은 카드사가 국세청 과세자료 등으로 매출을 확인하기 전까지 **일반가맹점 수수료율**을 내요. 그 뒤 반기 선정에서 영세·중소가맹점으로 확인되면 우대수수료율을 소급 적용해 차액을 돌려줘요.
 
 <figure class="shot">
-  <a href="/images/articles/cash-receipt-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/cash-receipt-card-4.webp" width="800" height="391"><img src="/images/articles/cash-receipt-card-4-m.webp" width="600" height="816" alt="신규 가맹점 카드수수료 환급 계산 예시. 1월 1일 개업해 약 7개월간 신용카드 매출이 1.4억원이고 일반 수수료율 2.2%를 적용받았다면, 1.4억원에 2.2%에서 0.4%를 뺀 차이를 곱해 252만원을 돌려받아요. 매출이 모두 신용카드라고 가정한 금융위원회 예시예요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/cash-receipt-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/cash-receipt-card-4.webp" width="800" height="391"><img src="/images/articles/cash-receipt-card-4-m.webp" width="600" height="854" alt="신규 가맹점 카드수수료 환급 계산 예시. 1월 1일 개업해 약 7개월간 신용카드 매출이 1.4억원이고 일반 수수료율 2.2%를 적용받았다면, 1.4억원에 2.2%에서 0.4%를 뺀 차이를 곱해 252만원을 돌려받아요. 매출이 모두 신용카드라고 가정한 금융위원회 예시예요." loading="lazy" decoding="async"></picture></a>
   <figcaption>환급액은 카드매출액에 일반 수수료율과 우대수수료율의 차이를 곱해요.</figcaption>
 </figure>
 

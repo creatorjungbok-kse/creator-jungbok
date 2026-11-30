@@ -266,7 +266,7 @@ localSources:
 ## 개인사업자 세금 비율
 
 <figure class="shot">
-  <a href="/images/articles/tax-calendar-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/tax-calendar-card-4.webp" width="800" height="391"><img src="/images/articles/tax-calendar-card-4-m.webp" width="600" height="755" alt="종합소득세 계산 예시. 과세표준 3,000만원에 세율 15%를 곱하고 누진공제 126만원을 빼면 산출세액은 324만원이에요. 여기에 개인지방소득세가 그 10%만큼 더 붙어요. 세액공제·감면 전 금액이에요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/tax-calendar-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/tax-calendar-card-4.webp" width="800" height="391"><img src="/images/articles/tax-calendar-card-4-m.webp" width="600" height="793" alt="종합소득세 계산 예시. 과세표준 3,000만원에 세율 15%를 곱하고 누진공제 126만원을 빼면 산출세액은 324만원이에요. 여기에 개인지방소득세가 그 10%만큼 더 붙어요. 세액공제·감면 전 금액이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>과세표준 × 세율 − 누진공제로 빠르게 계산해요.</figcaption>
 </figure>
 

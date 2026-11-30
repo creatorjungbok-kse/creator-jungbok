@@ -161,7 +161,7 @@ Max는 연간 결제가 없고 월간만 있어요. 팀에서 쓰는 Team 플랜
 클로드는 해외 결제라 카드사 수수료가 조금 더 붙어요. 씨티카드 안내 기준으로 국제브랜드수수료(Visa·Master)는 결제 금액의 1%, 해외서비스수수료는 0.25%(BC계열카드는 0.3%)예요.
 
 <figure class="shot">
-  <a href="/images/articles/claude-discount-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-discount-card-3.webp" width="800" height="391"><img src="/images/articles/claude-discount-card-3-m.webp" width="600" height="777" alt="Pro 월 22달러(부가세 포함)를 Visa 카드로 결제할 때 해외 결제 수수료 예시, 씨티카드 안내 기준. 국제브랜드수수료는 22달러의 1%로 0.22달러, 해외서비스수수료는 22달러의 0.25%로 약 0.06달러, 합계 약 0.28달러가 더해져 원화로 청구돼요. 카드사마다 수수료율이 조금씩 달라요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/claude-discount-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/claude-discount-card-3.webp" width="800" height="391"><img src="/images/articles/claude-discount-card-3-m.webp" width="600" height="815" alt="Pro 월 22달러(부가세 포함)를 Visa 카드로 결제할 때 해외 결제 수수료 예시, 씨티카드 안내 기준. 국제브랜드수수료는 22달러의 1%로 0.22달러, 해외서비스수수료는 22달러의 0.25%로 약 0.06달러, 합계 약 0.28달러가 더해져 원화로 청구돼요. 카드사마다 수수료율이 조금씩 달라요." loading="lazy" decoding="async"></picture></a>
   <figcaption>수수료 자체는 크지 않지만 매달 붙어요.</figcaption>
 </figure>
 

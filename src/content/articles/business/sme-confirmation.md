@@ -288,7 +288,7 @@ STEP 01을 누르면 온라인 자료제출 화면이 나와요. 법인기업과
 한 달 소정근로시간이 **60시간 이상**인 단시간근로자는 1명을 0.5명으로 세요. 인원은 원칙적으로 직전 사업연도 매월 말일 인원을 합해 12로 나눈 평균이에요. 창업한 지 12개월이 안 됐다면 창업한 달부터 계산하는 식으로 기간이 달라져요.
 
 <figure class="shot">
-  <a href="/images/articles/sme-confirmation-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/sme-confirmation-card-4.webp" width="800" height="391"><img src="/images/articles/sme-confirmation-card-4-m.webp" width="600" height="816" alt="소상공인 상시근로자 계산 예시. 음식점이 매월 정규직 3명과 한 달 60시간 이상 일하는 단시간근로자 2명을 유지했다고 가정하면 3명에 0.5명 곱하기 2명을 더해 상시근로자는 4명이다. 음식점은 그 밖의 업종이라 5명 미만 기준을 충족한다." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/sme-confirmation-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/sme-confirmation-card-4.webp" width="800" height="391"><img src="/images/articles/sme-confirmation-card-4-m.webp" width="600" height="854" alt="소상공인 상시근로자 계산 예시. 음식점이 매월 정규직 3명과 한 달 60시간 이상 일하는 단시간근로자 2명을 유지했다고 가정하면 3명에 0.5명 곱하기 2명을 더해 상시근로자는 4명이다. 음식점은 그 밖의 업종이라 5명 미만 기준을 충족한다." loading="lazy" decoding="async"></picture></a>
   <figcaption>60시간 이상 단시간근로자는 1명을 0.5명으로 세요.</figcaption>
 </figure>
 

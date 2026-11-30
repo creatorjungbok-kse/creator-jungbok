@@ -163,7 +163,7 @@ localSources:
 ## 중도상환수수료 계산 방법
 
 <figure class="shot">
-  <a href="/images/articles/prepayment-fee-calculator-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/prepayment-fee-calculator-card-1.webp" width="800" height="391"><img src="/images/articles/prepayment-fee-calculator-card-1-m.webp" width="600" height="923" alt="중도상환수수료 계산 방법. 갚는 금액에 수수료율과 남은 일수를 부과기간 일수로 나눈 값을 곱해요. 1억원을 수수료율 0.55%로 1년 뒤에 갚으면 남은 731일을 1,096일로 나눠 366,833원이에요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/prepayment-fee-calculator-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/prepayment-fee-calculator-card-1.webp" width="800" height="391"><img src="/images/articles/prepayment-fee-calculator-card-1-m.webp" width="600" height="986" alt="중도상환수수료 계산 방법. 갚는 금액에 수수료율과 남은 일수를 부과기간 일수로 나눈 값을 곱해요. 1억원을 수수료율 0.55%로 1년 뒤에 갚으면 남은 731일을 1,096일로 나눠 366,833원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>부과기간은 보통 대출 실행일부터 3년이에요.</figcaption>
 </figure>
 

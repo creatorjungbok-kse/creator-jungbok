@@ -103,7 +103,7 @@ localSources:
 ## 월급·연봉별 실수령액 예시
 
 <figure class="shot">
-  <a href="/images/articles/take-home-pay-calculator-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/take-home-pay-calculator-card-1.webp" width="800" height="913"><img src="/images/articles/take-home-pay-calculator-card-1-m.webp" width="600" height="1029" alt="세전 월급 300만원에서 공제가 빠지는 순서. 비과세 없음, 본인 1명, 원천징수 100% 기준으로 세전 월급 3,000,000원에서 4대보험 291,520원, 소득세 74,350원, 지방소득세 7,430원을 빼면 월 실수령액 2,626,700원이에요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/take-home-pay-calculator-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/take-home-pay-calculator-card-1.webp" width="800" height="913"><img src="/images/articles/take-home-pay-calculator-card-1-m.webp" width="600" height="1066" alt="세전 월급 300만원에서 공제가 빠지는 순서. 비과세 없음, 본인 1명, 원천징수 100% 기준으로 세전 월급 3,000,000원에서 4대보험 291,520원, 소득세 74,350원, 지방소득세 7,430원을 빼면 월 실수령액 2,626,700원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>세전 월급 300만원이면 한 달에 2,626,700원을 받아요.</figcaption>
 </figure>
 

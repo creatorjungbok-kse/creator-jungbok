@@ -188,7 +188,7 @@ localSources:
 월급이 오를수록 지원금도 늘다가 **230만원에서 멈춰요.** 월 상한이 고용보험 직원 16,560원·사업주 21,160원, 국민연금 직원·사업주 각 87,400원으로 정해져 있거든요.
 
 <figure class="shot">
-  <a href="/images/articles/durunuri-social-insurance-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/durunuri-social-insurance-card-3.webp" width="800" height="391"><img src="/images/articles/durunuri-social-insurance-card-3-m.webp" width="600" height="816" alt="두루누리 월보수 230만원 공식 예시. 직원 몫은 고용보험 16,560원과 국민연금 87,400원을 더해 월 103,960원이고, 사업주 몫은 고용보험 21,160원과 국민연금 87,400원을 더해 월 108,560원이에요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/durunuri-social-insurance-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/durunuri-social-insurance-card-3.webp" width="800" height="391"><img src="/images/articles/durunuri-social-insurance-card-3-m.webp" width="600" height="854" alt="두루누리 월보수 230만원 공식 예시. 직원 몫은 고용보험 16,560원과 국민연금 87,400원을 더해 월 103,960원이고, 사업주 몫은 고용보험 21,160원과 국민연금 87,400원을 더해 월 108,560원이에요." loading="lazy" decoding="async"></picture></a>
   <figcaption>이 금액이 월 상한이에요.</figcaption>
 </figure>
 
