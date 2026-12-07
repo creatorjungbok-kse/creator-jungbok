@@ -164,6 +164,20 @@ h3 {
 .prose .box--warn { background: var(--color-status-closing-soft); }
 .prose .box--warn .box__title { color: var(--color-status-closing); }
 
+/* 양식 다운로드 */
+.prose .dl { margin: var(--space-5) 0; text-align: center; }
+.prose a.dl__btn {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: 12px;
+  background: var(--color-link);
+  color: var(--color-bg);
+  font-weight: var(--weight-bold);
+  text-decoration: none;
+}
+.prose a.dl__btn:hover { background: var(--color-link-strong); }
+.prose .dl__note { margin: var(--space-2) 0 0; font-size: 0.8125rem; color: var(--color-text-muted, inherit); }
+
 .prose ul,
 .prose ol {
   padding-left: 1.25em;
