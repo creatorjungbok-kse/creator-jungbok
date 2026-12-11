@@ -7,7 +7,7 @@ author: operator
 ymyl: low
 topics: [ai]
 datePublished: 2026-11-29
-dateModified: 2026-11-29
+dateModified: 2026-12-11
 researchedAt: 2026-11-29
 subcategory: software
 contentType: guide
@@ -70,6 +70,9 @@ faq:
     answer: 안드로이드는 휴대폰 설정에서 기본 앱을 검색해 전화 앱을 원래 앱으로 바꿔요. 아이폰은 설정, 앱, 전화, 전화 차단 및 발신자 확인에서 에이닷 전화 수신 정보 안내 및 차단을 꺼요.
   - question: 에이닷 전화 통화가 자꾸 끊겨요.
     answer: 에이닷 전화는 음성망과 데이터망을 함께 써서 신호가 약한 곳이나 3G 환경에서는 음질이 떨어지거나 끊길 수 있어요. 계속되면 앱의 1:1 문의를 이용하세요.
+changelog:
+  - date: 2026-12-11
+    summary: 앱스토어 에이닷 전화 앱 화면 캡처를 넣었어요.
 related: [/digital/ixio/, /digital/clova-note/]
 sourceIds: [local:adot-play, local:adot-ios, local:adot-app, local:adot-news-spam, local:adot-news-all]
 localSources:
@@ -110,6 +113,11 @@ localSources:
 이 글에는 에이닷 전화 설정과 **해제 방법**, 아이폰 통화녹음과 요약을 쓸 수 있는 조건, 오류가 날 때 확인할 것까지 정리했어요.
 
 ## 에이닷 전화 아이폰 통화녹음 되는 조건
+
+<figure class="shot">
+  <a href="/images/articles/adot-phone-shot-1.webp" class="shot__zoom"><img src="/images/articles/adot-phone-shot-1.webp" width="1220" height="372" alt="앱스토어의 에이닷 전화 앱 화면. SK Telecom이 만든 무료 아이폰 전용 유틸리티 앱이고, 평점 4.7에 5.5만 개의 평가가 있어요." loading="lazy" decoding="async"></a>
+  <figcaption>2026년 12월 11일 앱스토어의 에이닷 전화 앱 화면이에요.</figcaption>
+</figure>
 
 <figure class="shot">
   <a href="/images/articles/adot-phone-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/adot-phone-card-1-pc.webp" width="800" height="363"><img src="/images/articles/adot-phone-card-1.webp" width="600" height="966" alt="에이닷 전화 통화녹음 되는 사람. SKT 휴대폰 고객은 아이폰은 에이닷 앱 전화로, 안드로이드는 에이닷 전화 앱으로 녹음과 요약을 모두 써요. 다른 통신사 고객은 아이폰 통화녹음은 안 되고 통화 요약은 계속 쓸 수 있어요." loading="lazy" decoding="async"></picture></a>
