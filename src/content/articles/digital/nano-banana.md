@@ -7,7 +7,7 @@ author: operator
 ymyl: low
 topics: [ai]
 datePublished: 2026-11-22
-dateModified: 2026-11-22
+dateModified: 2026-12-11
 researchedAt: 2026-11-22
 contentType: guide
 contentMode: evergreen
@@ -75,9 +75,18 @@ faq:
     answer: 기준 사진을 먼저 올리고 사진마다 역할을 적어 주면 잘 유지돼요. 다만 구글도 편집을 거듭하면 일관성이 달라질 수 있다고 안내해요.
   - question: 참고 사진은 몇 장까지 넣을 수 있나요?
     answer: 나노바나나 프로 기준으로 최대 14장까지 넣을 수 있어요. 쓰는 곳에 따라 개수가 다를 수 있어요.
+changelog:
+  - date: 2026-12-11
+    summary: 직접 써 본 경험을 넣었어요. 유료로 바꾼 이유, GPT 이미지와 비교, 한글 글씨 결과를 더하고 제미나이 구독 페이지 캡처와 요금제별 제미나이 로고 안내를 넣었어요.
 related: [/digital/chatgpt-free/, /digital/midjourney/]
-sourceIds: [local:nb-gemini, local:nb-where, local:nb-tips]
+sourceIds: [local:nb-gemini, local:nb-where, local:nb-tips, local:nb-pro-kr]
 localSources:
+  - id: local:nb-pro-kr
+    title: 나노 바나나 프로(Nano Banana Pro)를 소개합니다
+    publisher: Google 코리아 블로그
+    url: https://blog.google/intl/ko-kr/company-news/technology/nano-banana-pro/
+    level: S1
+    checkedAt: 2026-12-11
   - id: local:nb-gemini
     title: Gemini AI image generator and photo editor
     publisher: Google
@@ -100,7 +109,7 @@ localSources:
 
 AI로 캐릭터 이미지를 만들다 보면 장면마다 얼굴이 바뀌어서 곤란하죠. 같은 사람처럼 보이게 만드는 게 생각보다 어려워요.
 
-저는 일관된 캐릭터 이미지를 뽑으려고 나노바나나를 써 봤는데, 결과가 꽤 만족스러웠어요. 이 글에는 제미나이에서 무료로 쓰는 법과, 캐릭터를 똑같이 유지하는 요령을 담았어요.
+저는 일관된 캐릭터 이미지를 뽑으려고 나노바나나를 쓰기 시작했는데, 결과가 꽤 만족스러웠어요. 지금도 **제미나이 앱**에서 유료로 쓰고 있어요. 이 글에는 제미나이에서 무료로 쓰는 법과, 캐릭터를 똑같이 유지하는 요령을 담았어요.
 
 ## 나노바나나 무료와 유료 차이
 
@@ -115,6 +124,15 @@ AI로 캐릭터 이미지를 만들다 보면 장면마다 얼굴이 바뀌어�
 - **나노바나나 2.1과 프로:** 구글 AI 요금제. 더 정교하고 생성 한도가 더 많아요
 
 무료로 쓰다가 한도를 넘으면 기본 모델로 바뀌어요. 정확한 횟수는 구글이 공개하지 않아요.
+
+<figure class="shot">
+  <a href="/images/articles/nano-banana-shot-1.webp" class="shot__zoom"><img src="/images/articles/nano-banana-shot-1.webp" width="695" height="372" alt="제미나이 구독 페이지 화면. 무료는 구글 계정당 매월 0원이고, Google AI Plus는 매월 7,500원으로 무료 버전보다 2배 높은 사용량을 줘요." loading="lazy" decoding="async"></a>
+  <figcaption>2026년 12월 11일 제미나이 구독 페이지예요. 더 위 요금제로 Pro와 Ultra가 있어요.</figcaption>
+</figure>
+
+저는 무료로 쓸 때 이미지 **오른쪽 아래에 붙는 제미나이 마크**가 계속 신경 쓰였어요. 그래서 결국 유료로 결제해 버렸어요 ㅎㅎ 퀄리티는 정말 만족스러웠어요.
+
+<div class="box box--tip"><span class="box__title">마크 때문에 결제를 고민한다면</span>구글 안내로는 무료와 <strong>구글 AI 프로</strong> 이미지에도 제미나이 로고가 붙고, <strong>울트라</strong> 구독자 결과물에는 붙지 않아요. 마크를 없애는 게 목적이라면 결제 전에 요금제를 꼭 확인하세요.</div>
 
 ## 나노바나나 무료 사용법
 
@@ -145,5 +163,15 @@ AI로 캐릭터 이미지를 만들다 보면 장면마다 얼굴이 바뀌어�
 - 캐릭터는 그대로 두고 **장면만** 바꿔 달라고 해요
 
 나노바나나 프로는 참고 사진을 최대 14장까지 넣을 수 있어요. 다만 구글도 편집을 여러 번 거치면 일관성이 달라질 수 있다고 안내하니, 중간중간 기준 사진을 다시 넣어 주면 좋아요.
+
+## 나노바나나와 GPT 이미지 비교
+
+저는 지금 **GPT 이미지**와 나노바나나를 번갈아 가며 쓰고 있어요. 전체적인 결과는 GPT가 조금 더 괜찮다고 느낄 때도 있어요.
+
+그런데 **한국 느낌**이 나는 이미지는 나노바나나가 더 잘 만들어 줬어요.
+
+**한글 글씨**도 나노바나나가 확실히 잘 넣어 줘요. 요즘은 GPT도 한글을 꽤 잘 쓰지만, 저는 제미나이 쪽이 조금 더 낫다고 느꼈어요.
+
+솔직히 둘 다 좋아서, 만들 이미지에 맞춰 골라 쓰면 돼요. 한국적인 장면이나 한글 문구가 들어가는 이미지라면 나노바나나부터 써 보세요.
 
 다른 이미지 AI와 비교하고 싶다면 [챗GPT 무료](/digital/chatgpt-free/)와 [미드저니](/digital/midjourney/) 글도 같이 보세요. 오늘은 캐릭터 기준 사진 한 장부터 만들어 보세요!
