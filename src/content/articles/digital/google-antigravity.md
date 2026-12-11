@@ -7,7 +7,7 @@ author: operator
 ymyl: low
 topics: [ai]
 datePublished: 2026-11-29
-dateModified: 2026-11-29
+dateModified: 2026-12-11
 researchedAt: 2026-11-29
 subcategory: software
 contentType: guide
@@ -70,6 +70,9 @@ faq:
     answer: 내 폴더의 .gemini 안에 GEMINI.md 파일을 만들고 항상 한국어로 답해 달라고 적으면 모든 프로젝트에서 한국어로 답을 받을 수 있어요.
   - question: 회사 구글 계정으로도 쓸 수 있나요?
     answer: Google AI Pro와 Ultra는 개인 구글 계정만 돼요. 회사 계정은 구글 클라우드의 기업용 요금제를 써야 해요.
+changelog:
+  - date: 2026-12-11
+    summary: 직접 써 본 경험을 넣었어요. 게임 앱을 만들어 본 과정, 오류를 잡느라 걸린 시간, 클로드 코드로 옮긴 이유를 더하고 요금 페이지 캡처를 넣었어요.
 related: [/digital/claude-code/, /digital/gemini-pricing/]
 sourceIds: [local:ag-download, local:ag-pricing, local:ag-start, local:ag-rules, local:ag-googleone]
 localSources:
@@ -106,6 +109,8 @@ localSources:
 ---
 
 구글이 만든 AI 코딩 도구라는데, 개발자가 아니어도 쓸 수 있을까요? 설치는 어떻게 하는지, 영어 답변을 한국어로 바꿀 수 있는지 궁금해서 찾아보셨을 거예요.
+
+저는 개발자가 아닌데도 안티그래비티로 **게임 앱**을 하나 만들어 봤어요.
 
 이 글에는 구글 안티그래비티 **설치와 사용법**, 답변을 한국어로 받는 **한글 설정**, 무료와 유료 요금 가격까지 정리했어요.
 
@@ -150,6 +155,18 @@ localSources:
 
 이 파일은 모든 프로젝트에 **늘 적용**돼요. 특정 프로젝트에만 쓰고 싶다면 그 프로젝트 폴더에 같은 이름의 파일을 두면 돼요.
 
+## 안티그래비티로 게임 앱 만들어 보니
+
+저는 안티그래비티를 유료로 쓰면서 **미토스 블록**이라는 게임 앱을 만들어 봤어요. 아주 간단한 게임이라, 개발자가 아닌 저도 그나마 쉽게 만들 수 있었어요.
+
+문제는 다 만든 다음이었어요. 오류가 생겨도 제가 **어디가 문제인지** 잡아내질 못해서, 한 달 동안 씨름했어요ㅠㅠ
+
+한글 설정도 해 뒀는데, 한국어로 지시해도 당연히 잘 알아들었어요.
+
+지금은 **클로드 코드**로 넘어왔어요. 코딩할 때는 클로드 코드가 훨씬 더 쓰기 편했어요.
+
+<div class="box box--tip"><span class="box__title">개발자가 아니라면</span>간단한 앱은 금방 만들어져도, 오류를 고치는 데 시간이 더 걸릴 수 있어요. 처음엔 기능을 작게 잡고 하나씩 늘려 가세요.</div>
+
 ## 안티그래비티 요금 가격
 
 <figure class="shot">
@@ -166,6 +183,11 @@ localSources:
 | 개인 무료 | 0원 | 매주 충전 |
 | Google AI Pro | 29,000원 | 5시간마다 충전 |
 | Google AI Ultra | 119,000원부터 | 가장 많음 |
+
+<figure class="shot">
+  <a href="/images/articles/google-antigravity-shot-1.webp" class="shot__zoom"><img src="/images/articles/google-antigravity-shot-1.webp" width="685" height="570" alt="안티그래비티 요금 페이지 화면. 개인용은 월 0달러로 앱, CLI, IDE 확장 프로그램을 쓰고 매주 기본 할당량이 갱신돼요. Google AI Pro는 5시간마다 갱신되는 더 넉넉한 할당량을 줘요." loading="lazy" decoding="async"></a>
+  <figcaption>2026년 12월 11일 안티그래비티 요금 페이지예요. 위로 Ultra와 비즈니스 요금제가 더 있어요.</figcaption>
+</figure>
 
 Pro와 Ultra는 **개인 구글 계정**만 쓸 수 있어요. 회사 계정은 구글 클라우드의 기업용 요금제를 써야 해요.
 

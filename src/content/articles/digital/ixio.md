@@ -7,7 +7,7 @@ author: operator
 ymyl: low
 topics: [ai]
 datePublished: 2026-11-29
-dateModified: 2026-11-29
+dateModified: 2026-12-11
 researchedAt: 2026-11-29
 subcategory: software
 contentType: guide
@@ -65,6 +65,9 @@ faq:
     answer: 최근 기록에서 통화 요약을 누르면 녹음을 들을 수 있어요. 더보기(···)를 누르면 녹음 파일 저장과 대화 내용 저장이 나와요.
   - question: 익시오를 지우면 녹음은 어떻게 되나요?
     answer: 앱을 지우면 녹음도 같이 지워져요. 지우기 전이나 폰을 바꾸기 전에 설정의 일반 설정에서 백업 및 복원을 해 두세요.
+changelog:
+  - date: 2026-12-11
+    summary: 앱스토어 익시오 앱 화면 캡처를 넣었어요.
 related: [/digital/clova-note/, /digital/pickle-ai/]
 sourceIds: [local:ixio-appstore]
 localSources:
@@ -116,6 +119,11 @@ SKT나 KT를 쓰고 있다면 익시오에 가입할 수 없어요. U+ 망을 �
 녹음 파일 저장은 소리를, 대화 내용 저장은 글로 바뀐 통화 내용을 남겨요. 둘 다 필요하면 하나씩 저장하면 돼요.
 
 ## 익시오 주요 기능
+
+<figure class="shot">
+  <a href="/images/articles/ixio-shot-1.webp" class="shot__zoom"><img src="/images/articles/ixio-shot-1.webp" width="1220" height="372" alt="앱스토어의 익시오 앱 화면. LG Uplus가 만든 무료 AI 통화 앱이에요." loading="lazy" decoding="async"></a>
+  <figcaption>2026년 12월 11일 앱스토어의 익시오 앱 화면이에요.</figcaption>
+</figure>
 
 통화녹음 말고도 쓸 만한 기능이 많아요.
 
