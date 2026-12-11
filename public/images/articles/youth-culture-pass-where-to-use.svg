@@ -12,7 +12,7 @@
 <rect x="40" y="352" width="14" height="222" rx="7" fill="#f4b400"/>
 <text x="80" y="406" font-size="30" font-weight="800" fill="#1d1b19">영화</text>
 <text x="80" y="452" font-size="26" fill="#1d1b19">메가박스, CGV, 롯데시네마</text>
-<text x="80" y="496" font-size="26" fill="#1d1b19">수도권 2회, 비수도권 4회</text>
+<text x="80" y="496" font-size="26" fill="#1d1b19">수도권 3회, 비수도권 5회</text>
 <text x="80" y="540" font-size="26" fill="#1d1b19">본인 티켓 1매만</text>
 <rect x="40" y="598" width="720" height="222" rx="22" fill="#fff" stroke="#1d1b19" stroke-width="4"/>
 <rect x="40" y="598" width="14" height="222" rx="7" fill="#f4b400"/>

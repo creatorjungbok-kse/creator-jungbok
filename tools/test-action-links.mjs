@@ -57,3 +57,11 @@ test('예외 호스트: 등록된 정확한 호스트만', () => {
   assert.match(hostExceptionProblem('https://a.kr') ?? '', /형식/);
   assert.equal(hostExceptionProblem('form.test-city.kr'), undefined);
 });
+
+test('기관 사이트 안내 문구는 지원·혜택 글에만 붙인다 (재직증명서·AI 도구 글에 잘못 뜨던 문제)', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const src = await readFile(new URL('../src/components/ActionLinks.astro', import.meta.url), 'utf8');
+  const line = src.split('\n').find((l) => l.includes('해당 기관 사이트에서 진행됩니다'));
+  assert.ok(line, '안내 문구 줄이 있어야 한다');
+  assert.match(line, /isBenefit\s*&&/, '안내 문구는 isBenefit 조건 안에서만 보여야 한다');
+});

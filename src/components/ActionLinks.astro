@@ -40,7 +40,7 @@ const isBenefit = status !== undefined;
     }
   </ul>
   {methods && methods.length > 0 && <p class="action-links__methods">신청 방법: {methods.join(' · ')}</p>}
-  <p class="action-links__note">신청·확인은 해당 기관 사이트에서 진행됩니다.</p>
+  {isBenefit && <p class="action-links__note">신청·확인은 해당 기관 사이트에서 진행됩니다.</p>}
 </section>
 
 <style>

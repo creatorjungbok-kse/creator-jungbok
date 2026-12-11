@@ -2,7 +2,7 @@
 title: 2026 청년문화예술패스 신청 자격과 사용처 영화 공연 도서 사용법
 cardTitle: 청년문화예술패스 신청 사용
 seoTitle: 청년문화예술패스 신청 자격과 사용처 사용법
-description: 청년문화예술패스는 2006·2007년생만 신청할 수 있습니다. 11월 30일 마감 전 신청법과 영화 1인 1매 규칙, 책 한도를 정리했습니다.
+description: 청년문화예술패스 2026년 신규 신청은 12월 10일 최종 마감됐습니다. 이미 받은 포인트를 12월 31일까지 쓰는 법과 늘어난 영화 횟수, 공연 미리 결제 규칙을 정리했습니다.
 subcategory: grants
 contentMode: timely
 primaryQuery: 청년문화예술패스
@@ -24,12 +24,12 @@ synonyms:
   - 청년문화예술패스 신청기간
   - 청년문화예술패스 교보문고
   - 청년문화패스
-summary: 2006·2007년생은 2026년 11월 30일까지 청년문화예술패스 추가 발급을 신청할 수 있고, 받은 지원금(수도권 15만원·비수도권 20만원)은 12월 31일까지 써야 합니다. 다만 지자체 예산이 확보된 지역만 발급되고 지역 예산이 먼저 떨어지면 그 지역은 11월 30일 전에 마감되므로, 신청 전에 내 지역이 지금 발급 중인지부터 확인하세요.
+summary: 2026년 청년문화예술패스 신규 신청은 12월 10일 최종 마감으로 끝났어요. 이미 받은 포인트(수도권 15만원·비수도권 20만원)는 12월 31일까지 결제해야 하고, 공연·전시는 2027년 2월 28일까지 보는 표를 12월 31일까지 미리 결제할 수 있어요. 11월 23일부터 영화는 수도권 3회, 비수도권 5회까지로 늘었어요.
 thumbnail: /images/thumbnails/youth-culture-pass.webp
 ogImage: /images/og/youth-culture-pass.png
 datePublished: 2026-10-10
-dateModified: 2026-10-28
-researchedAt: 2026-10-27
+dateModified: 2026-12-11
+researchedAt: 2026-12-11
 author: operator
 topics: [culture]
 audience: [youth]
@@ -63,9 +63,9 @@ program:
   application:
     mode: period
     start: 2026-08-10
-    end: 2026-11-30
+    end: 2026-12-10
     methods:
-      - 청년문화예술패스 누리집 회원가입·로그인 → 본인인증 후 온라인 신청 → 신청자격 검증 → 발급(신청순)
+      - 청년문화예술패스 누리집 회원가입·로그인 → 본인인증 후 온라인 신청 → 신청자격 검증 → 발급(선착순)
     documents:
       - 본인인증 수단(휴대전화, 공동인증서, 아이핀 중 하나)
     officialUrl: https://youthculturepass.or.kr/
@@ -73,10 +73,10 @@ program:
   validFrom: 2026-08-10
   validTo: 2026-12-31
   statusNote:
-    text: 지역 예산 소진 시 조기 마감 · 신청 전 지역 상태 확인
-    sourceId: local:ycp-apply
-  lastStatusCheckedAt: 2026-10-27
-  officialSourceIds: [local:ycp-guide, local:ycp-faq, local:mcst-0810, local:ycp-apply, local:ycp-closed, local:ycp-reopen, local:ycp-book]
+    text: 2026년 신규 신청은 12월 10일 최종 마감 · 이미 받은 포인트는 12월 31일까지 결제
+    sourceId: local:ycp-third
+  lastStatusCheckedAt: 2026-12-11
+  officialSourceIds: [local:ycp-guide, local:ycp-faq, local:mcst-0810, local:ycp-apply, local:ycp-closed, local:ycp-reopen, local:ycp-book, local:ycp-third, local:ycp-change]
 actionLinks:
   - org: 청년문화예술패스
     action: application
@@ -84,7 +84,7 @@ actionLinks:
     sourceId: local:ycp-main
   - org: 한국문화예술위원회
     action: check
-    purpose: 우리 지역 마감 여부 공지 보기
+    purpose: 사용 기한과 변경 내용 공지 보기
     url: https://youthculturepass.or.kr/kr/bbs/list.do?bbsId=B0000011&menuSn=204977
     sourceId: local:ycp-notice
   - org: 문화체육관광부
@@ -93,12 +93,14 @@ actionLinks:
     url: https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22640
     sourceId: local:mcst-0810
 notes:
-  - 전국 신청기간은 11월 30일까지지만, 지역별 예산이 먼저 소진되면 그 지역은 조기 마감됩니다. 반대로 추경 예산이 생겨 다시 열리는 지역도 있습니다.
-  - 영화는 수도권 2회·비수도권 4회까지, 도서는 수도권 5만원·비수도권 7만원까지만 쓸 수 있습니다.
-  - 공연·전시·영화는 결제일이 아니라 관람일 기준입니다. 2027년 날짜 공연을 예매하면 쓸 수 없습니다.
+  - 2026년 신규 신청은 12월 10일 최종 마감됐습니다. 11월 23일과 12월 1일 두 차례 지역별로 추가 발급했고 선착순으로 마감했습니다.
+  - 11월 23일부터 영화는 수도권 3회·비수도권 5회까지, 도서는 수도권 5만원·비수도권 7만원까지 쓸 수 있습니다.
+  - 모든 분야 결제 마감일은 12월 31일입니다. 공연·전시는 2027년 2월 28일까지 관람하는 표를 12월 31일까지 미리 결제할 수 있고, 영화는 결제와 관람 모두 12월 31일까지입니다.
   - 지원금을 쓰려면 협력판매처에도 회원가입과 본인인증을 먼저 해야 합니다.
 related: [/benefits/culture-nuri-card/]
 changelog:
+  - date: 2026-12-11
+    summary: 12월 10일 최종 마감과 11월 23일·12월 1일 추가 발급 일정, 늘어난 영화 횟수(수도권 3회·비수도권 5회), 공연·전시 2027년 2월 28일 관람분 미리 결제 규칙을 누리집 공지 기준으로 고치고, 신규 신청이 끝난 지금 할 일을 맨 앞에 정리했습니다. 누리집 안내 화면 캡처를 넣었습니다.
   - date: 2026-10-28
     summary: 내용은 그대로 두고 읽기 쉽게 다시 정리했습니다. 문단을 짧게 나누고, 신청 순서·분야별 협력판매처와 한도·12월 31일 사용기한 기준 그림 3개와 영화 예매 규칙 표를 넣었습니다.
   - date: 2026-10-27
@@ -120,6 +122,18 @@ faq:
     answer: 청년문화예술패스 누리집에 로그인한 뒤 마이페이지에서 확인할 수 있어요. 문의는 고객센터 1577-1968(평일 9시부터 18시까지, 점심시간 제외)로 하면 돼요.
 sourceIds: [local:mcst-0904]
 localSources:
+  - id: local:ycp-third
+    title: 청년문화예술패스 추가 발급 안내(1차 발급 지역 11.23, 2차 발급 지역 12.01)
+    publisher: 한국문화예술위원회
+    url: https://youthculturepass.or.kr/kr/bbs/view.do?bbsId=B0000011&menuSn=204977&pstSn=9930
+    level: S1
+    checkedAt: 2026-12-11
+  - id: local:ycp-change
+    title: 2026년 청년문화예술패스 이용 변경 내용 안내(11/23부터 적용)
+    publisher: 한국문화예술위원회
+    url: https://youthculturepass.or.kr/kr/bbs/view.do?bbsId=B0000011&menuSn=204977&pstSn=10011
+    level: S1
+    checkedAt: 2026-12-11
   - id: local:ycp-guide
     title: 청년문화예술패스 사용안내(이용 안내·티켓 예매·도서 구매 안내)
     publisher: 한국문화예술위원회
@@ -182,29 +196,27 @@ localSources:
     checkedAt: 2026-10-10
 ---
 
-## 지금 우리 지역에서 신청할 수 있나
+## 신청은 끝났어요 지금 할 일
 
-전국 신청기간은 11월 30일까지예요. 다만 지역 예산이 먼저 소진되면 조기 마감될 수 있어서, 내 지역이 지금 발급 중인지부터 확인해야 해요.
+2026년 청년문화예술패스 **신규 신청은 12월 10일(목)에 최종 마감**됐어요.
 
-| 구분 | 내용 |
+원래 신청기간은 11월 30일까지였는데요. 그 뒤로 지역별 추가 발급이 한 번 더 열렸어요. 11월 23일(월)에 1차 지역, 12월 1일(화)에 2차 지역이 열렸고, 선착순으로 12월 10일에 마감됐어요.
+
+<figure class="shot">
+  <a href="/images/articles/youth-culture-pass-shot-1.webp" class="shot__zoom"><img src="/images/articles/youth-culture-pass-shot-1.webp" width="820" height="500" alt="청년문화예술패스 누리집 안내 화면. 2006~2007년생 최대 20만원, 지역별 발급 일정은 1차 2026년 11월 23일, 2차 12월 1일이고 선착순 최종 마감일은 12월 10일이에요. 옆에는 12월 8일부터 17일까지 지원금 전액 사용 이벤트 안내가 있어요." loading="lazy" decoding="async"></a>
+  <figcaption>2026년 12월 11일 청년문화예술패스 누리집 화면이에요.</figcaption>
+</figure>
+
+이미 발급받았다면 지금부터는 **남은 포인트를 쓰는 일**만 남았어요.
+
+| 지금 할 일 | 기한 |
 |---|---|
-| 전국 최종 신청기한 | 2026년 8월 10일(월) 10시부터 11월 30일(월)까지, 신청순 발급 |
-| 지역별 실제 상태 | 지자체 예산이 확보된 지역만 발급하고, 지역 예산이 소진되면 그 지역은 11월 30일 전이라도 마감 |
+| 남은 금액 확인 | 누리집 로그인 → 마이페이지 |
+| 영화 예매·관람 | 결제와 관람 모두 <mark>12월 31일</mark>까지 |
+| 책 구매 | 결제(구매) 12월 31일까지 |
+| 공연·전시 예매 | 2027년 2월 28일까지 보는 표를 12월 31일까지 미리 결제 |
 
-청년문화예술패스는 지자체 예산이 있어야 발급되는 구조예요. 그래서 같은 날이라도 지역마다 신청 가능 여부가 달라요.
-
-실제로 누리집은 9월 11일 15시 기준으로 예산이 소진되어 마감된 지역 목록을 공지했어요.
-
-반대로 1차 예산이 소진됐던 인천광역시, 충남 홍성군, 충남 청양군은 추경 예산이 확보되어 10월 1일(목) 10시부터 추가 발급을 하는 것으로 안내됐고요.
-
-### 내 지역 상태 확인하는 법
-
-마감·재개 지역은 계속 바뀔 수 있어서 이 글에는 지역 목록을 따로 적지 않았어요. 내 지역 상태는 이렇게 확인하세요.
-
-1. 청년문화예술패스 누리집 **공지사항**에서 '추가 발급 마감 지역 안내'와 '추경 예산 확보 지역 추가 발급 안내'를 열어 첨부파일에서 내 시·군·구를 찾습니다.
-2. 확인이 어렵다면 고객센터 **1577-1968**(평일 9시부터 18시까지, 점심시간 제외)에 문의합니다.
-
-지역은 **신청할 때의 주민등록 거주지**를 기준으로 정해져요.
+12월 31일이 지나면 남은 포인트는 쓸 수 없어요. 연말엔 영화관 좌석도 금방 차니까, 미뤄 둔 영화가 있다면 이번 주 안에 예매해 두는 게 마음 편해요.
 
 ## 누가 받을 수 있나
 
@@ -235,8 +247,8 @@ localSources:
 ## 누리집 회원가입과 신청 방법
 
 <figure class="shot">
-  <a href="/images/articles/youth-culture-pass-apply-steps.svg" class="shot__zoom"><img src="/images/articles/youth-culture-pass-apply-steps.svg" width="800" height="920" alt="청년문화예술패스 신청 순서 5단계. 1단계 누리집(youthculturepass.or.kr) 회원가입·로그인, 2단계 휴대전화·공동인증서·아이핀 중 하나로 본인인증 후 온라인 신청, 3단계 신청자격 검증, 4단계 따로 내는 서류 없이 청년문화예술패스 발급, 5단계 판매처에도 회원가입과 본인인증을 먼저 한 뒤 협력판매처에서 사용한다는 내용입니다. 11월 30일까지 신청순으로 발급됩니다." loading="lazy" decoding="async"></a>
-  <figcaption>누리집에서 신청하고, 발급되면 협력판매처에서 온라인으로 써요.</figcaption>
+  <a href="/images/articles/youth-culture-pass-apply-steps.svg" class="shot__zoom"><img src="/images/articles/youth-culture-pass-apply-steps.svg" width="800" height="920" alt="청년문화예술패스 신청 순서 5단계. 1단계 누리집(youthculturepass.or.kr) 회원가입·로그인, 2단계 휴대전화·공동인증서·아이핀 중 하나로 본인인증 후 온라인 신청, 3단계 신청자격 검증, 4단계 따로 내는 서류 없이 청년문화예술패스 발급, 5단계 판매처에도 회원가입과 본인인증을 먼저 한 뒤 협력판매처에서 사용한다는 내용입니다. 2026년 신청은 12월 10일에 최종 마감됐습니다." loading="lazy" decoding="async"></a>
+  <figcaption>다음 발급이 열리면 이 순서대로 신청해요.</figcaption>
 </figure>
 
 1. 청년문화예술패스 누리집(youthculturepass.or.kr) 회원가입·로그인
@@ -252,14 +264,14 @@ localSources:
 ## 어디에, 얼마까지 쓸 수 있나
 
 <figure class="shot">
-  <a href="/images/articles/youth-culture-pass-where-to-use.svg" class="shot__zoom"><img src="/images/articles/youth-culture-pass-where-to-use.svg" width="800" height="860" alt="청년문화예술패스 분야별 협력판매처와 한도. 공연·전시는 티켓링크, 멜론티켓, NOL 티켓, YES24 티켓에서 지원금 안에서 쓰고, 영화는 메가박스, CGV, 롯데시네마에서 수도권 2회, 비수도권 4회까지 본인 티켓 1매만 쓰며, 도서는 서점ON, YES24 도서에서 수도권 5만원, 비수도권 7만원까지 배송비를 포함해 주문 1건에 1권씩 쓴다는 내용입니다." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/youth-culture-pass-where-to-use.svg" class="shot__zoom"><img src="/images/articles/youth-culture-pass-where-to-use.svg" width="800" height="860" alt="청년문화예술패스 분야별 협력판매처와 한도. 공연·전시는 티켓링크, 멜론티켓, NOL 티켓, YES24 티켓에서 지원금 안에서 쓰고, 영화는 메가박스, CGV, 롯데시네마에서 수도권 3회, 비수도권 5회까지 본인 티켓 1매만 쓰며, 도서는 서점ON, YES24 도서에서 수도권 5만원, 비수도권 7만원까지 배송비를 포함해 주문 1건에 1권씩 쓴다는 내용입니다." loading="lazy" decoding="async"></a>
   <figcaption>영화는 횟수, 도서는 금액에 따로 한도가 있어요.</figcaption>
 </figure>
 
 | 분야 | 협력판매처 | 한도 |
 |---|---|---|
 | 공연·전시 | 티켓링크, 멜론티켓, NOL 티켓, YES24 티켓 | 지원금 안에서 |
-| 영화 | 메가박스, CGV, 롯데시네마 | 수도권 2회, 비수도권 4회 |
+| 영화 | 메가박스, CGV, 롯데시네마 | 수도권 3회, 비수도권 5회 |
 | 도서 | 서점ON, YES24 도서 | 수도권 5만원, 비수도권 7만원 |
 
 도서 한도는 9월 1일부터 수도권 3만원→5만원, 비수도권 4만원→7만원으로 올랐고, 12월 31일까지 적용돼요. 도서는 이번 추가 발급부터 새로 들어간 분야예요.
@@ -284,7 +296,7 @@ localSources:
 
 | 규칙 | 내용 |
 |---|---|
-| 횟수 제한 | 수도권(서울·경기·인천) 발급자는 2회, 비수도권은 4회까지. 관람 지역이 아니라 발급받을 때 주소로 정해지고, 횟수를 다 쓰면 더는 영화에 포인트를 쓸 수 없음 |
+| 횟수 제한 | 11월 23일부터 수도권(서울·경기·인천) 발급자는 3회, 비수도권은 5회까지(전에는 2회, 4회). 관람 지역이 아니라 발급받을 때 주소로 정해지고, 횟수를 다 쓰면 더는 영화에 포인트를 쓸 수 없음 |
 | 2매 불가 | 친구나 가족 표는 포인트로 낼 수 없음 |
 | 다른 지역 영화관 | 다른 지역 영화관에서도 사용 가능(해외 불가) |
 | 안 되는 상영물 | 영화진흥위원회 영화코드가 없는 스포츠 중계, 공연 실황 같은 특별 콘텐츠는 예매 불가 |
@@ -296,7 +308,7 @@ localSources:
 3. 좌석 1매를 고르고 결제 단계에서 포인트를 씁니다. 포인트는 10원 단위로 쓸 수 있고, 잔액보다 비싸면 나머지를 본인 돈으로 함께 결제할 수 있습니다.
 4. 티켓은 관람 당일 현장에서 신분증으로 본인 확인 후 받습니다. 대리 수령은 안 됩니다.
 
-관람일이 정해지지 않은 상시 전시 중 종료일이 2027년인 전시는 예매할 수 없어요.
+2027년 2월 28일보다 뒤에 보는 공연·전시는 포인트로 결제할 수 없어요.
 
 ## 책 구매 방법과 도서 한도
 
@@ -320,16 +332,17 @@ localSources:
 
 ## 12월 31일까지 쓰는 법
 
-**사용기간**은 발급일부터 **2026년 12월 31일 목요일**까지예요. 그런데 분야마다 기준이 되는 날짜가 달라요.
+모든 분야 **결제 마감일은 2026년 12월 31일 목요일**이에요. 11월 23일부터는 공연·전시만 조금 달라졌어요.
 
 <figure class="shot">
-  <a href="/images/articles/youth-culture-pass-deadline.svg" class="shot__zoom"><img src="/images/articles/youth-culture-pass-deadline.svg" width="800" height="728" alt="청년문화예술패스 사용기한 기준. 사용기간은 2026년 12월 31일 목요일까지이고, 공연·전시·영화는 관람일 기준이라 관람일이 2027년이면 쓸 수 없으며, 도서는 결제일 기준이고, 남은 잔액은 자동으로 반납되어 다음 해로 이월되지 않으니 누리집 마이페이지에서 확인하라는 내용입니다." loading="lazy" decoding="async"></a>
-  <figcaption>공연·전시·영화는 관람일, 도서는 결제일이 기준이에요.</figcaption>
+  <a href="/images/articles/youth-culture-pass-deadline.svg" class="shot__zoom"><img src="/images/articles/youth-culture-pass-deadline.svg" width="800" height="728" alt="청년문화예술패스 사용기한 기준. 결제는 2026년 12월 31일까지이고, 공연·전시는 2027년 2월 28일 관람분까지 12월 31일까지 미리 결제할 수 있으며, 영화와 도서는 12월 31일까지 써야 하고, 남은 잔액은 자동으로 반납되어 다음 해로 이월되지 않으니 누리집 마이페이지에서 확인하라는 내용입니다." loading="lazy" decoding="async"></a>
+  <figcaption>결제는 모두 12월 31일까지, 공연·전시는 2월 관람분까지 미리 살 수 있어요.</figcaption>
 </figure>
 
-- 공연·전시·영화는 **관람일 기준**이에요. 12월에 결제했더라도 관람일이 2027년이면 쓸 수 없으니, 관람일까지 12월 31일 안으로 잡으세요.
+- **공연·전시**는 2027년 2월 28일까지 관람하는 표를 12월 31일까지 **미리 결제**할 수 있어요. 다만 2027년 1월 이후에 취소하면 포인트는 돌아오지 않고 사라져요.
+- **영화**는 결제와 관람 모두 12월 31일까지예요.
 - 이미 예매한 관람 시간의 **앞뒤 1시간 안**에 볼 수 있는 다른 공연·전시·영화는 추가로 예매할 수 없어요. 예를 들어 14시 공연을 예매했다면 같은 날 13시부터 15시 사이 작품은 더 예매할 수 없어요.
-- 도서는 **결제일 기준**이에요. 12월 31일까지 쓰지 않은 잔액은 자동으로 반납되고 다음 해로 이월되지 않아요.
+- **도서**는 12월 31일까지 결제(구매)하면 돼요. 12월 31일까지 쓰지 않은 잔액은 다음 해로 이월되지 않아요.
 - 남은 금액은 누리집 **마이페이지**에서 확인해요.
 
 ## 2027년에는 '청년문화패스'로 바뀔 예정
@@ -350,7 +363,7 @@ localSources:
 | 수도권 | 15만원 | 10만원 |
 | 비수도권 | 20만원 | 15만원 |
 
-예산안은 국회 심의를 거쳐 확정되니까, 2027년 내용은 확정 공고가 나오면 이 글에 반영할게요.
+예산안은 국회 심의를 거쳐 확정돼요. 최종 지원액과 신청 시기는 2027년 공고에서 꼭 확인하세요.
 
 ## 문화비 지원 제도 함께 보기
 
