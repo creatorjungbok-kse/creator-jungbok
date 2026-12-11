@@ -7,7 +7,7 @@ author: operator
 ymyl: low
 topics: [ai]
 datePublished: 2026-11-21
-dateModified: 2026-11-21
+dateModified: 2026-12-11
 researchedAt: 2026-11-21
 subcategory: ai
 contentType: guide
@@ -74,6 +74,9 @@ faq:
     answer: 왼쪽 아래 메뉴의 Credits를 누르면 남은 크레딧과 사용 내역을 볼 수 있어요.
   - question: 젠스파크 해지하면 바로 끊기나요?
     answer: 아니요. 결제한 기간이 끝날 때까지는 그대로 쓰고, 그 뒤에 무료 플랜으로 바뀌어요. 구독 크레딧은 다음 결제 기간으로 넘어가지 않아요.
+changelog:
+  - date: 2026-12-11
+    summary: 직접 만든 경험을 넣었어요. 사업계획서와 제안서 PPT 20장 정도를 만들어 본 결과물 수준과 손본 부분, 어떤 사람에게 맞는지를 더했어요.
 related: [/digital/chatgpt-free/, /digital/claude-pricing/]
 sourceIds: [local:gs-plans, local:gs-credits, local:gs-slides]
 localSources:
@@ -99,7 +102,7 @@ localSources:
 
 발표 자료 만들 때마다 PPT 디자인에 시간이 너무 오래 걸리죠. 그래서 요즘 AI로 PPT 만들어 주는 젠스파크를 많이들 찾아요.
 
-저는 PPT 때문에 젠스파크를 유료로 한 달 정도 써 봤어요. 퀄리티는 꽤 괜찮았어요.
+저는 **사업계획서**와 **제안서** PPT 때문에 젠스파크를 유료로 한 달 정도 써 봤어요. 퀄리티는 꽤 괜찮았어요.
 
 지금은 클로드와 GPT가 PPT도 워낙 잘 만들어 줘서 클로드로 옮겼지만, 젠스파크도 나쁘지 않았어요.
 
@@ -108,8 +111,8 @@ localSources:
 ## 젠스파크 무료 크레딧과 구독료
 
 <figure class="shot">
-  <a href="/images/articles/genspark-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/genspark-card-1.webp" width="800" height="455"><img src="/images/articles/genspark-card-1-m.webp" width="600" height="730" alt="젠스파크 요금제. 무료는 하루 100크레딧으로 0달러, 플러스는 월 1만 크레딧부터 월 24.99달러, 프로는 월 12만5천 크레딧부터 월 249.99달러예요." loading="lazy" decoding="async"></picture></a>
-  <figcaption>연간 결제하면 플러스는 월 19.99달러예요.</figcaption>
+  <a href="/images/articles/genspark-shot-1.webp" class="shot__zoom"><img src="/images/articles/genspark-shot-1.webp" width="900" height="320" alt="젠스파크 고객센터 요금표 화면. Free 0달러, Plus 월 24.99달러(연간 월 19.99달러), Pro 월 249.99달러(연간 월 199.99달러), Team 시트당 월 40달러, Enterprise 맞춤형이에요." loading="lazy" decoding="async"></a>
+  <figcaption>2026년 12월 11일 젠스파크 고객센터의 요금표예요.</figcaption>
 </figure>
 
 젠스파크는 무료로 **하루 100크레딧**을 줘요. 다만 평생 받을 수 있는 양에 한도가 있어서, 그걸 다 쓰면 매일 충전이 멈춰요.
@@ -134,6 +137,13 @@ localSources:
 4. 위쪽 **Export**를 눌러 PPTX, PDF, 구글 슬라이드 중 하나로 내보내요
 
 처음 만들 때 **프로페셔널**과 **크리에이티브** 중 스타일을 골라요. 이건 나중에 못 바꾸니 처음에 신중하게 고르세요.
+
+저는 이렇게 사업계획서와 제안서를 **20장 정도** 만들어 봤는데, 생각보다 잘 나와서 놀랐어요! 결과물이 거의 그대로 쓸 수 있는 수준이었고, 제가 손본 건 디자인 몇 군데 정도였어요.
+
+<div class="box box--tip">
+<span class="box__title">젠스파크가 잘 맞는 작업</span>
+장수가 많고 구성이 중요한 사업계획서, 제안서 같은 큰 작업에서 특히 좋았어요. 한두 장짜리 간단한 자료라면 무료 도구로도 충분해요.
+</div>
 
 <div class="box box--warn"><span class="box__title">주의</span>무료 플랜은 발표하기와 링크 공유만 되고 파일로 내려받기는 안 돼요. PPT 파일이 꼭 필요하다면 유료 플랜이 필요해요.</div>
 
@@ -160,4 +170,4 @@ AI 슬라이드는 한 장마다 크레딧이 들어요. **스탠다드**는 한
 - 남은 크레딧은 왼쪽 아래 **Credits**에서 볼 수 있어요
 - 해지해도 결제한 기간 끝까지는 쓸 수 있어요. 대신 남은 구독 크레딧은 **다음 달로 넘어가지 않아요**
 
-한 달 써 보고 결정해도 늦지 않아요. 다른 AI와 비교하고 싶다면 [챗GPT 무료](/digital/chatgpt-free/)와 [클로드 요금제](/digital/claude-pricing/) 글도 같이 보세요!
+계획서나 PPT를 자주 만들어야 하는 사람이라면 한 달 정도 써 볼 만해요. 한 달 써 보고 결정해도 늦지 않아요. 다른 AI와 비교하고 싶다면 [챗GPT 무료](/digital/chatgpt-free/)와 [클로드 요금제](/digital/claude-pricing/) 글도 같이 보세요!

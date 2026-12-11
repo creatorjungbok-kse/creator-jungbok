@@ -7,7 +7,7 @@ author: operator
 ymyl: low
 topics: [ai]
 datePublished: 2026-11-29
-dateModified: 2026-11-29
+dateModified: 2026-12-11
 researchedAt: 2026-11-29
 subcategory: ai
 contentType: guide
@@ -71,6 +71,9 @@ faq:
     answer: 약관상 결제는 환불되지 않는 게 원칙이고, 남은 기간도 환불되지 않아요. 법으로 정해진 경우만 예외예요. 앱스토어나 플레이 스토어로 결제했다면 그곳의 환불 절차를 확인하세요.
   - question: 그록 AI는 몇 살부터 쓸 수 있나요?
     answer: 만 13세 이상부터 쓸 수 있고, 13세부터 17세는 보호자 동의가 필요해요.
+changelog:
+  - date: 2026-12-11
+    summary: 직접 써 본 경험을 넣었어요. 무료로 짧은 영상을 만들던 때와 유료로 한 달 써 본 이미지·영상 품질, 영상 이어 만들기 장점, 영상 위주라면 다른 도구를 고르는 기준을 더했어요.
 related: [/digital/chatgpt-free/, /digital/gemini-pricing/]
 sourceIds: [local:grok-pricing, local:grok-subterms, local:grok-tos]
 localSources:
@@ -96,6 +99,8 @@ localSources:
 
 그록 AI가 요즘 자주 보이는데, 무료로 어디까지 쓸 수 있을까요? 요금제 이름도 여러 개라 뭘 골라야 할지 헷갈리셨을 거예요.
 
+저는 그록으로 **짧은 영상**을 정말 많이 만들어 봤어요. 무료일 때도, 유료로 바뀐 뒤 한 달 정도 결제해서도 써 봤어요.
+
 이 글에는 그록 AI **무료 사용법**과 요금제별 가격, 해지하는 곳과 **환불 원칙**까지 정리했어요.
 
 ## 그록 AI 무료 사용법
@@ -114,8 +119,8 @@ Free 요금제는 0달러예요. 다만 채팅과 에이전트 요청에 **횟�
 ## 그록 AI 요금제 가격
 
 <figure class="shot">
-  <a href="/images/articles/grok-ai-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/grok-ai-card-1-pc.webp" width="800" height="444"><img src="/images/articles/grok-ai-card-1.webp" width="600" height="1066" alt="그록 AI 요금제 가격. Free 0달러, Plus 월 8달러, Premium 월 30달러, Super 월 100달러, Ultra 월 200달러예요. 2026년 11월 29일 기준이고 세금은 별도예요." loading="lazy" decoding="async"></picture></a>
-  <figcaption>가격은 달러 기준이고 세금이 따로 붙어요.</figcaption>
+  <a href="/images/articles/grok-ai-shot-1.webp" class="shot__zoom"><img src="/images/articles/grok-ai-shot-1.webp" width="700" height="530" alt="그록 요금제 페이지 화면. Free 0달러, Plus 월 8달러, Premium 월 30달러예요. Premium부터 AI 이미지와 영상 만들기가 들어가요." loading="lazy" decoding="async"></a>
+  <figcaption>2026년 12월 11일 그록 요금제 페이지 화면이에요. Super는 월 100달러, Ultra는 월 200달러이고 세금이 따로 붙어요.</figcaption>
 </figure>
 
 2026년 11월 29일 공식 페이지 기준 가격이에요.
@@ -129,6 +134,19 @@ Free 요금제는 0달러예요. 다만 채팅과 에이전트 요청에 **횟�
 | Ultra | 200달러 | Plus의 50배 |
 
 가격에는 **세금이 포함되지 않아요**. 한국에서 결제하면 결제 화면 금액이 표보다 높을 수 있어요.
+
+## 그록 이미지와 영상 만들기 써 보니
+
+예전에는 그록에서 **5초짜리 영상**을 무료로 하루에 여러 개 만들 수 있었어요. 그때 정말 잘 썼는데, 영상 만들기가 유료로 바뀌어서 많이 아쉬웠어요.
+
+그래서 유료로 바뀐 뒤에도 **한 달** 정도 결제해서 써 봤어요. 이미지와 영상 모두 품질은 나쁘지 않았어요.
+
+가장 좋았던 건 5초로 끝나지 않고 **뒤에 이어서 계속** 만들 수 있다는 점이었어요. 짧은 장면을 이어 붙여 긴 영상처럼 만들 수 있어서 숏폼 만들 때 편했어요.
+
+<div class="box box--tip">
+<span class="box__title">영상이 목적이라면</span>
+요즘은 영상만 전문으로 만드는 도구가 많이 좋아졌어요. 저는 영상은 힉스필드 같은 전용 도구를 쓰는 쪽으로 옮겼고, 그록은 지금 거의 쓰지 않아요. 영상이 주 목적이라면 결제 전에 전용 도구와 결과물을 먼저 비교해 보세요.
+</div>
 
 ## 그록 요금제 고르는 법
 

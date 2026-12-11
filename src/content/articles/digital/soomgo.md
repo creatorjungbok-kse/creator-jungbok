@@ -7,7 +7,7 @@ author: operator
 ymyl: low
 topics: [ai]
 datePublished: 2026-11-30
-dateModified: 2026-11-30
+dateModified: 2026-12-11
 researchedAt: 2026-11-30
 subcategory: software
 contentType: guide
@@ -70,6 +70,9 @@ faq:
     answer: 고객이 숨고페이로 결제하면 서비스 금액의 3.5%를 고객이 내고, 고수에게는 거래 수수료가 없어요. 대신 고수는 견적을 보낼 때 숨고캐시를 써요.
   - question: 숨고 고객센터는 어떻게 연결하나요?
     answer: 1599-5319로 전화하면 AI 상담은 365일 24시간, 상담사는 평일 10시부터 18시까지 연결돼요. 점심시간 12시부터 13시와 주말, 공휴일은 상담사 연결이 안 돼요.
+changelog:
+  - date: 2026-12-11
+    summary: 고객 입장에서 용달 가격을 찾아본 경험과, 견적을 보낼 때 가격을 어떻게 적으면 좋은지 팁을 더했어요.
 related: [/digital/kmong/]
 sourceIds: [local:sg-join, local:sg-quote, local:sg-cash, local:sg-cashcost, local:sg-pay, local:sg-fee, local:sg-main]
 localSources:
@@ -119,9 +122,14 @@ localSources:
 
 내 기술로 숨고에서 일감을 받아 보고 싶은데, 고수 등록은 어떻게 하는지 막막하신가요? 견적 하나 보낼 때마다 돈이 든다는데 얼마인지, 수수료는 또 따로 있는지도 궁금하셨을 거예요.
 
-저는 사무실을 옮길 때 짐이 많아서 숨고에서 **용달을 알아본** 적이 있어요.
+저는 사무실을 옮길 때 짐이 많아서 숨고에서 **용달을 찾아본** 적이 있어요. 고수들 가격을 보니 **13만~20만 원** 사이라, 생각보다 비싸게 느껴졌어요.
 
 이 글에는 숨고 **고수 등록 방법**과 **견적서 비용**, 숨고페이 수수료, 고객센터 연결하는 법까지 정리했어요.
+
+<figure class="shot">
+  <a href="/images/articles/soomgo-shot-1.webp" class="shot__zoom"><img src="/images/articles/soomgo-shot-1.webp" width="678" height="305" alt="숨고 용달 화물 운송 예상 견적 페이지 화면. 용달 비용 평균 120,000원, 가격대 70,000원에서 160,000원이며 2026년 12월 기준 숨고 거래 기록을 분석한 결과예요." loading="lazy" decoding="async"></a>
+  <figcaption>2026년 12월 11일 숨고 용달 예상 견적 페이지예요. 짐 양과 거리에 따라 견적이 달라져요.</figcaption>
+</figure>
 
 ## 숨고 고수 등록 방법
 
@@ -154,6 +162,11 @@ localSources:
 4. 1시간당 또는 총비용으로 금액을 넣고 견적 보내기를 눌러요
 
 견적금액은 최소 1,000원 이상으로 넣어요. 정확한 금액을 말하기 어렵다면 예상 금액이라고 적어 두면 좋아요.
+
+<div class="box box--tip">
+<span class="box__title">고객은 가격부터 비교해요</span>
+고객 입장에서 용달 견적을 찾아보니 같은 일인데도 가격이 몇만 원씩 차이 났어요. 가격이 조금 높다면 왜 그 금액인지, 짐 옮기기나 추가 인력처럼 무엇이 포함되는지 한 줄이라도 적어 두는 게 좋아요.
+</div>
 
 ## 숨고 견적서 비용과 수수료
 
