@@ -53,12 +53,12 @@ notes:
 actionLinks:
   - org: 번개장터
     action: info
-    purpose: 번개장터 판매 정산 시기 보기
+    purpose: 판매 정산 시기 보기
     url: https://help.bunjang.co.kr/faq/3/297
     sourceId: local:bj-settle
   - org: 번개장터
     action: info
-    purpose: 번개장터 거래 수수료 안내 보기
+    purpose: 거래 수수료 안내 보기
     url: https://bgzt.co.kr/article/580
     sourceId: local:bj-fee
 faq:

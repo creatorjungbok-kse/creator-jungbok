@@ -53,12 +53,12 @@ notes:
 actionLinks:
   - org: 당근
     action: info
-    purpose: 당근 거래방법 안내 보기
+    purpose: 거래방법 안내 보기
     url: https://www.daangn.com/wv/faqs/81
     sourceId: local:dm-method
   - org: 당근
     action: info
-    purpose: 당근 고객센터 문의 안내 보기
+    purpose: 고객센터 문의 안내 보기
     url: https://www.daangn.com/wv/faqs/138
     sourceId: local:dm-cs
 faq:

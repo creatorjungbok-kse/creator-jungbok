@@ -53,12 +53,12 @@ notes:
 actionLinks:
   - org: 숨고
     action: info
-    purpose: 숨고 고수 가입 공식 안내 보기
+    purpose: 고수 가입 공식 안내 보기
     url: https://help.soomgo.com/hc/ko/articles/360043519391
     sourceId: local:sg-join
   - org: 숨고
     action: info
-    purpose: 숨고 견적 보내는 방법 공식 안내 보기
+    purpose: 견적 보내는 방법 공식 안내 보기
     url: https://help.soomgo.com/hc/ko/articles/360044939772
     sourceId: local:sg-quote
 faq:

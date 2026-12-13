@@ -90,6 +90,8 @@ const priceItemSchema = z
 const actionLinkSchema = z
   .strictObject({ org: text, action: z.enum(linkActions), purpose: text.regex(/(하기|보기)$/, "purpose는 '하기'·'보기'로 끝나는 목적 문구").optional(), url: z.url(), sourceId })
   .superRefine((l, ctx) => {
+    // 문구가 '{org}에서 {purpose}'라서 purpose가 기관명으로 시작하면 '실손24에서 실손24에서…'처럼 겹친다(기관명 뒤 숫자는 제품명이라 허용: Microsoft 365)
+    if (l.purpose && new RegExp(`^${l.org.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(에서|\\s+(?!\\d))`).test(l.purpose)) ctx.addIssue({ code: 'custom', path: ['purpose'], message: `purpose가 기관명 '${l.org}'으로 시작해 버튼 문구에 기관명이 두 번 나온다` });
     if (l.purpose && l.action === 'application') ctx.addIssue({ code: 'custom', path: ['purpose'], message: 'application 링크는 상태별 문구를 쓰므로 purpose를 둘 수 없다' });
   });
 const checklistSchema = z.strictObject({ title: text.optional(), items: z.array(text).min(1) });

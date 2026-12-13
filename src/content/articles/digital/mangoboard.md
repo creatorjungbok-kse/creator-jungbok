@@ -53,12 +53,12 @@ notes:
 actionLinks:
   - org: 망고보드
     action: info
-    purpose: 망고보드 요금제 보기
+    purpose: 요금제 보기
     url: https://www.mangoboard.net/MangoPrice.do
     sourceId: local:mb-price
   - org: 망고보드
     action: info
-    purpose: 망고보드 AI PPT 사용가이드 보기
+    purpose: AI PPT 사용가이드 보기
     url: https://www.mangoboard.net/guide/553
     sourceId: local:mb-ppt
 faq:

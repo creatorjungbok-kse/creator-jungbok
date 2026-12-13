@@ -58,12 +58,12 @@ notes:
 actionLinks:
   - org: 쿠팡
     action: info
-    purpose: 쿠팡 입점 신청 공식 안내 보기
+    purpose: 입점 신청 공식 안내 보기
     url: https://marketplace.coupang.com/apply
     sourceId: local:cp-apply
   - org: 쿠팡
     action: info
-    purpose: 쿠팡 수수료 공식 안내 보기
+    purpose: 수수료 공식 안내 보기
     url: https://marketplace.coupang.com/information-center/almyeon-alsurog-deo-joheun-kupang-susuryo-2
     sourceId: local:cp-fee
 faq:

@@ -57,7 +57,7 @@ notes:
 actionLinks:
   - org: 실손24
     action: check
-    purpose: 실손24 참여병원 지도에서 내 병원 찾아보기
+    purpose: 참여병원 지도에서 내 병원 찾아보기
     url: https://www.silson24.or.kr/claim/web/serviceHospitalList
     sourceId: local:silson24-hospital-list
   - org: 금융위원회

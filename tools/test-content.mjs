@@ -258,6 +258,8 @@ const cases = [
   // 버튼 목적 문구(purpose)·한눈에 보기(quickFacts)·SEO 제목(seoTitle)
   ['action-purpose-ok', edit(G, '    action: check\n', '    action: check\n    purpose: 받을 수 있는 혜택 확인하기\n'), null],
   ['action-purpose-bad-ending', edit(G, '    action: check\n', '    action: check\n    purpose: 혜택 조회\n'), "purpose는 '하기'·'보기'로 끝나는 목적 문구"],
+  ['action-purpose-repeats-org', edit(G, '    action: check\n', '    action: check\n    purpose: 정부24에서 혜택 확인하기\n'), "purpose가 기관명 '정부24'으로 시작"],
+  ['action-purpose-repeats-org-space', edit(G, '    action: check\n', '    action: check\n    purpose: 정부24 혜택 안내 보기\n'), "purpose가 기관명 '정부24'으로 시작"],
   ['action-purpose-on-application', edit(B, '    action: application\n', '    action: application\n    purpose: 신청하기\n'), 'application 링크는 상태별 문구를 쓰므로 purpose를 둘 수 없다'],
   ['quickfacts-as-value-block', (f) => {
     edit(G, 'notes: [테스트 주의 사항]\n', 'quickFacts:\n  title: 무엇이 필요한가요?\n  items:\n    - label: 테스트 상황\n      value: 테스트 할 일\n')(f);

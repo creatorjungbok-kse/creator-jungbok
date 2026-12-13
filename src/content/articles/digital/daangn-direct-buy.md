@@ -52,12 +52,12 @@ notes:
 actionLinks:
   - org: 당근
     action: info
-    purpose: 당근 바로구매 서비스 안내 보기
+    purpose: 바로구매 서비스 안내 보기
     url: https://www.daangn.com/wv/faqs/23084
     sourceId: local:dg-about
   - org: 당근
     action: info
-    purpose: 당근 바로구매 취소 정책 보기
+    purpose: 바로구매 취소 정책 보기
     url: https://www.daangn.com/wv/faqs/28372
     sourceId: local:dg-cancel
 faq:

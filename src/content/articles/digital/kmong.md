@@ -53,12 +53,12 @@ notes:
 actionLinks:
   - org: 크몽
     action: info
-    purpose: 크몽 판매 수수료 정책 보기
+    purpose: 판매 수수료 정책 보기
     url: https://kmong.com/support/expert-center/posts/751
     sourceId: local:km-fee
   - org: 크몽
     action: info
-    purpose: 크몽 전문가 등록 안내 보기
+    purpose: 전문가 등록 안내 보기
     url: https://kmong.com/seller/become-a-seller
     sourceId: local:km-seller
 faq:

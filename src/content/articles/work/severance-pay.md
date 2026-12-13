@@ -55,7 +55,7 @@ quickFacts:
 actionLinks:
   - org: 고용노동부
     action: check
-    purpose: 고용노동부 퇴직금 계산하기
+    purpose: 퇴직금 계산하기
     url: https://www.moel.go.kr/retirementpayCal.do
     sourceId: local:moel-calc
   - org: 고용노동부

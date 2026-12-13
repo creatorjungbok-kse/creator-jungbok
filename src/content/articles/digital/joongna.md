@@ -7,7 +7,7 @@ author: operator
 ymyl: low
 topics: [ai]
 datePublished: 2026-12-02
-dateModified: 2026-12-02
+dateModified: 2026-12-13
 researchedAt: 2026-12-02
 subcategory: software
 contentType: guide
@@ -52,12 +52,12 @@ notes:
 actionLinks:
   - org: 중고나라
     action: info
-    purpose: 중고나라 판매자 수수료 안내 보기
+    purpose: 판매자 수수료 안내 보기
     url: https://web.joongna.com/cs-center/faq/273
     sourceId: local:jn-sellfee
   - org: 중고나라
     action: info
-    purpose: 중고나라 구매자 안심결제 수수료 보기
+    purpose: 구매자 안심결제 수수료 보기
     url: https://web.joongna.com/cs-center/faq/16
     sourceId: local:jn-buyfee
 faq:
@@ -71,6 +71,9 @@ faq:
     answer: 1533-7861이에요. 평일 오전 9시부터 오후 6시까지 상담해요.
   - question: 중고나라 안심결제로 사기를 당하면 보상받을 수 있나요?
     answer: 안심결제로 거래했다면 안심보상으로 최대 200만 원까지 보상받을 수 있어요. 단순 변심, 외부 링크로 거래를 우회한 경우, 디지털 상품, 상품을 받기 전에 구매확정한 경우, 직접 송금한 경우는 보상 대상이 아니에요.
+changelog:
+  - date: 2026-12-13
+    summary: 판매자로 안심결제를 써 본 경험과 당근과 비교한 느낌, 중고나라 판매자 수수료 안내 화면을 넣었어요.
 sourceIds: [local:jn-buyfee, local:jn-sellfee, local:jn-settle, local:jn-cancel, local:jn-pay, local:jn-refund, local:jn-protect]
 localSources:
   - id: local:jn-buyfee
@@ -119,7 +122,7 @@ localSources:
 
 중고나라에서 마음에 드는 물건을 찾았는데 판매자를 믿어도 될지 걱정되시죠? 이럴 때 쓰는 게 **안심결제**예요. 그런데 수수료가 얼마나 붙는지, 판매자는 언제 돈을 받는지 헷갈리기 쉬워요.
 
-저도 중고나라에서 안심결제로 거래해 봤어요. 수수료가 붙는 게 조금 아깝긴 했지만, 그래도 사기 걱정을 덜 수 있다는 게 더 컸어요.
+중고나라에 물건을 올려 팔아 봤는데, 그때 안심결제를 썼어요. 솔직히 수수료가 너무 아깝더라고요... 그래도 사기를 막으려면 어쩔 수 없었어요.
 
 ## 중고나라 안심결제 수수료
 
@@ -133,6 +136,11 @@ localSources:
 결제 금액이 2만 원을 넘으면 구매자는 **3.5%의 수수료**를 더 내요. 판매자가 올린 상품 금액에 수수료를 더한 금액으로 결제되는 방식이에요.
 
 판매자도 2만 원이 넘는 거래에서 상품 금액의 **2.5%를 수수료로** 내요. 이 기준은 2026년 7월 28일 오전 10시 이후 결제된 건부터 적용됐어요. 수수료를 뺀 금액이 정산돼요.
+
+<figure class="shot">
+  <a href="/images/articles/joongna-shot-1.webp" class="shot__zoom"><img src="/images/articles/joongna-shot-1.webp" width="580" height="200" alt="중고나라 자주묻는 질문 판매자 수수료 안내. 상품 금액 2만원 이하는 0%, 2만원 초과는 2.5%라는 부분이 빨간 상자로 표시돼 있어요. 30,000원 상품이면 750원이 붙는다는 예시도 있어요." loading="lazy" decoding="async"></a>
+  <figcaption>2026년 12월 13일 중고나라 자주묻는 질문의 판매자 수수료 안내 화면이에요.</figcaption>
+</figure>
 
 예를 들어 3만 원짜리 상품이면 구매자는 1,050원을 더해 31,050원을 내고, 판매자는 750원을 뺀 29,250원을 받아요. **2만 원 이하** 거래는 양쪽 모두 수수료가 없어요.
 
@@ -185,5 +193,7 @@ localSources:
 다만 단순 변심, 외부 링크로 거래를 우회한 경우, 디지털 상품, 상품을 받기 전에 구매확정한 경우, 계좌로 직접 송금한 경우는 보상 대상이 아니에요.
 
 문제가 생기면 중고나라 고객센터 **1533-7861**로 연락하면 돼요. 상담 시간은 평일 오전 9시부터 오후 6시까지예요.
+
+당근에도 비슷한 안심결제 기능이 있어요. 그래도 저는 가까운 동네에서 직거래할 수 있는 당근이 더 나은 것 같아요.
 
 다른 중고거래 앱과 수수료를 비교하고 싶다면 [번개장터 안전결제 수수료](/digital/bunjang/)와 [당근마켓 바로구매 수수료](/digital/daangn-direct-buy/) 글도 한번 열어 보시면 도움이 될 거예요.

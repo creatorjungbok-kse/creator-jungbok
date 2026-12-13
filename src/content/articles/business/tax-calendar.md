@@ -53,7 +53,7 @@ quickFacts:
 actionLinks:
   - org: 국세청
     action: info
-    purpose: 국세청 세무일정 전체 보기
+    purpose: 세무일정 전체 보기
     url: https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747
     sourceId: local:nts-tax-schedule
   - org: 국세청 홈택스

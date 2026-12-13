@@ -52,12 +52,12 @@ notes:
 actionLinks:
   - org: 텀블벅
     action: info
-    purpose: 텀블벅 후원 방법 보기
+    purpose: 후원 방법 보기
     url: https://docs.channel.io/tumblbug/ko/articles/c86e6d43
     sourceId: local:tb-how
   - org: 텀블벅
     action: info
-    purpose: 텀블벅 후원 변경과 취소 보기
+    purpose: 후원 변경과 취소 보기
     url: https://docs.channel.io/tumblbug/ko/articles/072ee2aa
     sourceId: local:tb-cancel
 faq:

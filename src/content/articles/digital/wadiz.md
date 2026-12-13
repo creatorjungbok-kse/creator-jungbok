@@ -53,12 +53,12 @@ notes:
 actionLinks:
   - org: 와디즈
     action: info
-    purpose: 와디즈 펀딩 참여 방법 보기
+    purpose: 펀딩 참여 방법 보기
     url: https://helpcenter.wadiz.io/hc/ko/articles/10703899200025
     sourceId: local:wd-join
   - org: 와디즈
     action: info
-    purpose: 와디즈 환불 신청 방법 보기
+    purpose: 환불 신청 방법 보기
     url: https://helpcenter.wadiz.io/hc/ko/articles/10704712210073
     sourceId: local:wd-refund
 faq:

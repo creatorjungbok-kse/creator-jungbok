@@ -58,7 +58,7 @@ actionLinks:
     sourceId: local:db-make
   - org: 당근
     action: info
-    purpose: 당근 광고 예산과 비용 보기
+    purpose: 광고 예산과 비용 보기
     url: https://www.daangn.com/wv/faqs/4888
     sourceId: local:db-budget
 faq:

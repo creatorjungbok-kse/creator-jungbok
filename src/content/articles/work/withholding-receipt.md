@@ -57,7 +57,7 @@ actionLinks:
     sourceId: local:hometax
   - org: 정부24
     action: info
-    purpose: 정부24 소득금액증명 발급 안내 보기
+    purpose: 소득금액증명 발급 안내 보기
     url: https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=12100000021
     sourceId: local:gov24-income-cert
 faq:
