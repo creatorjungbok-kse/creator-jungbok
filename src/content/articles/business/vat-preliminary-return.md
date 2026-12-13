@@ -28,7 +28,7 @@ summary: 부가세 예정신고는 법인(직전 과세기간 공급가액 1억5
 thumbnail: /images/thumbnails/vat-preliminary-return.webp
 ogImage: /images/og/vat-preliminary-return.png
 datePublished: 2026-10-05
-dateModified: 2026-11-16
+dateModified: 2026-12-13
 researchedAt: 2026-11-01
 author: operator
 ymyl: medium
@@ -77,6 +77,8 @@ faq:
     answer: 네. 예정신고 대상 법인은 실적이 없어도 신고해야 해요. 실적이 없는 법인은 홈택스 부가가치세 정기신고 화면에서 몇 번의 클릭으로 무실적 신고를 마칠 수 있어요.
 related: [/business/vat-preliminary-payment/, /business/tax-calendar/, /business/vat-calculator/, /business/cash-receipt/]
 changelog:
+  - date: 2026-12-13
+    summary: 예정고지를 카톡으로 받아 그대로 낸 경험을 넣고 예고 문장을 뺐어요.
   - date: 2026-11-16
     summary: 읽기 쉽게 다시 썼어요. 대상 비교, 예정신고 선택 기준, 1년 신고 일정, 가산세를 그림 카드로 바꾸고 소제목을 다섯 묶음으로 정리했어요.
   - date: 2026-11-01
@@ -178,7 +180,9 @@ localSources:
 ---
 부가세 예정신고 안내문을 받거나 "10월에 부가세 내야 한다"는 말을 들으면, 내가 신고해야 하는 건지 고지서만 내면 되는 건지부터 헷갈리죠.
 
-2026년 2기 부가세 예정신고는 **10월 26일(월)에 마감**됐어요. 다음 예정신고는 2027년 1기(1월부터 3월분)이고, 4월 25일이 일요일이라 **2027년 4월 26일(월)까지예요**. 이 글에서 대상자 조회, 기간, 환급, 놓쳤을 때 할 일까지 순서대로 볼게요.
+2026년 2기 부가세 예정신고는 **10월 26일(월)에 마감**됐어요. 다음 예정신고는 2027년 1기(1월부터 3월분)이고, 4월 25일이 일요일이라 **2027년 4월 26일(월)까지예요**.
+
+저는 예정고지가 매번 카톡으로 날아와요. 고지된 대로 그냥 냈는데, 솔직히 매번 기다려지지 않는 카톡이에요..
 
 ## 부가세 예정신고 대상
 

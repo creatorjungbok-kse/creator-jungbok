@@ -27,7 +27,7 @@ summary: 2026년 문화누리카드는 6세 이상 기초생활수급자·차상
 thumbnail: /images/thumbnails/culture-nuri-card.webp
 ogImage: /images/og/culture-nuri-card.png
 datePublished: 2026-10-05
-dateModified: 2026-11-16
+dateModified: 2026-12-13
 researchedAt: 2026-10-27
 author: operator
 ymyl: medium
@@ -86,6 +86,8 @@ faq:
   - question: 올해 다 못 쓴 잔액은 내년에 쓸 수 있나요?
     answer: 아니요. 쓰지 않고 남은 지원금은 2026년 12월 31일 23시 59분이 지나면 국고로 자동 반납되고 다음 해로 넘어가지 않아요. 본인이 따로 넣은 충전금은 카드 유효기간까지 쓸 수 있어요.
 changelog:
+  - date: 2026-12-13
+    summary: 문화누리 누리집의 2026 안내 화면을 넣고, 공식 발표가 나오면 고치겠다는 문장을 뺐어요.
   - date: 2026-11-16
     summary: 읽기 쉽게 다시 썼어요. 지원금, 자동재충전 확인 순서, 지원금과 본인충전금 비교, 연말 마감 일정을 그림 카드로 바꾸고 문단을 짧게 나눴어요.
   - date: 2026-10-28
@@ -165,6 +167,11 @@ localSources:
 2026년 문화누리카드 지원금은 **1인당 연간 15만원**이에요. 청소년기(13세부터 18세)인 2008년부터 2013년생과 준고령기(60세부터 64세)인 1962년부터 1966년생은 1만원을 더 받아요.
 
 다만 기본지원금 예산이 다 쓰이면 마감 전이라도 발급·재충전이 안 돼요. 추가지원금 예산이 다 쓰이면 15만원만 받고요.
+
+<figure class="shot">
+  <a href="/images/articles/culture-nuri-card-shot-1.webp" class="shot__zoom"><img src="/images/articles/culture-nuri-card-shot-1.webp" width="422" height="498" alt="문화누리 누리집 첫 화면의 2026 문화누리카드 안내. 지원대상은 6세 이상 기초생활수급자 및 차상위계층(2020년 12월 31일 이전 출생), 지원금액은 1인당 연간 15만원에 생애주기별 1만원 추가, 발급기간은 2026년 2월 2일부터 11월 30일까지, 이용기간은 발급일부터 2026년 12월 31일까지, 문의는 문화누리카드 고객지원센터 1544-3412예요." loading="lazy" decoding="async"></a>
+  <figcaption>2026년 12월 13일 문화누리 누리집 첫 화면의 안내예요.</figcaption>
+</figure>
 
 ### 받을 수 있는 사람
 

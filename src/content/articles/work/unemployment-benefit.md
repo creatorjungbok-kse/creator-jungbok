@@ -36,7 +36,7 @@ summary: 실업급여(구직급여)는 이직일 전 18개월 동안 피보험 �
 thumbnail: /images/thumbnails/unemployment-benefit.webp
 ogImage: /images/og/unemployment-benefit.png
 datePublished: 2026-10-10
-dateModified: 2026-11-16
+dateModified: 2026-12-13
 researchedAt: 2026-10-26
 author: operator
 ymyl: high
@@ -87,6 +87,8 @@ faq:
   - question: 퇴사하고 몇 달 뒤에 신청해도 되나요?
     answer: 신청은 할 수 있지만, 구직급여는 마지막 근무일 다음 날부터 12개월 안에서만 지급돼요. 늦게 신청하면 그만큼 받을 수 있는 날이 줄어들 수 있으니 퇴사 후 바로 신청하는 게 좋아요.
 changelog:
+  - date: 2026-12-13
+    summary: 고용24 모의계산의 수급자격 안내 화면을 넣었어요.
   - date: 2026-11-16
     summary: 읽기 쉽게 다시 썼어요. 조건 네 가지, 180일에 들어가는 날, 이전 직장 합산 예시, 하루 금액 상한·하한을 그림 카드로 바꾸고 문단을 짧게 나눴어요.
   - date: 2026-10-28
@@ -367,6 +369,13 @@ A회사를 자진퇴사했더라도 B회사의 계약만료가 기준이 돼요.
 | 이직확인서 처리 여부 | 고용24 마이페이지 민원처리 알림(이직확인서 처리 현황) |
 | 가입기간·수급자격 사전 확인 | 고용24 실업급여 사전 확인 |
 | 받을 금액 | [실업급여 계산기](/work/unemployment-benefit-calculator/), 고용24 모의계산 |
+
+모의계산 결과만으로 수급자격이 정해지지는 않아요. 실제 근무일수와 퇴사 사유에 따라 달라져서, 수급자격은 거주지 관할 고용센터에서 확인해요.
+
+<figure class="shot">
+  <a href="/images/articles/unemployment-benefit-shot-1.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-shot-1.webp" width="575" height="50" alt="고용24 실업급여 모의계산 안내 문구. 구직급여 수급자격 해당 여부는 고용보험법 제40조 요건을 충족해야 하고, 모의계산 내용만으로는 실업급여 수급자격이 인정되지 않는다는 문구예요." loading="lazy" decoding="async"></a>
+  <figcaption>2026년 12월 13일 고용24 실업급여 모의계산 안내 화면이에요.</figcaption>
+</figure>
 
 가입 이력이 사실과 다르면 사업장 관할 근로복지공단 지사에 피보험자격 확인청구서를 내면 돼요. 피보험 단위기간 일수는 이직확인서가 처리된 뒤에 나와요.
 

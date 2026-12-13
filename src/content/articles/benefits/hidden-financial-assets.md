@@ -29,7 +29,7 @@ summary: 오래 잊고 있던 예·적금, 증권계좌 예탁금, 신탁, 카�
 thumbnail: /images/thumbnails/hidden-financial-assets.webp
 ogImage: /images/og/hidden-financial-assets.png
 datePublished: 2026-10-08
-dateModified: 2026-11-16
+dateModified: 2026-12-13
 researchedAt: 2026-10-31
 author: operator
 ymyl: medium
@@ -73,6 +73,8 @@ actionLinks:
     url: https://www.smartchoice.or.kr/smc/service/refund.do
     sourceId: local:smartchoice-refund
 changelog:
+  - date: 2026-12-13
+    summary: 은행 앱에서 숨은 돈 8만원을 찾은 경험을 넣었어요.
   - date: 2026-11-16
     summary: 읽기 쉽게 다시 썼어요. 숨은 금융자산 규모, 휴면예금 지급신청 방법, 숨은 보험금 규모, 통신 미환급금 조회 순서를 그림 카드로 바꾸고 문단을 짧게 나눴어요.
   - date: 2026-10-31
@@ -138,6 +140,8 @@ localSources:
     checkedAt: 2026-10-02
 ---
 예전에 만든 통장, 만기 지난 보험, 쌓아만 둔 카드포인트... 하나쯤은 다들 있죠. 따로 챙기지 않으면 그대로 잠들어 있는 돈이에요.
+
+저도 은행 앱에서 숨은 돈을 조회해 봤어요. 찾은 돈은 고작 8만원이었지만... 그게 어디야 하면서 바로 찾았어요ㅎㅎ
 
 ## 휴면예금 찾기 전에 볼 숨은 금융자산 규모
 

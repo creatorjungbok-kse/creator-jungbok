@@ -32,7 +32,7 @@ summary: 2026년 종합소득세 중간예납 세액은 11월 30일(월)까지 �
 thumbnail: /images/thumbnails/income-tax-interim-prepayment.webp
 ogImage: /images/og/income-tax-interim-prepayment.png
 datePublished: 2026-10-21
-dateModified: 2026-11-16
+dateModified: 2026-12-13
 researchedAt: 2026-11-01
 author: operator
 ymyl: medium
@@ -73,6 +73,8 @@ actionLinks:
     url: https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2236&cntntsId=7673
     sourceId: local:nts-interim-target
 changelog:
+  - date: 2026-12-13
+    summary: 고지 금액에 대한 운영자 한마디를 넣고, 직접 내다가 세무사에게 맡긴 경험으로 고치고 예고 문장을 뺐어요.
   - date: 2026-11-16
     summary: 읽기 쉽게 다시 썼어요. 일정, 고지세액 예시, 홈택스 납부 순서, 추계액 신고 조건을 그림 카드로 바꾸고 문단을 짧게 나눴어요.
   - date: 2026-11-01
@@ -172,7 +174,7 @@ localSources:
 ---
 11월에 세무서 고지서가 날아오면 "5월에 다 낸 거 아니었어?" 하고 당황하기 쉬워요. 종합소득세 중간예납 고지서예요.
 
-11월이 되면 제게도 종합소득세 중간예납 고지서가 카카오톡으로 와요. 3년째 세무사 없이 홈택스에 들어가서 직접 내고 있어요. 조회하는 곳, 금액이 정해지는 기준, 분납과 추계액 신고까지 순서대로 볼게요.
+11월이 되면 제게도 종합소득세 중간예납 고지서가 카카오톡으로 와요. 2년 정도는 홈택스에 들어가서 제가 알아서 냈고, 최근 1년은 세무사에게 맡기고 있어요. 저도 금액을 보고 놀라 보고 싶긴 한데, 아직은 놀랄 만한 일은 일어나지 않고 있네요...
 
 ## 종합소득세 중간예납이란
 

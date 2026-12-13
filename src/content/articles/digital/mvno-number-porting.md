@@ -24,7 +24,7 @@ summary: 알뜰폰으로 번호이동을 하면 쓰던 전화번호를 그대로
 thumbnail: /images/thumbnails/mvno-number-porting.webp
 ogImage: /images/og/mvno-number-porting.png
 datePublished: 2026-10-28
-dateModified: 2026-11-16
+dateModified: 2026-12-13
 researchedAt: 2026-10-28
 author: operator
 ymyl: medium
@@ -140,12 +140,16 @@ localSources:
     level: S1
     checkedAt: 2026-10-28
 changelog:
+  - date: 2026-12-13
+    summary: LG 알뜰폰으로 옮겨 요금이 크게 줄어든 경험을 넣고, 도입부의 기준 안내 문장을 뺐어요.
   - date: 2026-11-16
     summary: 읽기 쉽게 다시 썼어요. 그림 설명을 카드 이미지로 바꾸고 문단을 짧게 나눴어요.
 ---
 알뜰폰으로 바꾸고 싶은데 "번호가 바뀌면 어떡하지?" 하고 망설여지죠. 번호이동을 하면 쓰던 번호는 그대로예요.
 
-요즘은 대리점에 안 가고 집에서 셀프개통으로 끝내는 경우가 많아요. 순서와 미리 볼 것을 2026년 10월 28일 한국통신사업자연합회와 각 통신사 공식 안내 기준으로 정리했어요.
+요즘은 대리점에 안 가고 집에서 셀프개통으로 끝내는 경우가 많아요.
+
+저도 LG 알뜰폰으로 옮겼는데, 요금이 거의 반의 반토막이 났어요. 우리나라는 어딜 가나 와이파이가 잘 터져서 굳이 비싼 요금제를 써야 하나 매번 고민했었어요. 옮기고 나서도 불편 없이 잘 쓰고 있어요.
 
 ## 알뜰폰 번호이동하면 번호는 그대로
 

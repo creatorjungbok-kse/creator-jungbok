@@ -32,7 +32,7 @@ summary: 2026년 실업급여 하루 금액은 퇴사 전 3개월 평균임금�
 thumbnail: /images/thumbnails/unemployment-benefit-calculator.webp
 ogImage: /images/og/unemployment-benefit-calculator.png
 datePublished: 2026-10-25
-dateModified: 2026-11-16
+dateModified: 2026-12-13
 researchedAt: 2026-10-28
 author: operator
 ymyl: high
@@ -75,6 +75,8 @@ faq:
   - question: 2027년에 퇴사하면 얼마인가요?
     answer: 2027년 하한은 최저임금 10,700원 기준 하루 8시간 68,480원이에요. 상한은 입법예고된 시행령 개정안 기준 70,568원(예정)이에요.
 changelog:
+  - date: 2026-12-13
+    summary: 고용24 실업급여 모의계산 화면을 넣었어요.
   - date: 2026-11-16
     summary: 읽기 쉽게 다시 썼어요. 넣을 숫자, 하루 금액 상한과 하한, 근무시간별 하한, 받는 일수를 그림 카드로 바꾸고 문단을 짧게 나눴어요.
   - date: 2026-10-28
@@ -149,6 +151,11 @@ localSources:
 ### 고용24 모의계산과 다른 점
 
 상한·하한과 받는 일수는 고용24 실업급여 모의계산과 똑같이 나오는지 맞춰 봤어요. 다른 건 하루 평균임금을 잡는 방법이에요.
+
+<figure class="shot">
+  <a href="/images/articles/unemployment-benefit-calculator-shot-1.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-calculator-shot-1.webp" width="690" height="245" alt="고용24 실업급여 모의계산 화면. 만 65세 이후 고용보험에 새로 가입한 사람은 실업급여가 적용되지 않는다는 안내 아래, STEP 1에서 상용근로자·일용 근로자·자영업자·예술인·노무제공자·조기재취업·유형모름 중 수급자격 유형을 고르고, STEP 2에서 간편 모의계산과 상세 모의계산 중 하나를 골라요." loading="lazy" decoding="async"></a>
+  <figcaption>2026년 12월 13일 고용24 실업급여 모의계산 화면이에요.</figcaption>
+</figure>
 
 고용24 간편 계산은 월급 ÷ 30으로 잡아요. 이 계산기는 실제 심사처럼 3개월 임금 ÷ 그 기간 날수(89일부터 92일)로 계산해요.
 

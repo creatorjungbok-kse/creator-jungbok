@@ -29,7 +29,7 @@ summary: 포장이사 견적은 2곳이나 3곳에서 같은 조건으로 받아
 thumbnail: /images/thumbnails/moving-quote-comparison.webp
 ogImage: /images/og/moving-quote-comparison.png
 datePublished: 2026-10-20
-dateModified: 2026-11-16
+dateModified: 2026-12-13
 researchedAt: 2026-10-31
 author: operator
 ymyl: medium
@@ -69,6 +69,8 @@ faq:
   - question: 플랫폼에서 소개받은 업체와 분쟁이 생기면 플랫폼이 책임지나요?
     answer: 플랫폼이 중개만 한다면 실제 계약 당사자는 이사업체예요. 계약 전에 실제로 이사를 하는 업체의 상호·주소·사업자등록번호와 분쟁을 접수할 곳, 플랫폼의 분쟁 처리 기준을 확인해 두세요.
 changelog:
+  - date: 2026-12-13
+    summary: 견적을 여러 곳 비교하다 소개받은 업체로 이사한 경험을 넣었어요.
   - date: 2026-11-16
     summary: 읽기 쉽게 다시 썼어요. 이사 방법 차이, 견적서 비교 항목, 계약 해제 배상, 파손 피해 통계를 그림 카드로 바꾸고 소제목을 다섯 묶음으로 정리했어요.
   - date: 2026-10-31
@@ -132,6 +134,8 @@ localSources:
     checkedAt: 2026-10-31
 ---
 이사 날짜는 다가오는데 업체마다 견적이 제각각이라 어디를 골라야 할지 막막하죠. 같은 조건으로 견적을 받아 항목별로 나란히 놓고 보면 당일 추가요금도 확 줄어요.
+
+저도 이사할 때 포장이사 견적을 정말 많이 비교해 봤는데, 가격이 천차만별이더라고요. 결국 나중에는 소개받은 곳에서 했어요.
 
 ## 포장이사와 반포장이사 차이
 

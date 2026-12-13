@@ -26,7 +26,7 @@ summary: 법인과 직전 연도 공급가액(면세 포함) 8천만원 이상 �
 thumbnail: /images/thumbnails/e-tax-invoice.webp
 ogImage: /images/og/e-tax-invoice.png
 datePublished: 2026-10-12
-dateModified: 2026-11-16
+dateModified: 2026-12-13
 researchedAt: 2026-10-30
 author: operator
 ymyl: medium
@@ -79,6 +79,8 @@ faq:
     answer: 홈택스 수정발급 메뉴에서 수정세금계산서를 발급해요. 기재사항을 착오로 잘못 적었다면 처음 것을 음(-)으로, 고친 것을 정(+)으로 발급해요. 다만 세무조사 통지 등으로 경정을 미리 알고 있는 경우에는 수정발급할 수 없어요.
 related: [/business/vat-preliminary-return/, /business/business-number-lookup/, /business/simplified-taxpayer/]
 changelog:
+  - date: 2026-12-13
+    summary: 처음엔 홈택스에서 직접 발행하고 지금은 세무사에게 맡기는 경험을 넣었어요.
   - date: 2026-11-16
     summary: 읽기 쉽게 다시 썼어요. 발행 기한, 인증 수단, 가산세율, 세액공제를 그림 카드로 바꾸고 문단을 짧게 나눴어요.
   - date: 2026-10-30
@@ -171,6 +173,8 @@ localSources:
     checkedAt: 2026-10-30
 ---
 거래처에서 "세금계산서 끊어 주세요" 하는데 막상 홈택스를 열면 메뉴부터 헷갈리죠. 인증서는 뭘 써야 하는지, 잘못 끊으면 어떻게 취소하는지도 막막하고요.
+
+저도 처음엔 홈택스에서 직접 발행했어요. 지금은 세무사가 해 주고 있지만, 처음부터 맡기기보다는 한 번쯤 직접 해 보는 게 좋다고 생각해요. 그래서 이 글은 처음 하는 분이 하나씩 따라 할 수 있게 썼어요.
 
 ## 전자세금계산서 발행방법
 

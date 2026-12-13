@@ -37,7 +37,7 @@ summary: 의무발행업종(국세청 2026년 5월 기준 142개 업종) 사업�
 thumbnail: /images/thumbnails/cash-receipt.webp
 ogImage: /images/og/cash-receipt.png
 datePublished: 2026-10-02
-dateModified: 2026-11-16
+dateModified: 2026-12-13
 researchedAt: 2026-10-15
 author: operator
 ymyl: medium
@@ -125,6 +125,8 @@ faq:
     answer: 영세·중소가맹점 우대수수료율 대상이 아니에요. 이 경우 적용되는 수수료율은 가맹점이 계약한 각 카드사에 확인하세요.
 related: [/business/business-registration-certificate/, /business/business-registration-application/, /business/vat-preliminary-return/]
 changelog:
+  - date: 2026-12-13
+    summary: 사업용 카드를 등록해 둔 경험을 넣었어요.
   - date: 2026-11-16
     summary: 읽기 쉽게 다시 썼어요. 의무발행 기준, 사업용 신용카드 등록 단계, 우대수수료율, 신규 가맹점 환급 계산을 그림 카드로 바꾸고 문단을 짧게 나눴어요.
   - date: 2026-10-28
@@ -317,6 +319,8 @@ localSources:
 ## 사업용 신용카드 등록
 
 사업용 신용카드는 집안 살림이 아니라 사업 관련 경비에만 쓰는 카드를 국세청에 등록해 두는 제도예요. 등록하면 홈택스에서 사용내역이 조회되고, 부가가치세 신고 때 거래처별 합계 대신 사업용 신용카드로 매입한 합계금액만 적으면 돼요. 신고가 확실히 편해져요.
+
+저도 사업용 카드를 등록해 뒀어요. 매입 자료가 되니까 나중에 세금 계산할 때 꼭 필요하더라고요. 그래서 등록은 꼭 해 두는 게 좋아요.
 
 ### 내 카드 등록해야 하나
 
