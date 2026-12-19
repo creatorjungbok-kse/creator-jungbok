@@ -82,15 +82,15 @@ test('자녀 공제 후 0원(음수 → 0)', () => {
 
 const base = { gross: 3_200_000, meal: 200_000, childcare: 0, childrenUnder6: 0, otherExempt: 0, family: 1, children8to20: 0, rate: 100, companySize: 'under150', age60: false, newHireAfter65: false };
 
-test('전체: 월 320만원(식대 20만원)·가족 1명 → 과세 300만원, 4대보험 291,520, 소득세 74,350, 지방소득세 7,430', () => {
+test('전체: 월 320만원(식대 20만원)·가족 1명 → 과세 300만원, 4대보험 299,840, 소득세 74,350, 지방소득세 7,430', () => {
   const r = calcTakeHome(base);
   assert.equal(r.ok, true);
   const x = r.result;
   assert.equal(x.taxable, 3_000_000);
-  assert.equal(x.insurance.workerTotal, 291_520); // test-social-insurance T1과 같은 기준 보수
+  assert.equal(x.insurance.workerTotal, 299_840); // test-social-insurance T1과 같은 기준 보수
   assert.equal(x.incomeTax, 74_350);
   assert.equal(x.localTax, 7_430);
-  assert.equal(x.net, 3_200_000 - 291_520 - 74_350 - 7_430);
+  assert.equal(x.net, 3_200_000 - 299_840 - 74_350 - 7_430);
   assert.deepEqual(x.notices, []);
 });
 

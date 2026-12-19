@@ -176,6 +176,22 @@ export const commonSources: Source[] = [
     checkedAt: new Date('2026-10-14'),
   },
   {
+    id: 'mohw-nhi-rate-2027',
+    title: '대한민국 정책브리핑 — 제15차 건강보험정책심의위원회 결과(2027년 건강보험료율 7.19% 동결)',
+    publisher: '보건복지부',
+    url: 'https://www.korea.kr/news/policyNewsView.do?newsId=156780681',
+    level: 'S1',
+    checkedAt: new Date('2026-12-19'),
+  },
+  {
+    id: 'mohw-ltc-rate-2027',
+    title: '대한민국 정책브리핑 — 2027년도 장기요양보험료율 0.9994% 결정',
+    publisher: '보건복지부',
+    url: 'https://www.korea.kr/news/policyNewsView.do?newsId=148974757',
+    level: 'S1',
+    checkedAt: new Date('2026-12-19'),
+  },
+  {
     id: '4insure-premium-calc',
     title: '4대사회보험 정보연계센터 — 4대사회보험료 모의계산(2026년 기준)',
     publisher: '4대사회보험 정보연계센터',

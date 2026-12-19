@@ -9,6 +9,6 @@ export const takeHomePay = {
   checkedAt: '2026-10-18',
   sourceIds: [...socialInsuranceCalculator.sourceIds],
   reviewFrom,
-  reviewNote: '2027년 4대보험 요율과 근로소득 간이세액표 개정 여부 확인 후 상수 갱신',
+  reviewNote: '2027년 근로소득 간이세액표 개정 여부, 고용보험 실업급여 보험료율 2.0% 인상안 시행 여부 확인',
   validUntil,
 } as const;

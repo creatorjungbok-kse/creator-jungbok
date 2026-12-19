@@ -25,7 +25,7 @@ const lines = [
 
 <ToolShell id="take-home-pay" title="실수령액 계산기" validUntil={c.validUntil} reviewFrom={c.reviewFrom} reviewNote={c.reviewNote}>
   <p class="tool-scope">
-    <strong>2026년 기준 예상액</strong> · 2026년 3월 개정 간이세액표와 7월 이후 4대보험 요율 기준입니다. 8~20세 자녀 공제액이 늘어난 것도 반영했습니다.
+    <strong>2027년 1월 기준 예상액</strong> · 2027년 4대보험 요율과 2026년 3월 개정 간이세액표 기준입니다. 8~20세 자녀 공제액이 늘어난 것도 반영했습니다.
   </p>
   <noscript><p class="tool-noscript">계산기는 JavaScript가 켜져 있어야 동작합니다. 아래 예시 결과와 계산 근거를 참고하세요.</p></noscript>
 
@@ -177,7 +177,7 @@ const lines = [
     <div class="th-basis__body">
       <ul>
         <li>과세 대상 급여 = 세전 월급 − 비과세(식대 월 20만원까지, 보육수당 6세 이하 자녀 1명당 월 20만원까지, 그 밖에 입력한 금액)</li>
-        <li>4대보험 = 과세 대상 급여 기준, 근로자 몫(국민연금 4.75%, 건강보험 3.595%, 장기요양 건강보험료의 13.14%, 고용보험 0.9%). 4대보험 계산기와 같은 방식</li>
+        <li>4대보험 = 과세 대상 급여 기준, 근로자 몫(국민연금 5%, 건강보험 3.595%, 장기요양 건강보험료의 13.90%, 고용보험 0.9%). 4대보험 계산기와 같은 방식</li>
         <li>소득세 = 근로소득 간이세액표(소득세법 시행령 별표 2, 2026년 2월 27일 개정)의 해당 칸 − 8~20세 자녀 공제(1명 {won(CHILD_DEDUCTION.one)}, 2명 {won(CHILD_DEDUCTION.two)}, 3명부터 1명당 {won(CHILD_DEDUCTION.perExtra)} 추가) → 원천징수 비율 적용 → 10원 미만 버림</li>
         <li>예상 지방소득세 = 소득세의 10%, 10원 미만 버림(잠정 계산 방식)</li>
         <li>연봉 모드 = 연봉 ÷ 12, 원 미만 버림</li>

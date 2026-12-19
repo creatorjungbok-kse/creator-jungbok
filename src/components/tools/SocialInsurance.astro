@@ -6,7 +6,7 @@ import ToolShell from '../ToolShell.astro';
 import { socialInsuranceCalculator as c } from '../../tools/social-insurance-calculator/constants';
 import { commonSources } from '../../data/sources';
 import { calcSocialInsurance } from '../../lib/social-insurance/calculation.ts';
-import { companySizes, npsBaseRange, npsPrevBaseRange } from '../../lib/social-insurance/rules.ts';
+import { companySizes, npsBaseRange } from '../../lib/social-insurance/rules.ts';
 import { formatDate } from '../../lib/format';
 
 const won = (n: number) => `${n.toLocaleString('ko-KR')}원`;
@@ -24,7 +24,7 @@ const rows = [
 
 <ToolShell id="social-insurance-calculator" title="4대보험 계산기" validUntil={c.validUntil} reviewFrom={c.reviewFrom} reviewNote={c.reviewNote}>
   <p class="tool-scope">
-    <strong>2026년 7월 이후 현재 기준</strong> · 근로자 몫 국민연금 4.75%, 건강보험 3.595%, 장기요양(건강보험료의 13.14%), 고용보험 0.9%
+    <strong>2027년 1월 기준</strong> · 근로자 몫 국민연금 5%, 건강보험 3.595%, 장기요양(건강보험료의 13.90%), 고용보험 0.9%
   </p>
   <noscript><p class="tool-noscript">계산기는 JavaScript가 켜져 있어야 동작합니다. 아래 예시 결과와 계산 근거를 참고하세요.</p></noscript>
 
@@ -121,7 +121,7 @@ const rows = [
         <li>4대사회보험 정보연계센터 모의계산과 같은 방식으로 10원 미만을 버렸습니다.</li>
         <li>실제 고지액은 공단에 신고된 기준소득월액·보수월액, 정산, 감면·지원 여부에 따라 달라질 수 있습니다.</li>
         <li>
-          국민연금 기준소득월액 상·하한은 2026년 6월까지 {manwon(npsPrevBaseRange.min)}~{manwon(npsPrevBaseRange.max)}이었습니다. 2026년 1~6월 급여는 이 계산과 다를 수 있습니다.
+          2026년 12월까지의 급여는 2026년 요율(국민연금 4.75%, 장기요양 건강보험료의 13.14%)이라 이 계산과 다릅니다.
         </li>
       </ul>
     </div>
@@ -142,10 +142,10 @@ const rows = [
     <div class="si-basis__body">
       <ul>
         <li>
-          국민연금 = 기준소득월액(천원 미만 절사, {manwon(npsBaseRange.min)}~{manwon(npsBaseRange.max)}, {day(npsBaseRange.from)}~{day(npsBaseRange.to)}) × 4.75%, 근로자·사업주 같은 금액
+          국민연금 = 기준소득월액(천원 미만 절사, {manwon(npsBaseRange.min)}~{manwon(npsBaseRange.max)}, {day(npsBaseRange.from)}~{day(npsBaseRange.to)}) × 5%(2027년 10%의 절반), 근로자·사업주 같은 금액
         </li>
-        <li>건강보험 = 보수월액 × 3.595%(2026년 7.19%의 절반), 근로자·사업주 같은 금액</li>
-        <li>장기요양보험 = 근로자 건강보험료 × (0.9448% ÷ 7.19%), 근로자·사업주 같은 금액</li>
+        <li>건강보험 = 보수월액 × 3.595%(2027년 7.19%의 절반), 근로자·사업주 같은 금액</li>
+        <li>장기요양보험 = 근로자 건강보험료 × (0.9994% ÷ 7.19%), 근로자·사업주 같은 금액</li>
         <li>고용보험 근로자 = 보수 × 0.9%(실업급여 1.8%의 절반)</li>
         <li>고용보험 사업주 = 보수 × 0.9% + 보수 × 회사 규모별 고용안정·직업능력개발 요율(0.25% / 0.45% / 0.65% / 0.85%)을 각각 계산해 더함</li>
         <li>만 60세 이상: 국민연금 제외 / 만 65세 이후 새로 고용: 실업급여 보험료 없음(사업주 고용안정·직업능력개발 몫은 남음)</li>

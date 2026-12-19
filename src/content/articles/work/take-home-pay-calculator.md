@@ -1,8 +1,8 @@
 ---
-title: 실수령액 계산기 2026 월급 연봉별 4대보험 소득세 공제 후 금액
+title: 실수령액 계산기 2027 월급 연봉별 4대보험 소득세 공제 후 금액
 cardTitle: 월급 연봉 실수령액 계산기
-seoTitle: 실수령액 계산기 2026 월급 연봉 세후
-description: 세전 월급이나 연봉을 넣으면 4대보험과 소득세·지방소득세를 뺀 한 달 예상 실수령액을 보여 줘요. 2026년 3월 바뀐 간이세액표 기준이에요.
+seoTitle: 실수령액 계산기 2027 월급 연봉 세후
+description: 세전 월급이나 연봉을 넣으면 4대보험과 소득세·지방소득세를 뺀 한 달 예상 실수령액을 보여 줘요. 2027년 4대보험 요율 기준이에요.
 subcategory: wages
 contentType: cost
 contentMode: evergreen
@@ -18,11 +18,11 @@ synonyms:
   - 연봉계산기
   - 근로소득 간이세액표
   - 월급 세금
-summary: 세전 월급 300만원(비과세 없음, 본인 1명)이면 4대보험 291,520원, 소득세 74,350원, 지방소득세 7,430원을 빼고 한 달에 약 262만원을 받아요. 연봉 4,000만원은 월 3,333,333원 기준으로 약 289만원이에요. 비과세 식대, 부양가족 수, 8~20세 자녀 수에 따라 소득세가 달라져요.
+summary: 세전 월급 300만원(비과세 없음, 본인 1명)이면 4대보험 299,840원, 소득세 74,350원, 지방소득세 7,430원을 빼고 한 달에 약 261만원을 받아요. 연봉 4,000만원은 월 3,333,333원 기준으로 약 288만원이에요. 비과세 식대, 부양가족 수, 8~20세 자녀 수에 따라 소득세가 달라져요.
 thumbnail: /images/thumbnails/take-home-pay-calculator.webp
 ogImage: /images/og/take-home-pay-calculator.png
 datePublished: 2026-10-18
-dateModified: 2026-11-16
+dateModified: 2026-12-19
 researchedAt: 2026-10-18
 author: operator
 ymyl: medium
@@ -46,6 +46,8 @@ faq:
   - question: 입사한 첫 달 월급은 왜 계산 결과와 다르나요?
     answer: 이 계산기는 한 달을 다 일한 달만 계산해요. 건강보험료는 자격을 얻은 날이 속한 달의 다음 달부터 내고, 1일에 입사하면 그 달부터 내요. 국민연금도 1일에 입사했거나 본인이 원한 경우가 아니면 보통 다음 달부터 내요. 첫 달 급여가 일할 계산되는 경우도 있어 결과가 달라져요.
 changelog:
+  - date: 2026-12-19
+    summary: 2027년 4대보험 요율로 계산기와 예시 금액, 그림을 바꿨습니다.
   - date: 2026-11-16
     summary: 읽기 쉽게 다시 썼어요. 공제 순서, 빠지는 6가지, 비과세 식대 비교, 원천징수 비율별 소득세를 그림 카드로 바꾸고 문단을 짧게 나눴어요.
   - date: 2026-10-28
@@ -103,8 +105,8 @@ localSources:
 ## 월급·연봉별 실수령액 예시
 
 <figure class="shot">
-  <a href="/images/articles/take-home-pay-calculator-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/take-home-pay-calculator-card-1.webp" width="800" height="913"><img src="/images/articles/take-home-pay-calculator-card-1-m.webp" width="600" height="1066" alt="세전 월급 300만원에서 공제가 빠지는 순서. 비과세 없음, 본인 1명, 원천징수 100% 기준으로 세전 월급 3,000,000원에서 4대보험 291,520원, 소득세 74,350원, 지방소득세 7,430원을 빼면 월 실수령액 2,626,700원이에요." loading="lazy" decoding="async"></picture></a>
-  <figcaption>세전 월급 300만원이면 한 달에 2,626,700원을 받아요.</figcaption>
+  <a href="/images/articles/take-home-pay-calculator-info-1.webp" class="shot__zoom"><img src="/images/articles/take-home-pay-calculator-info-1.webp" width="880" height="1092" alt="세전 월급 300만원에서 빠지는 금액. 비과세 없음, 본인 1명, 원천징수 100% 기준으로 4대보험 299,840원, 소득세 74,350원, 지방소득세 7,430원을 빼면 월 실수령액은 2,618,380원이에요." loading="lazy" decoding="async"></a>
+  <figcaption>4대보험이 가장 크게 빠져요.</figcaption>
 </figure>
 
 아래 금액은 비과세 급여가 없고, 공제대상가족이 본인 1명, 원천징수 비율 100%인 경우를 계산기에 넣은 결과예요. 원 단위까지 계산기와 같아요.
@@ -113,12 +115,12 @@ localSources:
 
 | 세전 월급 | 4대보험 | 소득세 | 지방소득세 | 월 실수령액 |
 |---|---|---|---|---|
-| 2,156,880원(2026년 최저임금 월 환산액) | 209,530원 | 24,340원 | 2,430원 | 1,920,580원 |
-| 2,500,000원 | 242,920원 | 35,600원 | 3,560원 | 2,217,920원 |
-| 3,000,000원 | 291,520원 | 74,350원 | 7,430원 | 2,626,700원 |
-| 3,500,000원 | 340,100원 | 127,220원 | 12,720원 | 3,019,960원 |
-| 4,000,000원 | 388,690원 | 195,960원 | 19,590원 | 3,395,760원 |
-| 5,000,000원 | 485,870원 | 335,470원 | 33,540원 | 4,145,120원 |
+| 2,236,300원(2027년 최저임금 월 환산액) | 223,480원 | 26,910원 | 2,690원 | 1,983,220원 |
+| 2,500,000원 | 249,860원 | 35,600원 | 3,560원 | 2,210,980원 |
+| 3,000,000원 | 299,840원 | 74,350원 | 7,430원 | 2,618,380원 |
+| 3,500,000원 | 349,800원 | 127,220원 | 12,720원 | 3,010,260원 |
+| 4,000,000원 | 399,780원 | 195,960원 | 19,590원 | 3,384,670원 |
+| 5,000,000원 | 499,730원 | 335,470원 | 33,540원 | 4,131,260원 |
 
 </div>
 
@@ -128,22 +130,22 @@ localSources:
 
 | 연봉 | 한 달 급여(연봉 ÷ 12) | 월 실수령액 |
 |---|---|---|
-| 3,000만원 | 2,500,000원 | 2,217,920원 |
-| 4,000만원 | 3,333,333원 | 2,893,733원 |
-| 5,000만원 | 4,166,666원 | 3,522,776원 |
-| 6,000만원 | 5,000,000원 | 4,145,120원 |
-| 7,000만원 | 5,833,333원 | 4,771,023원 |
+| 3,000만원 | 2,500,000원 | 2,210,980원 |
+| 4,000만원 | 3,333,333원 | 2,884,483원 |
+| 5,000만원 | 4,166,666원 | 3,511,216원 |
+| 6,000만원 | 5,000,000원 | 4,131,260원 |
+| 7,000만원 | 5,833,333원 | 4,754,843원 |
 
 지방소득세는 소득세의 10%에서 10원 미만을 버린 예상액이에요. 실제 급여명세서와는 회사의 신고 금액과 계산 방식에 따라 조금 다를 수 있어요.
 
 ## 실수령액 계산 때 월급에서 빠지는 6가지
 
 <figure class="shot">
-  <a href="/images/articles/take-home-pay-calculator-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/take-home-pay-calculator-card-2.webp" width="800" height="675"><img src="/images/articles/take-home-pay-calculator-card-2-m.webp" width="600" height="1161" alt="월급에서 빠지는 6가지와 근로자 부담. 국민연금은 기준소득월액(41만원부터 659만원까지)의 4.75%, 건강보험은 보수월액의 3.595%, 장기요양보험은 건강보험료의 13.14%, 고용보험은 보수의 0.9%, 소득세는 근로소득 간이세액표로 과세 대상 급여와 공제대상가족 수에 따라, 지방소득세는 소득세의 10%예요. 4대보험 요율은 2026년 7월 이후 기준이에요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/take-home-pay-calculator-info-2.webp" class="shot__zoom"><img src="/images/articles/take-home-pay-calculator-info-2.webp" width="880" height="1164" alt="2027년 월급에서 빠지는 6가지와 근로자 부담. 국민연금 5%(기준소득월액 41만원부터 659만원까지), 건강보험 3.595%, 장기요양 건강보험료의 13.90%, 고용보험 0.9%, 소득세는 간이세액표, 지방소득세는 소득세의 10%예요." loading="lazy" decoding="async"></a>
   <figcaption>4대보험 네 가지와 세금 두 가지가 매달 빠져요.</figcaption>
 </figure>
 
-국민연금은 기준소득월액 41만원부터 659만원까지 범위에서 계산해요. 4대보험 요율은 2026년 7월 이후 기준이고, 자세한 계산은 [4대보험 계산기](/work/social-insurance-calculator/)에 정리해 뒀어요.
+국민연금은 기준소득월액 41만원부터 659만원까지 범위에서 계산해요. 4대보험 요율은 2027년 1월 기준이고, 자세한 계산은 [4대보험 계산기](/work/social-insurance-calculator/)에 정리해 뒀어요.
 
 소득세는 근로소득 간이세액표로 과세 대상 급여와 공제대상가족 수에 따라 정해져요. 회사가 매달 떼는 소득세는 1년 치 세금을 미리 나눠 내는 거예요. 실제 1년 세금은 다음 해 연말정산에서 정해지거든요.
 
@@ -154,8 +156,8 @@ localSources:
 ### 비과세 급여
 
 <figure class="shot">
-  <a href="/images/articles/take-home-pay-calculator-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/take-home-pay-calculator-card-3.webp" width="800" height="496"><img src="/images/articles/take-home-pay-calculator-card-3-m.webp" width="600" height="882" alt="비과세 식대가 있을 때 실수령액 비교. 세전 월급 300만원, 본인 1명 기준으로 식대가 없으면 월 실수령액이 2,626,700원이고, 300만원 중 20만원이 비과세 식대면 2,665,440원이라 한 달에 38,740원 더 받아요." loading="lazy" decoding="async"></picture></a>
-  <figcaption>같은 300만원이라도 비과세 식대 20만원이 있으면 38,740원 더 받아요.</figcaption>
+  <a href="/images/articles/take-home-pay-calculator-info-3.webp" class="shot__zoom"><img src="/images/articles/take-home-pay-calculator-info-3.webp" width="880" height="932" alt="비과세 식대가 있을 때 실수령액 비교. 세전 월급 300만원, 본인 1명 기준으로 식대가 없으면 2,618,380원, 20만원이 비과세 식대면 2,657,670원이라 한 달에 39,290원 더 받아요." loading="lazy" decoding="async"></a>
+  <figcaption>비과세 여부는 급여명세서에서 확인할 수 있어요.</figcaption>
 </figure>
 
 아래 금액까지는 소득세를 매기지 않아요.
@@ -167,7 +169,7 @@ localSources:
 
 비과세 금액은 보통 4대보험 계산에서도 빠져요. 다만 건강보험은 비과세 급여 일부를 빼지 않는 예외가 있어서, 정확한 보험료는 회사가 신고한 보수월액을 확인하세요.
 
-세전 월급 300만원 중 20만원이 비과세 식대라면 실수령액은 2,665,440원이에요. 식대가 없을 때(2,626,700원)보다 38,740원 많죠! 비과세 여부는 급여명세서에서 보면 돼요.
+세전 월급 300만원 중 20만원이 비과세 식대라면 실수령액은 2,657,670원이에요. 식대가 없을 때(2,618,380원)보다 39,290원 많죠! 비과세 여부는 급여명세서에서 보면 돼요.
 
 ### 공제대상가족과 8세부터 20세까지 자녀
 
