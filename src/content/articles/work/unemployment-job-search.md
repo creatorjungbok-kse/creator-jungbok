@@ -29,7 +29,7 @@ summary: 실업급여를 계속 받으려면 실업인정 때마다 재취업활
 thumbnail: /images/thumbnails/unemployment-job-search.webp
 ogImage: /images/og/unemployment-job-search.png
 datePublished: 2026-10-25
-dateModified: 2026-11-16
+dateModified: 2026-12-20
 researchedAt: 2026-10-29
 author: operator
 ymyl: high
@@ -73,6 +73,8 @@ faq:
   - question: 어학원 수강도 구직활동이 되나요?
     answer: 상담 안내에서는 어학학원 수강은 재취업활동으로 인정하지 않는다고 해요. 어학원이 아닌 일반 학원·훈련과정은 구직 희망 직종과 관련 있고 출결과 교육시간이 확인되면, 고용센터장이 인정할 때 구직활동으로 쳐요.
 changelog:
+  - date: 2026-12-20
+    summary: 첫머리를 답부터 보이게 바꾸고 그림 카드 4장(차수별 횟수, 인정 범위, 구직외활동 한도, 4차 준비 순서)을 새로 만들었어요. 내용은 바꾸지 않았어요.
   - date: 2026-11-16
     summary: 읽기 쉽게 다시 썼어요. 차수별 횟수, 인정되는 활동과 안 되는 것, 구직외활동 한도, 4차 준비를 그림 카드로 바꾸고 문단을 짧게 나눴어요.
   - date: 2026-10-29
@@ -131,14 +133,14 @@ localSources:
     level: S1
     checkedAt: 2026-10-25
 ---
-실업급여를 계속 받으려면 실업인정일마다 구직활동을 증명해야 해요. 그런데 차수마다 횟수도, 인정되는 활동도 달라서 헷갈리기 딱 좋죠.
+실업급여 구직활동은 일반 수급자 기준으로 **2·3차는 4주에 1회**, **4차부터는 4주에 2회**예요. 4차부터는 그중 1회를 꼭 입사지원이나 면접으로 채워야 합니다.
 
-일반 수급자 기준으로 차수별 횟수, 인정 기준, 고용24·사람인 제출 방법 순서로 정리했어요. 면접 거절이나 학원 수강이 인정되는지도 같이 볼게요.
+차수마다 횟수도, 인정되는 활동도 달라서 헷갈리기 딱 좋죠. 문의만 하거나 같은 회사에만 계속 지원한 건 인정되지 않으니, 증빙은 지원한 날 바로 챙겨 두세요.
 
 ## 실업급여 구직활동 인정 기준
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-job-search-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-job-search-card-1.webp" width="800" height="528"><img src="/images/articles/unemployment-job-search-card-1-m.webp" width="600" height="948" alt="일반 수급자 기준 실업급여 구직활동 차수별 횟수. 1차는 고용센터에 출석해 집체교육을 받고 따로 낼 활동은 없다. 2차와 3차는 4주에 1회이고 취업특강 같은 구직외활동도 된다. 4차부터는 4주에 2회이고 입사지원이나 면접 같은 구직활동 1회를 꼭 포함하며 4차는 출석한다. 8차부터는 1주에 1회, 구직활동만 인정되고 8차는 출석한다(받는 날이 210일 이상인 사람)." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/unemployment-job-search-info-1.webp" class="shot__zoom"><img src="/images/articles/unemployment-job-search-info-1.webp" width="880" height="1212" alt="일반 수급자 기준 실업급여 구직활동 차수별 횟수. 1차는 출석해서 교육을 받고 따로 낼 활동이 없어요. 2·3차는 4주에 1회이고 취업특강 같은 구직외활동도 돼요. 4차부터는 4주에 2회이고 입사지원·면접 1회가 필수이며 4차는 출석해요. 8차부터는 1주에 1회, 구직활동만 인정되고 8차는 출석해요(받는 날이 210일 이상인 사람)." loading="lazy" decoding="async"></a>
   <figcaption>60세 이상·장애인과 반복 수급자는 기준이 달라요.</figcaption>
 </figure>
 
@@ -179,7 +181,7 @@ localSources:
 ### 인정 안 되는 구직활동
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-job-search-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-job-search-card-2.webp" width="800" height="541"><img src="/images/articles/unemployment-job-search-card-2-m.webp" width="600" height="1051" alt="실업급여 구직활동으로 인정되는 것과 안 되는 것. 인정되는 것은 고용24나 취업포털 입사지원, 채용 면접, 채용박람회 참여 후 면접, 한도 안의 취업특강. 인정 안 되는 것은 같은 회사만 반복 지원, 전화나 인터넷으로 문의만 한 것, 구직 신청과 현저히 다른 공고에 지원, 어학학원 수강." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/unemployment-job-search-info-2.webp" class="shot__zoom"><img src="/images/articles/unemployment-job-search-info-2.webp" width="880" height="1460" alt="실업급여 구직활동으로 인정되는 것과 안 되는 것. 인정되는 것은 고용24·취업포털 입사지원, 채용 면접, 채용박람회 참여 후 면접, 한도 안의 취업특강. 인정 안 되는 것은 같은 회사에만 반복 지원, 전화·인터넷으로 문의만 한 것, 구직 신청과 현저히 다른 공고, 어학학원 수강." loading="lazy" decoding="async"></a>
   <figcaption>지원했다고 다 인정되는 건 아니에요.</figcaption>
 </figure>
 
@@ -232,7 +234,7 @@ localSources:
 ### 2차와 3차 실업인정
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-job-search-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-job-search-card-3.webp" width="800" height="419"><img src="/images/articles/unemployment-job-search-card-3-m.webp" width="600" height="693" alt="일반 수급자의 구직외활동 한도. 수급기간 전체에서 취업특강 2회(2025년 3월 31일 이전 신청자는 3회), 직업심리검사 1회, 심리안정프로그램 1회까지 인정된다. 65세 이상과 장애인은 횟수 제한이 없다." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/unemployment-job-search-info-3.webp" class="shot__zoom"><img src="/images/articles/unemployment-job-search-info-3.webp" width="880" height="1118" alt="일반 수급자의 구직외활동 한도. 수급기간 전체에서 취업특강 2회(2025년 3월 31일 이전 신청자는 3회), 직업심리검사 1회, 심리안정프로그램 1회. 65세 이상과 장애인은 횟수 제한이 없어요." loading="lazy" decoding="async"></a>
   <figcaption>2025년 3월 31일 이전 신청자는 취업특강이 3회예요.</figcaption>
 </figure>
 
@@ -245,7 +247,7 @@ localSources:
 ### 실업급여 구직활동 4차
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-job-search-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-job-search-card-4.webp" width="800" height="774"><img src="/images/articles/unemployment-job-search-card-4-m.webp" width="600" height="1065" alt="일반 수급자의 4차 실업인정 준비 순서. 1 4주에 2회, 그중 입사지원이나 면접 1회라는 횟수를 확인한다. 2 같은 날은 1건만 인정되니 날짜를 나눠 지원한다. 3 고용24 밖에서 지원했다면 공고와 증빙을 그날 저장한다. 4 고용센터에 출석할 때 고용24 밖 증빙을 실물로 챙겨 간다." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/unemployment-job-search-info-4.webp" class="shot__zoom"><img src="/images/articles/unemployment-job-search-info-4.webp" width="880" height="1120" alt="일반 수급자의 4차 실업인정 준비 순서. 4주에 2회 중 입사지원·면접 1회라는 횟수 확인, 같은 날은 1건만 인정되니 날짜 나눠 지원, 고용24 밖 지원은 공고와 증빙을 그날 저장, 고용센터에 실물 증빙을 챙겨 출석." loading="lazy" decoding="async"></a>
   <figcaption>출석 방식은 센터 사정에 따라 바뀔 수 있어요.</figcaption>
 </figure>
 
