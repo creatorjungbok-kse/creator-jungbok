@@ -20,11 +20,17 @@ synonyms:
   - 사업자등록 신청 기간
   - 사업자등록 신청 조회
   - 사업자등록 신청 취소
+  - 개인사업자등록
+  - 개인사업자 등록 방법
+  - 공유오피스 사업자등록
+  - 비상주사무실 사업자등록
+  - 간이 사업자등록
+  - 전자상거래 사업자등록
 summary: 사업자등록은 사업을 시작한 날부터 20일 이내에 신청해야 하고, 시작 전에 미리 신청할 수도 있어요. 홈택스나 가까운 세무서 어디서나 신청할 수 있으며, 세무서는 보통 신청일부터 2일 이내에 사업자등록증을 발급해요.
 thumbnail: /images/thumbnails/business-registration-application.webp
 ogImage: /images/og/business-registration-application.png
 datePublished: 2026-10-06
-dateModified: 2026-11-16
+dateModified: 2026-12-20
 researchedAt: 2026-10-30
 author: operator
 ymyl: medium
@@ -42,7 +48,7 @@ quickFacts:
     - label: 기본 서류
       value: 사업자등록신청서, 사업장을 빌렸다면 임대차계약서 사본
     - label: 늦으면
-      value: 미등록 가산세(사업 개시일부터 등록 신청 전날까지 공급가액 합계의 1%), 등록 전 매입세액 공제 제한
+      value: 미등록 가산세(사업 개시일부터 등록 신청 전날까지 공급가액 합계의 1%, 간이과세자는 공급대가의 0.5%), 등록 전 매입세액 공제 제한
 checklist:
   title: 신청 전에 준비할 것
   items:
@@ -65,13 +71,15 @@ faq:
   - question: 사업자등록 신청서 양식은 어디서 받나요?
     answer: 국세청 누리집 국세정책/제도의 사업자등록 안내 페이지 아래쪽에서 사업자등록신청서(개인사업자용)를 한글 파일로 내려받을 수 있어요. 홈택스로 신청하면 같은 내용을 화면에 입력해요.
   - question: 사업자등록 신청하면 얼마나 걸리나요?
-    answer: 법에 정한 발급 기한은 신청일부터 2일 이내이고, 사업장 확인이 필요하면 5일 이내에서 늘어날 수 있어요. 홈택스 신청은 당일 처리되는 경우도 있어요.
+    answer: 법에 정한 발급 기한은 신청일부터 2일 이내이고, 사업장 확인이 필요하면 5일 이내에서 늘어날 수 있어요. 제가 홈택스로 신청했을 때는 당일에 처리됐어요.
   - question: 꼭 관할 세무서에 가야 하나요?
     answer: 아니에요. 부가가치세법은 사업장 관할 세무서가 아닌 다른 세무서에 신청해도 관할 세무서에 신청한 것으로 봐요. 홈택스로 온라인 신청도 할 수 있어요.
   - question: 사업 시작 전에 산 물건의 부가세도 공제받을 수 있나요?
     answer: 등록 전 매입세액은 원칙적으로 공제되지 않아요. 다만 물건을 산 날이 속한 과세기간이 끝난 뒤 20일 이내에 등록을 신청하면, 등록 신청일부터 그 과세기간 시작일까지 거슬러 올라간 기간의 매입세액은 이 제한에서 빠져요. 다른 공제 요건도 충족하면 공제 대상이 될 수 있어요.
 related: [/business/business-registration-certificate/, /business/cash-receipt/]
 changelog:
+  - date: 2026-12-20
+    summary: 첫머리를 답부터 보이게 바꾸고, 비상주 사무실 주소로 신청할 때 확인할 것과 운영자 경험(임대차계약서 첨부, 사업자 통장 만들 때 사무실 확인), 온라인 판매 때 할 일을 더했어요. 그림 카드를 새로 만들었어요.
   - date: 2026-11-16
     summary: 읽기 쉽게 다시 썼어요. 홈택스 신청 순서, 신청 기간, 늦게 신청했을 때, 과세유형 비교를 그림 카드로 바꾸고 문단을 짧게 나눴어요.
   - date: 2026-10-30
@@ -127,12 +135,14 @@ localSources:
     level: S1
     checkedAt: 2026-10-30
 ---
-가게 계약하고 장비 들이고 나면 그다음이 사업자등록인데, 처음 해 보면 신청서 칸부터 막막하죠. 언제까지 내야 하는지도 헷갈리고요.
+사업자등록은 **사업 시작일부터 20일 안에** 하면 돼요. 홈택스로 신청하면 세무서에 갈 필요가 없고, 수수료도 없습니다.
+
+처음 해 보면 신청서 칸부터 막막하죠. 언제까지 내야 하는지도 헷갈리고요.
 
 ## 사업자등록 신청 방법
 
 <figure class="shot">
-  <a href="/images/articles/business-registration-application-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-registration-application-card-1.webp" width="800" height="913"><img src="/images/articles/business-registration-application-card-1-m.webp" width="600" height="1151" alt="홈택스 사업자등록 신청 순서. 1 로그인 뒤 오른쪽 위 전체메뉴 열기, 2 증명·등록·신청·사업장현황 메뉴 찾기, 3 개인 사업자등록 신청 화면 열기, 4 인적사항·사업장 주소·업종·개업일을 입력하고 서류를 첨부해 제출, 5 사업자등록 민원처리상태 조회에서 처리 결과 보기." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/business-registration-application-info-1.webp" class="shot__zoom"><img src="/images/articles/business-registration-application-info-1.webp" width="880" height="1284" alt="홈택스 사업자등록 신청 다섯 단계. 로그인 후 전체메뉴, 증명·등록·신청·사업장현황에서 사업자등록 신청·정정·휴폐업, 개인 사업자등록 신청, 사업장 주소·업종·개업일 입력과 임대차계약서 첨부, 사업자등록 민원처리상태 조회." loading="lazy" decoding="async"></a>
   <figcaption>홈택스에서는 이 다섯 단계면 신청이 끝나요.</figcaption>
 </figure>
 
@@ -148,13 +158,25 @@ localSources:
 
 중간에 **업종선택** 단계가 따로 있어요. 실제로 하려는 사업을 검색해서 고르면 되고, 애매하면 국세상담센터(국번 없이 126)나 세무서에 물어보세요.
 
-저는 홈택스로 신청했는데, 신청한 날 바로 사업자등록이 완료됐다고 나왔어요. 다만 법에 정한 발급 기한은 2일 이내라서, 현장 확인이 필요하면 더 걸릴 수 있어요.
+저는 홈택스로 신청했는데, 신청한 날 바로 사업자등록이 완료됐다고 나왔어요. 법에 정한 발급 기한은 신청일부터 2일 이내이고, 현장 확인이 필요하면 최대 5일 더 걸릴 수 있어요.
 
 ### 세무서에 가서 신청하기
 
-사업자등록 신청서와 서류를 가까운 세무서 민원봉사실에 내면 돼요. 아래 양식을 미리 써 가면 훨씬 빨라요.
+사업자등록 신청서와 서류를 가까운 세무서 민원봉사실에 내면 돼요. 양식을 미리 써 가면 훨씬 빨라요.
 
 신청도, 사업자등록증 발급도 수수료는 없어요.
+
+## 비상주 사무실로 사업자등록 신청할 때
+
+집이 아닌 곳을 사업장으로 쓰고 싶은데 사무실을 따로 얻기 부담스러우면 **비상주 사무실**을 알아보게 돼요. 저도 비상주 사무실 주소로 사업자등록을 했어요.
+
+신청서의 사업장 소재지는 실제로 사업하는 주소가 원칙이에요. 사업장을 빌렸다면 **임대차계약서 사본**을 같이 내야 하고요. 비상주 주소가 사업장으로 인정되는지는 업종이나 세무서 판단에 따라 달라질 수 있어요.
+
+저는 비상주 사무실 업체에서 임대차계약서를 받아서, 홈택스로 신청할 때 첨부했어요. 비용은 1년에 50만원에서 100만원 정도였어요.
+
+사업자등록 뒤에 사업자 통장을 만들 때는, 비상주 사무실이 **실제로 있는지 확인하러** 나온다는 연락을 받았어요. 정말 와서 사무실 사진을 찍고 갔고요. 비상주 사무실을 쓴다면 이런 확인이 있을 수 있다는 것도 알아 두세요.
+
+계약하기 전에 그 주소로 사업자등록을 해도 되는지, 임대차계약서를 내주는지 업체에 꼭 먼저 물어보세요.
 
 ## 사업자등록 신청서 양식과 작성 예시
 
@@ -201,14 +223,14 @@ localSources:
 | 동업계약서 | 공동사업자인 경우 |
 | 자금출처 명세서 | 금지금, 액체·기체연료 도·소매업, 재사용 재료 수집·판매업, 과세유흥장소 |
 
-국세청 안내 기준이에요. 재외국민이나 외국인은 재외국민등록부등본이나 외국인등록증(또는 여권) 사본도 같이 내요.
+국세청 안내 기준이에요. 재외국민이나 외국인은 재외국민등록부등본이나 외국인등록증(또는 여권) 사본도 같이 내고, 사업장에 상시 머물지 않거나 6개월 이상 국외에 있으면 납세관리인 설정 신고서도 내요.
 
 업종에 따라 더 필요한 서류가 있을 수 있으니 국세상담센터(국번 없이 126)에 한 번 물어보세요.
 
 ## 사업자등록 신청 기간과 늦었을 때
 
 <figure class="shot">
-  <a href="/images/articles/business-registration-application-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-registration-application-card-2.webp" width="800" height="419"><img src="/images/articles/business-registration-application-card-2-m.webp" width="600" height="693" alt="사업자등록 신청 기간. 신청 기한은 사업 개시일부터 20일 이내, 사업자등록증 발급은 신청일부터 2일 이내(공휴일 제외), 현장 확인이 필요하면 5일 이내에서 발급 기한을 늘릴 수 있어요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/business-registration-application-info-2.webp" class="shot__zoom"><img src="/images/articles/business-registration-application-info-2.webp" width="880" height="1034" alt="사업자등록 신청 기간. 신청은 사업 개시일부터 20일 이내, 등록증 발급은 신청일부터 2일 이내(공휴일 제외), 현장 확인이 필요하면 최대 5일 더 늘어날 수 있어요." loading="lazy" decoding="async"></a>
   <figcaption>사업 시작 전에 미리 신청해도 돼요.</figcaption>
 </figure>
 
@@ -219,11 +241,11 @@ localSources:
 ### 늦게 신청하면
 
 <figure class="shot">
-  <a href="/images/articles/business-registration-application-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-registration-application-card-3.webp" width="800" height="455"><img src="/images/articles/business-registration-application-card-3-m.webp" width="600" height="806" alt="사업자등록을 늦게 신청하면 생기는 일. 미등록 가산세는 사업 개시일부터 등록 신청 전날까지 공급가액 합계의 1%예요. 등록 신청 전에 낸 매입세액은 원칙적으로 공제되지 않아요. 다만 산 날이 속한 과세기간이 끝난 뒤 20일 이내에 신청하면 예외가 돼요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/business-registration-application-info-3.webp" class="shot__zoom"><img src="/images/articles/business-registration-application-info-3.webp" width="880" height="1284" alt="사업자등록을 늦게 하면 미등록 가산세로 공급가액 합계의 1%(간이과세자는 공급대가 합계의 0.5%)가 붙고, 등록 전 매입세액은 원칙적으로 공제되지 않아요. 산 날이 속한 과세기간이 끝난 뒤 20일 이내에 신청하면 예외예요." loading="lazy" decoding="async"></a>
   <figcaption>인테리어나 장비를 샀다면 등록을 미루지 마세요.</figcaption>
 </figure>
 
-20일을 넘기면 **미등록 가산세**가 붙어요. 사업 개시일부터 등록 신청 전날까지 공급가액 합계의 1%예요.
+20일을 넘기면 **미등록 가산세**가 붙어요. 사업 개시일부터 등록 신청 전날까지 공급가액 합계의 1%이고, 간이과세자는 공급대가 합계의 0.5%예요.
 
 등록 신청 전에 낸 **매입세액은 원칙적으로 공제가 안 돼요.** 다만 산 날이 속한 과세기간이 끝난 뒤 20일 이내에 신청하면, 그 과세기간 시작일 이후 매입세액은 이 제한에서 빠져요. 다른 공제 요건까지 갖추면 공제 대상이 될 수 있고요.
 
@@ -232,7 +254,7 @@ localSources:
 ## 사업자등록 신청 때 과세유형 고르기
 
 <figure class="shot">
-  <a href="/images/articles/business-registration-application-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/business-registration-application-card-4.webp" width="800" height="456"><img src="/images/articles/business-registration-application-card-4-m.webp" width="600" height="881" alt="사업자등록 신청 때 과세유형 비교. 간이과세자는 첫해 예상 매출이 1억 400만원 미만일 때 신청서에서 간이과세 적용 신고를 함께 해야 하고, 배제업종·배제지역은 안 돼요. 간이과세를 포기하고 일반과세자가 되면 3년 동안 간이과세로 못 돌아가지만, 직전 연도 공급대가 4,800만원 이상이고 기준금액 미만인 경우 등은 예외예요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/business-registration-application-info-4.webp" class="shot__zoom"><img src="/images/articles/business-registration-application-info-4.webp" width="880" height="1230" alt="간이과세자와 일반과세자 비교. 간이과세자는 첫해 예상 매출 1억 400만원 미만일 때 신청서에서 간이과세 적용 신고를 하고, 배제업종·지역은 안 돼요. 간이를 포기하면 3년간 돌아갈 수 없지만 직전 연도 공급대가 4,800만원 이상 1억 400만원 미만 등은 신고하면 예외예요." loading="lazy" decoding="async"></a>
   <figcaption>실제로 할 거래를 먼저 따져 보고 골라요.</figcaption>
 </figure>
 
@@ -240,7 +262,7 @@ localSources:
 
 새로 시작하는 개인사업자는 첫해 예상 매출(공급대가)이 **1억 400만원 미만**이면 이 칸에 간이과세 적용 신고를 같이 해야 간이과세자로 시작해요. 간이과세 배제업종이나 배제지역이면 신고해도 일반과세자가 돼요.
 
-간이과세를 포기하고 일반과세자로 바꾸면, 일반과세를 적용받으려는 달 1일부터 3년이 되는 날이 속하는 과세기간까지 간이과세로 못 돌아가요. 다만 직전 연도 공급대가가 4,800만원 이상이고 간이과세 기준금액 미만인 개인사업자 등은 3년 전이라도 다시 간이과세를 적용받아요.
+간이과세를 포기하고 일반과세자로 바꾸면, 일반과세를 적용받으려는 달 1일부터 3년이 되는 날이 속하는 과세기간까지 간이과세로 못 돌아가요. 다만 직전 연도 공급대가가 4,800만원 이상이고 간이과세 기준금액 미만인 개인사업자 등은 3년이 지나기 전이라도, 적용받으려는 과세기간이 시작하기 10일 전까지 신고하면 다시 간이과세를 적용받을 수 있어요.
 
 저는 처음에 간이과세자로 시작했다가, 세금계산서를 발행해야 하는 일을 하려고 간이과세를 포기하고 일반과세자로 바꿨어요. 그런데 아직 그 일을 안 하고 있어서, 좀 더 생각해 보고 바꿀 걸 하고 후회 중이에요... 실제로 할 거래부터 따져 보고 고르는 걸 추천해요.
 
@@ -266,6 +288,7 @@ localSources:
 
 ### 등록한 다음에 할 일
 
+- 스마트스토어 같은 온라인 판매를 한다면 통신판매업 신고 대상인지도 확인해요. [통신판매업 신고 방법](/business/mail-order-report/)
 - 사업에 쓸 카드를 등록해 두면 부가세 신고가 편해요. [사업용 신용카드 등록 방법](/business/cash-receipt/#사업용-신용카드-등록)
 - 업종에 따라 **10만원 이상 현금 거래**는 현금영수증 발급 의무가 있어요. [현금영수증 의무발행업종](/business/cash-receipt/)
 - 상호, 주소, 업종이 바뀌면 바로 정정해요. [사업자등록 정정신고](/business/business-registration-certificate/#사업자등록-정정신고가-필요한-경우)
