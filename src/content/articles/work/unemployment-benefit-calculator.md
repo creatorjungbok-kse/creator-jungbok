@@ -32,7 +32,7 @@ summary: 2026년 실업급여 하루 금액은 퇴사 전 3개월 평균임금�
 thumbnail: /images/thumbnails/unemployment-benefit-calculator.webp
 ogImage: /images/og/unemployment-benefit-calculator.png
 datePublished: 2026-10-25
-dateModified: 2026-12-13
+dateModified: 2026-12-21
 researchedAt: 2026-10-28
 author: operator
 ymyl: high
@@ -75,6 +75,8 @@ faq:
   - question: 2027년에 퇴사하면 얼마인가요?
     answer: 2027년 하한은 최저임금 10,700원 기준 하루 8시간 68,480원이에요. 상한은 입법예고된 시행령 개정안 기준 70,568원(예정)이에요.
 changelog:
+  - date: 2026-12-21
+    summary: 첫 문단에 하루 금액 범위와 받는 일수를 먼저 두고, 그림 4개를 새로 만들었어요. 2027년 상한은 입법예고안 기준 예정 값으로 두었어요.
   - date: 2026-12-13
     summary: 고용24 실업급여 모의계산 화면을 넣었어요.
   - date: 2026-11-16
@@ -129,14 +131,14 @@ localSources:
     level: S1
     checkedAt: 2026-10-25
 ---
-퇴사를 앞두고 제일 궁금한 게 "실업급여로 한 달에 얼마나 받지?"잖아요. 위 계산기에 숫자 몇 개만 넣으면 하루 금액, 받는 일수, 총액이 한 번에 나와요.
+2026년 실업급여는 하루 8시간 일했다면 대부분 **하루 66,048원부터 68,100원** 사이예요. 퇴사 전 3개월 평균임금의 60%를 상한과 하한으로 자르기 때문이죠.
 
-아래에는 계산기에 뭘 넣어야 하는지, 금액이 어떻게 정해지는지, 근무시간과 기간에 따라 얼마나 달라지는지 정리했어요.
+받는 일수는 나이와 고용보험 가입기간에 따라 **120일부터 270일**까지고, 세금은 떼지 않습니다. 위 계산기에 마지막 근무일, 3개월 임금, 근무시간, 나이, 가입기간을 넣으면 하루 금액과 총액이 바로 나와요.
 
 ## 실업급여 계산기에 넣을 숫자
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-calculator-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-calculator-card-1.webp" width="800" height="657"><img src="/images/articles/unemployment-benefit-calculator-card-1-m.webp" width="600" height="969" alt="실업급여 계산기에 넣을 숫자 다섯 가지. 마지막 근무일, 퇴사 전 3개월 세전 임금 합계(매달 같으면 월급만 넣어도 돼요), 근로계약서 기준 하루 근무시간(8시간이 넘으면 8시간), 퇴사 당시 만 나이와 장애인 여부(50세 이상이나 장애인은 받는 일수가 늘어나요), 고용24나 4대사회보험 정보연계센터에서 확인하는 고용보험 가입기간." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/unemployment-benefit-calculator-info-1.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-calculator-info-1.webp" width="880" height="1290" alt="실업급여 계산기에 넣을 숫자 다섯 가지. 마지막 근무일(3개월 날수와 그 해 최저임금·상한의 기준), 퇴사 전 3개월 세전 임금(매달 같으면 월급만), 근로계약서 기준 하루 근무시간(8시간이 넘으면 8시간), 퇴사 당시 만 나이(50세 이상·장애인은 받는 일수가 늘어요), 고용24나 4대사회보험 정보연계센터에서 확인하는 고용보험 가입기간." loading="lazy" decoding="async"></a>
   <figcaption>급여명세서와 근로계약서를 옆에 두고 넣으면 편해요.</figcaption>
 </figure>
 
@@ -154,7 +156,7 @@ localSources:
 
 <figure class="shot">
   <a href="/images/articles/unemployment-benefit-calculator-shot-1.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-calculator-shot-1.webp" width="690" height="245" alt="고용24 실업급여 모의계산 화면. 만 65세 이후 고용보험에 새로 가입한 사람은 실업급여가 적용되지 않는다는 안내 아래, STEP 1에서 상용근로자·일용 근로자·자영업자·예술인·노무제공자·조기재취업·유형모름 중 수급자격 유형을 고르고, STEP 2에서 간편 모의계산과 상세 모의계산 중 하나를 골라요." loading="lazy" decoding="async"></a>
-  <figcaption>2026년 12월 13일 고용24 실업급여 모의계산 화면이에요.</figcaption>
+  <figcaption>고용24 실업급여 모의계산 화면이에요.</figcaption>
 </figure>
 
 고용24 간편 계산은 월급 ÷ 30으로 잡아요. 이 계산기는 실제 심사처럼 3개월 임금 ÷ 그 기간 날수(89일부터 92일)로 계산해요.
@@ -164,11 +166,11 @@ localSources:
 ## 실업급여 금액 계산법
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-calculator-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-calculator-card-2.webp" width="800" height="419"><img src="/images/articles/unemployment-benefit-calculator-card-2-m.webp" width="600" height="754" alt="2026년 실업급여 하루 금액. 퇴사 전 3개월 세전 임금을 그 3개월 날수(89일부터 92일)로 나눈 1일 평균임금의 60%이고, 상한은 하루 68,100원, 하한은 최저시급 10,320원 × 근무시간 × 80%로 하루 8시간 기준 66,048원이에요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/unemployment-benefit-calculator-info-2.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-calculator-info-2.webp" width="880" height="996" alt="2026년 실업급여 하루 금액 계산. 퇴사 전 3개월 세전 임금을 그 기간 날수로 나눈 뒤 60%를 곱하고, 상한 하루 68,100원과 하한(8시간) 하루 66,048원(최저시급 10,320원 × 8시간 × 80%)으로 잘라요." loading="lazy" decoding="async"></a>
   <figcaption>평균임금의 60%를 구한 뒤 상한과 하한으로 잘라요.</figcaption>
 </figure>
 
-하루 금액은 **퇴사 전 3개월의 1일 평균임금 × 60%예요**. 다만 위아래가 막혀 있어서, 아무리 많이 벌었어도 아무리 적게 벌었어도 정해진 범위 안에서 나와요.
+하루 금액은 퇴사 전 3개월 **1일 평균임금**의 60%예요. 다만 위아래가 막혀 있어서, 아무리 많이 벌었어도 아무리 적게 벌었어도 정해진 범위 안에서 나와요.
 
 퇴사 전 3개월 세전 임금을 그 3개월 날수(89일부터 92일)로 나눠 하루 평균임금을 구하고, 60%를 곱한 다음 상한 하루 68,100원과 하한으로 잘라요. 하루 8시간 근무라면 결과는 대부분 66,048원부터 68,100원 사이예요.
 
@@ -189,11 +191,11 @@ localSources:
 
 하한은 퇴사한 날의 최저시급으로 정해져요. 해가 바뀌어 최저시급이 오르면 그 뒤에 퇴사한 사람의 하한이 오르고, 이미 받고 있는 금액은 그대로예요.
 
-2027년 상한은 9월 22일 입법예고된 개정안(상한을 하한의 약 103% 수준으로 맞추는 방식)으로 계산한 값이에요. 확정되면 바꿀게요.
+2027년 상한은 9월 22일 입법예고된 개정안(상한을 하한의 약 103% 수준으로 맞추는 방식)으로 계산한 값이에요.
 
 ### 월급별 실업급여 금액
 
-월급이 많으면 훨씬 많이 받을 것 같지만... 생각보다 별로 안 달라져요. 상한과 하한 사이가 좁거든요.
+월급이 많으면 훨씬 많이 받을 것 같지만, 생각보다 별로 안 달라져요. 상한과 하한 사이가 좁거든요.
 
 2026년, 하루 8시간, 35세, 가입기간 1년 이상 3년 미만(150일), 마지막 근무일 9월 30일(3개월 92일)로 계산하면 이래요.
 
@@ -207,14 +209,14 @@ localSources:
 
 340만원 총액은 고용24 모의계산처럼 원 미만을 버리기 전 하루 금액(66,521.7원)으로 곱한 값이라 66,521원 × 150일과 조금 달라요.
 
-하루 8시간 일했고 3개월이 92일이라면 월급이 **약 338만원 이하면 하한, 약 348만원 이상이면 상한**이에요. 3개월이 89일이나 90일이면 기준선이 조금씩 내려가요.
+하루 8시간 일했고 3개월이 92일이라면 월급이 약 **338만원** 이하면 하한, 약 **348만원** 이상이면 상한이에요. 3개월이 89일이나 90일이면 기준선이 조금씩 내려가요.
 
 그 사이에 있을 때만 월급 따라 금액이 조금씩 달라져요. 결국 대부분 하루 66,048원부터 68,100원 사이예요.
 
 ## 실업급여 한 달 금액과 근무시간별 차이
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-calculator-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-calculator-card-3.webp" width="800" height="601"><img src="/images/articles/unemployment-benefit-calculator-card-3-m.webp" width="600" height="1005" alt="2026년 최저시급 10,320원 기준 근무시간별 실업급여 하한과 4주(28일) 금액. 8시간은 하루 66,048원, 28일 1,849,344원. 7시간은 하루 57,792원, 28일 1,618,176원. 6시간은 하루 49,536원, 28일 1,387,008원. 5시간은 하루 41,280원, 28일 1,155,840원. 4시간은 하루 33,024원, 28일 924,672원." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/unemployment-benefit-calculator-info-3.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-calculator-info-3.webp" width="880" height="1234" alt="2026년 근무시간별 실업급여 하한과 4주(28일) 금액. 8시간 66,048원·1,849,344원, 7시간 57,792원·1,618,176원, 6시간 49,536원·1,387,008원, 5시간 41,280원·1,155,840원, 4시간 33,024원·924,672원. 상한을 받으면 근무시간과 상관없이 28일에 1,906,800원." loading="lazy" decoding="async"></a>
   <figcaption>상한을 받으면 근무시간과 상관없이 28일에 1,906,800원이에요.</figcaption>
 </figure>
 
@@ -235,7 +237,7 @@ localSources:
 ## 실업급여 기간은 나이와 근무기간으로 정해져요
 
 <figure class="shot">
-  <a href="/images/articles/unemployment-benefit-calculator-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/unemployment-benefit-calculator-card-4.webp" width="800" height="576"><img src="/images/articles/unemployment-benefit-calculator-card-4-m.webp" width="600" height="1198" alt="실업급여 받는 일수. 50세 미만은 고용보험 가입기간 1년 미만 120일, 1년 이상 3년 미만 150일, 3년 이상 5년 미만 180일, 5년 이상 10년 미만 210일, 10년 이상 240일이에요. 50세 이상과 장애인은 1년 미만 120일, 1년 이상 3년 미만 180일, 3년 이상 5년 미만 210일, 5년 이상 10년 미만 240일, 10년 이상 270일이에요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/unemployment-benefit-calculator-info-4.webp" class="shot__zoom"><img src="/images/articles/unemployment-benefit-calculator-info-4.webp" width="880" height="1130" alt="실업급여 받는 일수. 고용보험 가입기간 1년 미만은 모두 120일, 1년 이상 3년 미만은 50세 미만 150일·50세 이상과 장애인 180일, 3년 이상 5년 미만 180일·210일, 5년 이상 10년 미만 210일·240일, 10년 이상 240일·270일. 마지막 근무일 다음 날부터 1년이 지나면 일수가 남아도 못 받아요." loading="lazy" decoding="async"></a>
   <figcaption>마지막 근무일 다음 날부터 1년이 지나면 일수가 남아도 못 받아요.</figcaption>
 </figure>
 
@@ -248,7 +250,7 @@ localSources:
 
 2026년 하루 8시간 기준 150일이면 약 991만원에서 1,022만원 사이예요. 50세 이상에 10년 이상 가입했다면 약 1,783만원에서 1,839만원 사이고요. 금액보다 받는 일수를 가르는 나이와 가입기간이 총액을 더 크게 바꾸는 셈이에요.
 
-마지막 근무일 다음 날부터 **1년이 지나면 일수가 남아 있어도 못 받아요.** 실업 신고 뒤 7일 대기기간도 있으니 퇴사하고 바로 신청하는 게 손해가 없어요.
+마지막 근무일 다음 날부터 **1년**이 지나면 일수가 남아 있어도 못 받아요. 실업 신고 뒤 7일 대기기간도 있으니 퇴사하고 바로 신청하는 게 손해가 없어요.
 
 ### 앞으로 바뀔 수 있는 것
 
@@ -266,10 +268,10 @@ localSources:
 
 ## 실업급여 계산기로 계산되지 않는 경우
 
-- **받을 수 있는지 판정**은 이 계산기가 하지 않아요. 퇴사 전 18개월 동안 고용보험 가입일(피보험 단위기간)이 180일 이상이고, 권고사직·계약만료처럼 비자발적으로 그만둔 경우가 기본이에요. 조건은 [실업급여 조건](/work/unemployment-benefit/)에 정리해 뒀어요
+- **받을 수 있는지 판정**은 이 계산기가 하지 않아요. 퇴사 전 18개월 동안 고용보험 가입일(피보험 단위기간)이 180일 이상이고, 권고사직·계약만료처럼 비자발적으로 그만둔 경우가 기본이에요. 조건은 [실업급여 조건](/work/unemployment-benefit/)에서 볼 수 있어요
 - **일용근로자, 자영업자, 예술인, 노무제공자**는 계산 방법이 달라요. 퇴사 전 3개월 안에 여러 직장에 다녔다면 그 기간 임금을 다 합쳐 넣으면 비슷하게 나와요
 - 평균임금이 통상임금보다 적으면 통상임금으로 계산하는데, 이 계산기는 입력한 임금으로만 계산해요
 - 받는 동안 번 소득이 있으면 실업급여가 줄어들 수 있어요
 - 주 15시간(월 60시간) 미만으로 일한 **초단시간 근로자**는 원칙적으로 고용보험 적용 대상이 아니에요. 3개월 이상 계속 일했다면 적용될 수 있어요
 
-하루 8시간 일했다면 월급이 많든 적든 하루 6만원대로 비슷하게 나와서, 생각보다 적다고 느껴질 거예요.
+퇴사 날짜가 정해졌다면 마지막 근무일부터 넣어 보세요. 그날이 어느 해에 속하느냐에 따라 최저임금과 하한이 달라집니다.
