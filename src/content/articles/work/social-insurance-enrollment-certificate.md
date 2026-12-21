@@ -2,7 +2,7 @@
 title: 4대보험 가입확인서 발급 방법 정부24 조회 출력하는 법
 seoTitle: 4대보험 가입확인서 발급 방법 정부24 출력
 cardTitle: 4대보험 가입확인서 발급 방법
-description: 4대보험 가입확인서(가입내역 확인서)를 정부24·4대사회보험 포털에서 신청하고 처리 상태 조회, 출력, 무인발급기 대안까지 정리했어요.
+description: 4대보험 가입확인서(가입내역 확인서)를 정부24·4대사회보험 포털에서 신청하고 처리 상태 조회, 출력, 무인발급기 대안까지 정리했습니다.
 subcategory: insurance
 contentType: guide
 contentMode: evergreen
@@ -24,7 +24,7 @@ summary: 4대보험 가입확인서나 가입증명서를 찾는다면 보통 �
 thumbnail: /images/thumbnails/social-insurance-enrollment-certificate.webp
 ogImage: /images/og/social-insurance-enrollment-certificate.png
 datePublished: 2026-10-24
-dateModified: 2026-11-16
+dateModified: 2026-12-21
 researchedAt: 2026-11-01
 author: operator
 ymyl: low
@@ -70,6 +70,8 @@ faq:
   - question: 경력증명으로 쓸 수 있나요?
     answer: 현재 가입 현황을 보여 주는 서류라서 경력 전체를 증명하지는 않아요. 경력 증빙으로 받아주는지, 어떤 서류를 원하는지 제출처에 먼저 확인해 보세요.
 changelog:
+  - date: 2026-12-21
+    summary: 첫 문단에 결론을 먼저 두고, 한 기관 자료만 와도 출력가능으로 바뀐다는 점과 모바일 발급 안내를 정보연계센터 기준으로 더했어요. 그림 4개를 새로 만들었어요.
   - date: 2026-11-16
     summary: 읽기 쉽게 다시 썼어요. 신청 순서, 출력 규칙, 출력 전 프린터 확인, 무인발급기 보험별 증명서를 그림 카드로 바꾸고 문단을 짧게 나눴어요.
   - date: 2026-11-01
@@ -77,7 +79,7 @@ changelog:
   - date: 2026-10-28
     summary: 내용은 그대로 두고 읽기 쉽게 다시 정리했어요. 문단을 짧게 나누고, 인터넷 신청 순서·출력 전 확인할 것·무인민원발급기에서 뗄 수 있는 서류 그림 3개와 출력 전 확인 표를 넣었어요.
 related: [/work/health-insurance-qualification-certificate/, /work/social-insurance-calculator/, /work/take-home-pay-calculator/, /work/health-insurance-dependent/]
-sourceIds: [local:gov24-si4-cert, local:4insure-cert-guide, local:gov24-kiosk]
+sourceIds: [local:gov24-si4-cert, local:4insure-cert-guide, local:4insure-main, local:gov24-kiosk]
 localSources:
   - id: local:gov24-si4-cert
     title: 4대사회보험 가입자 가입내역 확인서(개인)
@@ -90,7 +92,13 @@ localSources:
     publisher: 4대사회보험 정보연계센터
     url: https://www.4insure.or.kr/pbiz/gdne/cerfUtztnAnc.do
     level: S1
-    checkedAt: 2026-11-01
+    checkedAt: 2026-12-20
+  - id: local:4insure-main
+    title: 4대사회보험 정보연계센터 메인(개인 증명서 모바일 발급 안내)
+    publisher: 4대사회보험 정보연계센터
+    url: https://www.4insure.or.kr/pbiz/main/main.do
+    level: S1
+    checkedAt: 2026-12-21
   - id: local:gov24-kiosk
     title: 무인민원발급안내(건강보험·국민연금·고용산재보험 증명서 종류·수수료)
     publisher: 정부24
@@ -98,13 +106,13 @@ localSources:
     level: S1
     checkedAt: 2026-10-24
 ---
-회사나 기관에서 4대보험 가입확인서를 내라는데, 어디서 어떤 이름으로 떼는지부터 막히죠. 신청했는데 바로 출력이 안 되면 더 답답하고요.
+4대보험 가입확인서는 정부24나 4대사회보험 정보연계센터에서 **4대사회보험 가입자 가입내역 확인서**로 신청해요. 인터넷은 24시간 되고, 신청한 뒤 네 보험 자료가 모두 왔는지 확인하고 출력하면 됩니다.
 
-신청부터 처리 상태 조회, 출력, 무인발급기에서 대신 뗄 수 있는 서류까지 순서대로 정리했어요.
+출력은 출력가능일부터 90일 안에 딱 1번이에요. 무인민원발급기에서는 이 서류 대신 보험별 증명서를 떼야 하죠.
 
 ## 4대보험 가입확인서 정식 이름과 서류 고르기
 
-'4대보험 가입확인서'나 '4대보험 가입증명서'를 찾고 있다면, 보통 정부24에서 **4대사회보험 가입자 가입내역 확인서(개인)라는 이름으로** 신청해요.
+'4대보험 가입확인서'나 '4대보험 가입증명서'를 찾고 있다면, 보통 정부24에서 **4대사회보험 가입자 가입내역 확인서**(개인)라는 이름으로 신청해요.
 
 이 서류는 네 보험의 **현재 가입 현황**만 보여 줘요. 예전 직장 이력이나 보험료를 다 냈는지는 다른 서류로 증명해야 해요.
 
@@ -119,7 +127,7 @@ localSources:
 ## 4대보험 가입확인서 발급 방법
 
 <figure class="shot">
-  <a href="/images/articles/social-insurance-enrollment-certificate-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/social-insurance-enrollment-certificate-card-1.webp" width="800" height="387"><img src="/images/articles/social-insurance-enrollment-certificate-card-1-m.webp" width="600" height="939" alt="4대사회보험 가입자 가입내역 확인서 신청 순서. 1단계 정부24나 정보연계센터에서 신청, 2단계 처리중 상태에서 세 공단에 가입내역 확인 요청, 3단계 출력가능으로 바뀌면 네 보험이 모두 처리됐는지 확인, 4단계 출력가능일부터 90일 안에 1번 출력." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/social-insurance-enrollment-certificate-info-1.webp" class="shot__zoom"><img src="/images/articles/social-insurance-enrollment-certificate-info-1.webp" width="880" height="1120" alt="4대보험 가입확인서 발급 순서 네 단계. 1 정부24나 4대사회보험 정보연계센터에서 온라인 신청, 2 처리중 상태에서 세 공단에 가입내역 확인 요청, 3 출력가능으로 바뀌면 국민연금·건강보험·고용보험·산재보험이 모두 왔는지 확인, 4 출력가능일부터 90일 안에 1번 출력. 정식 이름은 4대사회보험 가입자 가입내역 확인서예요." loading="lazy" decoding="async"></a>
   <figcaption>신청하고, 네 보험이 모두 처리됐는지 본 다음 출력해요.</figcaption>
 </figure>
 
@@ -136,22 +144,22 @@ localSources:
 
 출력할 수 있는지는 정보연계센터의 **증명서 신청현황 → 처리여부**에서 봐요. 상태는 처리중, 출력가능(또는 처리오류), 출력완료(또는 기간만료) 순서로 바뀌어요.
 
-[새로고침]을 누르면 네 기관의 자료 상태가 다시 갱신돼요. 처리 시간은 원인에 따라 바로 끝나기도 하고, 꽤 오래 걸리기도 해요.
+[새로고침]을 누르면 네 기관의 자료 상태가 다시 갱신돼요.
 
 ## 4대보험 가입확인서 출력
 
 <figure class="shot">
-  <a href="/images/articles/social-insurance-enrollment-certificate-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/social-insurance-enrollment-certificate-card-2.webp" width="800" height="419"><img src="/images/articles/social-insurance-enrollment-certificate-card-2-m.webp" width="600" height="754" alt="4대보험 가입확인서 출력 규칙. 출력은 출력가능일부터 90일 안에, 신청 1건당 1번만 돼요. 국민연금공단·국민건강보험공단·근로복지공단 지사 창구는 평일 9시부터 18시까지예요(공휴일 제외)." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/social-insurance-enrollment-certificate-info-2.webp" class="shot__zoom"><img src="/images/articles/social-insurance-enrollment-certificate-info-2.webp" width="880" height="1126" alt="4대보험 가입확인서 출력 규칙. 처리 상태는 처리중, 출력가능 또는 처리오류, 출력완료 또는 기간만료 순서로 바뀌어요. 출력은 신청 1건당 1번, 출력가능일부터 90일 안에 해야 하고 지나면 기간만료라 새로 신청해요. 자료가 안 온 보험은 '-'로 찍히고 그 기관 직인도 빠져요." loading="lazy" decoding="async"></a>
   <figcaption>90일은 출력 기간이지 서류 유효기간이 아니에요.</figcaption>
 </figure>
 
-여기서 놓치기 쉬운 게 있어요. **일부 보험 항목만 처리된 상태에서도 출력이 된다는 점**이에요.
+여기서 놓치기 쉬운 게 있어요. 네 기관 중 **한 곳 자료만 와도** 상태가 출력가능으로 바뀌고, 그대로 출력도 됩니다.
 
 그래서 네 보험 각각 처리됐는지 꼭 봐야 해요. 기관별 도착 여부는 [출력가능]이나 접수번호를 눌러 보면 나와요.
 
 <figure class="shot">
   <a href="/images/articles/si-cert-4insure-status.webp" class="shot__zoom"><img src="/images/articles/si-cert-4insure-status.webp" width="800" height="701" alt="4대사회보험 정보연계센터 증명서 발급 도우미 화면. 1번 처리여부 진행순서는 처리중, 출력가능(또는 처리오류), 출력완료(또는 기간만료), 2번 출력은 출력가능일로부터 90일 이내의 기간에 1회에 한하여 가능하고 기간을 초과하면 기간만료, 3번 일부 기관의 자료가 수신되지 않은 상태에서도 출력할 수 있지만 확인되지 않은 기관의 자료는 '-'로 표시되고 직인도 날인되지 않는다는 부분이 빨간 상자로 표시돼 있어요." loading="lazy" decoding="async"></a>
-  <figcaption>4대사회보험 정보연계센터 ‘이용안내 → 증명서 발급 도우미’ 화면이에요. (2026년 11월 1일 확인)</figcaption>
+  <figcaption>4대사회보험 정보연계센터 ‘이용안내 → 증명서 발급 도우미’ 화면이에요.</figcaption>
 </figure>
 
 출력은 **출력가능일부터 90일 안에, 신청 1건당 1번**만 돼요. 90일이 지나면 '기간만료'가 되니, 다시 필요하면 새로 신청하면 돼요.
@@ -163,7 +171,7 @@ localSources:
 ### 출력 전 프린터 확인
 
 <figure class="shot">
-  <a href="/images/articles/social-insurance-enrollment-certificate-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/social-insurance-enrollment-certificate-card-3.webp" width="800" height="570"><img src="/images/articles/social-insurance-enrollment-certificate-card-3-m.webp" width="600" height="748" alt="4대보험 가입확인서 출력 전 프린터 확인. 컴퓨터와 직접 연결된 프린터이거나 IP가 있는 네트워크 프린터인지, 진행 중인 다른 인쇄 작업이 없는지, 테스트 페이지가 정상으로 나오는지, 용지와 토너가 충분한지 확인해요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/social-insurance-enrollment-certificate-info-3.webp" class="shot__zoom"><img src="/images/articles/social-insurance-enrollment-certificate-info-3.webp" width="880" height="1140" alt="4대보험 가입확인서 출력 전 프린터 확인 네 가지. PC에 직접 연결했거나 IP가 있는 네트워크 프린터인지, 다른 인쇄 작업이 걸려 있지 않은지, 테스트 페이지가 정상으로 나오는지, 용지와 토너가 넉넉한지." loading="lazy" decoding="async"></a>
   <figcaption>다른 인쇄 작업이 걸려 있으면 출력이 안 돼요.</figcaption>
 </figure>
 
@@ -173,9 +181,9 @@ localSources:
 
 ### 모바일로 낼 때
 
-공식 안내에 나온 신청 방법은 정부24와 4대사회보험 포털의 온라인 신청이고, 출력은 프린터에 연결된 PC에서 해요.
+4대사회보험 정보연계센터는 개인 증명서 발급을 **모바일**에서도 할 수 있다고 안내해요. 다만 출력 규칙은 같아서 90일 안에 1번이고, 문서 위·변조 방지 프로그램이 적용된 채로 발급됩니다.
 
-휴대폰으로 바로 내야 한다면 [건강보험 자격득실확인서](/work/health-insurance-qualification-certificate/)처럼 보험별 증명서를 앱에서 받을 수 있는지 제출처와 같이 확인해 보세요.
+종이로 내야 한다면 프린터에 연결된 PC에서 출력하는 게 마음 편해요. 휴대폰으로 바로 내야 한다면 [건강보험 자격득실확인서](/work/health-insurance-qualification-certificate/)처럼 보험별 증명서를 앱에서 받을 수 있는지 제출처와 같이 확인해 보세요.
 
 ### 다른 기관에 낼 때
 
@@ -186,7 +194,7 @@ localSources:
 ## 4대보험 가입확인서 무인발급기
 
 <figure class="shot">
-  <a href="/images/articles/social-insurance-enrollment-certificate-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/social-insurance-enrollment-certificate-card-4.webp" width="800" height="455"><img src="/images/articles/social-insurance-enrollment-certificate-card-4-m.webp" width="600" height="693" alt="무인민원발급기에서 뗄 수 있는 보험별 증명서. 건강보험은 자격득실확인서와 자격확인서, 국민연금은 가입자 가입증명과 연금산정용 가입내역 확인서, 고용·산재보험은 고용보험 자격이력내역서(근로자용)와 고용·산재보험가입증명원이에요. 정부24 안내 목록 기준 수수료는 무료이고 본인 확인이 필요해요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/social-insurance-enrollment-certificate-info-4.webp" class="shot__zoom"><img src="/images/articles/social-insurance-enrollment-certificate-info-4.webp" width="880" height="1166" alt="무인민원발급기에서 뗄 수 있는 보험별 증명서. 건강보험은 자격득실확인서와 자격확인서, 국민연금은 가입자 가입증명과 연금산정용 가입내역 확인서, 고용·산재보험은 고용보험 자격이력내역서(근로자용)와 고용·산재보험가입증명원. 네 보험을 모은 확인서는 목록에 없고, 정부24 안내 목록 기준 수수료 무료에 본인 확인이 필요해요." loading="lazy" decoding="async"></a>
   <figcaption>설치 장소마다 서류·시간·수수료가 다르기도 해요.</figcaption>
 </figure>
 
