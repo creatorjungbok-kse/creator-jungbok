@@ -34,7 +34,7 @@ summary: 건강보험 자격득실확인서는 건강보험 자격을 언제 얻
 thumbnail: /images/thumbnails/health-insurance-qualification-certificate.webp
 ogImage: /images/og/health-insurance-qualification-certificate.png
 datePublished: 2026-10-23
-dateModified: 2026-11-16
+dateModified: 2026-12-22
 researchedAt: 2026-11-01
 author: operator
 ymyl: low
@@ -79,6 +79,8 @@ faq:
   - question: 받은 서류가 진짜인지 제출처는 어떻게 확인하나요?
     answer: 국민건강보험공단 홈페이지의 '증명서 진위확인'에서 확인해요. 다만 발급한 지 3개월이 지난 증명서는 이 메뉴에서 조회되지 않아요. 증명서를 언제까지 써도 되는지는 제출처가 정하는 기준을 따르세요.
 changelog:
+  - date: 2026-12-22
+    summary: 첫 문단을 운영자 경험과 발급처로 시작하게 바꾸고, 그림 4개를 새로 만들었어요.
   - date: 2026-11-16
     summary: 읽기 쉽게 다시 썼어요. 비슷한 서류 비교, 발급처별 방법, 정부24 발급 순서, 앱 팩스 보내는 법을 그림 카드로 바꾸고 표를 문장으로 풀었어요.
   - date: 2026-11-01
@@ -153,63 +155,63 @@ localSources:
     level: S1
     checkedAt: 2026-10-23
 ---
-건강보험 자격득실확인서를 내라는데 어디서 떼는지, 휴대폰으로도 되는지 막막하죠. PDF로 달라, 팩스로 보내 달라 하면 더 헷갈리고요.
+정부지원사업 서류로 건강보험 자격득실확인서를 내야 했을 때, 저는 휴대폰 앱으로 받았어요. 신청하니까 바로 나오더라고요.
 
-저는 정부지원사업 서류로 내야 해서 휴대폰 앱으로 직접 발급해 봤는데요. 신청하니까 바로 나오더라고요.
+자격득실확인서는 정부24, 국민건강보험공단 홈페이지, **건강보험25시** 앱에서 무료로 떼요. 팩스로 보내 달라고 하면 앱에서 바로 보내면 되고, 홈택스에서는 발급되지 않습니다.
 
 ## 건강보험 자격득실확인서란
 
 <figure class="shot">
-  <a href="/images/articles/health-insurance-qualification-certificate-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/health-insurance-qualification-certificate-card-1.webp" width="800" height="496"><img src="/images/articles/health-insurance-qualification-certificate-card-1-m.webp" width="600" height="1007" alt="자격득실확인서와 자격확인서 비교. 자격득실확인서는 건강보험 자격을 얻은 날과 잃은 날 이력을 보여 주어 예전 직장 가입 기간이나 퇴사 뒤 자격상실일을 보여 줄 때 써요. 자격확인서는 지금의 건강보험 자격을 보여 주어 현재 가입자인지 피부양자인지 보여 줄 때 써요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/health-insurance-qualification-certificate-info-1.webp" class="shot__zoom"><img src="/images/articles/health-insurance-qualification-certificate-info-1.webp" width="880" height="896" alt="자격득실확인서와 자격확인서 비교. 자격득실확인서는 건강보험 자격을 얻은 날·잃은 날 이력을 보여 주어 예전 직장 가입 기간이나 퇴사 후 자격상실일을 보일 때 쓰고, 자격확인서는 지금의 건강보험 자격을 보여 주어 현재 가입자인지 피부양자인지 보일 때 써요." loading="lazy" decoding="async"></a>
   <figcaption>이력이 필요하면 자격득실확인서, 지금 상태만 필요하면 자격확인서예요.</figcaption>
 </figure>
 
-건강보험 자격을 **언제 얻고 언제 잃었는지** 보여 주는 증명서예요. 수수료는 없고, 퇴사 뒤 직장 건강보험 자격을 잃은 날(자격상실일)도 여기에 나와요.
+건강보험 자격을 **언제 얻고 언제 잃었는지** 보여 주는 증명서예요. 수수료는 없고, 퇴사 뒤 직장 건강보험 자격을 잃은 날(자격상실일)도 여기에 나옵니다.
 
 지금 가입자나 피부양자인 사람은 물론이고 예전에 가입자·피부양자였던 사람도 떼요.
 
-이름이 비슷한 서류가 있어서 헷갈리기 쉬워요. 제출처가 이력을 보려는 거면 자격득실확인서, 지금 상태만 보려는 거면 자격확인서를 내면 돼요. 국민연금·고용보험·산재보험까지 한 장으로 보려면 [4대보험 가입확인서(가입내역 확인서)](/work/social-insurance-enrollment-certificate/)를 떼세요.
+이름이 비슷한 서류가 있어서 헷갈리기 쉽죠. 제출처가 이력을 보려는 거면 자격득실확인서, 지금 상태만 보려는 거면 자격확인서를 내면 돼요. 국민연금·고용보험·산재보험까지 한 장으로 보려면 [4대보험 가입확인서(가입내역 확인서)](/work/social-insurance-enrollment-certificate/)를 떼세요.
 
 ### 피부양자도 뗄 수 있나
 
-네, 돼요. 공단은 이 서류를 **피부양자였거나 지금 피부양자인 사람**의 이력도 확인하는 증명서로 안내해요. 피부양자 본인이 본인 인증으로 직접 떼면 돼요.
+네, 돼요. 공단은 이 서류를 **피부양자였거나 지금 피부양자인 사람**의 이력도 확인하는 증명서로 안내해요. 피부양자 본인이 본인 인증으로 직접 떼면 됩니다.
 
 다만 피부양자 등록처럼 가족관계를 확인해야 하는 일에는 이 서류만으로는 모자라기도 해요. [건강보험 피부양자 조건](/work/health-insurance-dependent/)과 제출처 안내를 같이 보세요.
 
 ## 건강보험 자격득실확인서 발급 방법
 
 <figure class="shot">
-  <a href="/images/articles/health-insurance-qualification-certificate-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/health-insurance-qualification-certificate-card-2.webp" width="800" height="601"><img src="/images/articles/health-insurance-qualification-certificate-card-2-m.webp" width="600" height="1066" alt="자격득실확인서 발급처별 방법. 정부24는 본인 인증 후 인쇄하거나 전자문서지갑으로 받아요. 공단 홈페이지는 본인 인증 후 인쇄, 팩스, 전자증명서로 받아요. 건강보험25시 앱은 본인 인증 후 팩스나 전자증명서로 받아요. 무인민원발급기는 지문 등으로 본인 확인 후 종이로, 공단 지사는 신분증을 들고 가서 종이로 받아요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/health-insurance-qualification-certificate-info-2.webp" class="shot__zoom"><img src="/images/articles/health-insurance-qualification-certificate-info-2.webp" width="880" height="1160" alt="자격득실확인서 발급처별 받는 방법. 정부24는 인쇄와 전자문서지갑, 공단 홈페이지는 인쇄·팩스·전자증명서, 건강보험25시 앱은 팩스와 전자증명서, 무인민원발급기는 본인 확인 후 종이, 공단 지사는 신분증을 들고 가서 종이로 받아요. 수수료는 없고 홈택스에서는 안 되며, 고객센터 1577-1000 디지털 ARS로도 팩스를 받아요." loading="lazy" decoding="async"></a>
   <figcaption>휴대폰만 있으면 건강보험25시 앱으로 바로 받아요.</figcaption>
 </figure>
 
 <figure class="shot">
   <a href="/images/articles/health-cert-nhis-methods.webp" class="shot__zoom"><img src="/images/articles/health-cert-nhis-methods.webp" width="800" height="627" alt="국민건강보험공단 자격득실확인서 민원서비스 안내 화면. 1번 홈페이지 프린트 발급, 팩스전송, 전자증명서, 2번 모바일 앱(건강보험25시) 팩스전송, 전자증명서, 3번 고객센터(1577-1000) 팩스전송, 4번 전자증명서는 정부 전자문서지갑이 있는 경우에만 발급 및 확인 가능하고 전자문서지갑은 건강보험25시, 정부24, 네이버, 카카오톡 등이라는 부분이 빨간 상자로 표시돼 있어요." loading="lazy" decoding="async"></a>
-  <figcaption>국민건강보험공단 ‘민원서비스 → 자격득실확인서’ 안내 화면이에요. (2026년 11월 1일 확인)</figcaption>
+  <figcaption>국민건강보험공단 ‘민원서비스 → 자격득실확인서’ 안내 화면이에요.</figcaption>
 </figure>
 
 정부24는 검색창에 건강보험 자격득실 확인서를 넣고 발급하기를 눌러요. 공단 홈페이지는 민원서비스 > 서비스찾기 > 자격득실확인서 > 발급하기 순서고, 건강보험25시 앱은 휴대폰만 있으면 바로 돼요.
 
-무인민원발급기는 24시간·무료가 원칙인데 설치 장소마다 조금씩 달라요. 공단 지사에 신분증을 들고 가서 방문 발급해도 되고요.
+무인민원발급기는 24시간·무료가 원칙인데 설치 장소마다 조금씩 다릅니다. 공단 지사에 신분증을 들고 가서 방문 발급해도 되고요.
 
 - 전화로도 팩스 발급이 돼요. 고객센터 1577-1000 디지털 ARS로 받고, 상담사 발급은 만 65세 이상이나 등록 장애인만 돼요
 - 전자증명서는 정부 전자문서지갑(건강보험25시, 정부24, 네이버, 카카오톡 등)이 있어야 받아요
-- **홈택스에서는 안 돼요.** 홈택스는 국세 증명서를 떼는 곳이라 이 서류는 정부24나 공단 홈페이지·앱에서 받아요
+- **홈택스**에서는 안 돼요. 홈택스는 국세 증명서를 떼는 곳이라 이 서류는 정부24나 공단 홈페이지·앱에서 받아요
 
 ### 정부24 온라인 발급
 
 <figure class="shot">
-  <a href="/images/articles/health-insurance-qualification-certificate-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/health-insurance-qualification-certificate-card-3.webp" width="800" height="774"><img src="/images/articles/health-insurance-qualification-certificate-card-3-m.webp" width="600" height="1023" alt="정부24에서 자격득실확인서를 떼는 4단계. 1 정부24에 간편인증, 공동·금융인증서, 모바일 신분증으로 로그인해요. 2 건강보험 자격득실 확인서를 검색해 발급하기를 눌러요. 3 주민번호 뒷자리 표시 여부와 받는 방법(출력 또는 전자문서지갑)을 골라요. 4 문서출력으로 인쇄하고 파일이 필요하면 전자문서지갑으로 받아요." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/health-insurance-qualification-certificate-info-3.webp" class="shot__zoom"><img src="/images/articles/health-insurance-qualification-certificate-info-3.webp" width="880" height="1120" alt="정부24에서 자격득실확인서를 떼는 네 단계. 1 간편인증·공동·금융인증서·모바일 신분증으로 로그인, 2 건강보험 자격득실 확인서를 검색해 발급하기, 3 주민번호 뒷자리 표시와 받는 방법 고르기, 4 문서출력으로 인쇄하고 파일은 전자문서지갑으로 받기. 출력 화면에서는 PDF 저장이 안 돼요." loading="lazy" decoding="async"></a>
   <figcaption>정부24 출력 화면에서는 PDF 저장이 안 돼요.</figcaption>
 </figure>
 
-정부24 안내상 처리기간은 즉시이고 수수료와 구비서류는 없어요. 온라인으로는 대리인이 신청할 수 없어요.
+정부24 안내상 처리기간은 즉시이고 수수료와 구비서류는 없습니다. 온라인으로는 대리인이 신청할 수 없어요.
 
-하나 주의할 게 있어요. 정부24 출력 화면에서는 위변조 방지 때문에 PDF 저장(가상 프린터)이 안 돼요. 파일이 필요하면 받는 방법을 전자문서지갑으로 고르거나 공단 홈페이지에서 받으세요.
+하나 주의할 게 있죠. 정부24 출력 화면에서는 위변조 방지 때문에 PDF 저장(가상 프린터)이 안 돼요. 파일이 필요하면 받는 방법을 전자문서지갑으로 고르거나 공단 홈페이지에서 받으세요.
 
 ### 건강보험 자격득실확인서 주민센터 무인발급기
 
-정부24 민원안내에 나온 접수기관은 국민건강보험공단 지사예요. **주민센터 창구 발급은 안내되어 있지 않아요.**
+정부24 민원안내에 나온 접수기관은 국민건강보험공단 지사입니다. 주민센터 **창구 발급**은 안내되어 있지 않습니다.
 
 대신 주민센터 안에 있는 무인민원발급기를 쓰면 돼요. 무인발급기 건강보험 증명서 7종에 자격득실확인서가 들어 있고, 정부24 안내상 24시간·무료에 본인 확인이 필요해요.
 
@@ -219,12 +221,12 @@ localSources:
 
 휴대폰에서는 공단 앱 **건강보험25시**로 받아요. 공단 안내상 앱에서는 팩스 전송과 전자증명서 두 가지로 받고, 종이로 바로 인쇄하는 프린트 발급은 홈페이지에서 해요.
 
-전자증명서는 건강보험25시, 정부24, 네이버, 카카오톡 같은 정부 전자문서지갑이 있어야 받아요. 팩스는 제출처 팩스 번호만 알면 앱에서 바로 보내요.
+전자증명서는 건강보험25시, 정부24, 네이버, 카카오톡 같은 정부 전자문서지갑이 있어야 받아요. 팩스는 제출처 팩스 번호만 알면 앱에서 바로 보냅니다.
 
 ### 건강보험 자격득실확인서 팩스 보내는 법
 
 <figure class="shot">
-  <a href="/images/articles/health-insurance-qualification-certificate-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/health-insurance-qualification-certificate-card-4.webp" width="800" height="362"><img src="/images/articles/health-insurance-qualification-certificate-card-4-m.webp" width="600" height="770" alt="자격득실확인서 팩스 보내는 법. 1 건강보험25시 앱을 열고 로그인해요. 2 전체메뉴 ></picture> 증명서에서 자격득실확인서를 골라요. 3 받는 곳 팩스 번호를 넣고 보내요." loading="lazy" decoding="async"></a>
+  <a href="/images/articles/health-insurance-qualification-certificate-info-4.webp" class="shot__zoom"><img src="/images/articles/health-insurance-qualification-certificate-info-4.webp" width="880" height="956" alt="건강보험25시 앱으로 자격득실확인서 팩스 보내는 법. 1 앱 로그인, 2 전체메뉴, 증명서, 자격득실확인서 선택, 3 받는 곳 팩스 번호를 넣고 보내기." loading="lazy" decoding="async"></a>
   <figcaption>고객센터 1577-1000 디지털 ARS로도 팩스를 받아요.</figcaption>
 </figure>
 
@@ -236,7 +238,7 @@ localSources:
 
 ## 건강보험 자격득실확인서 선택발급과 주민번호
 
-발급 화면에서 고르는 항목이 몇 가지 있어요. 화면은 바뀔 수 있으니 참고만 하고, 최종 기준은 **제출처 안내**예요.
+발급 화면에서 고르는 항목이 몇 가지 있습니다. 화면은 바뀔 수 있으니 참고만 하고, 최종 기준은 **제출처 안내**예요.
 
 - 조회 조건을 전체로 하면 직장·지역 이력이 다 나와요. 제출처가 따로 정하지 않았다면 전체로 하세요
 - 조회 조건 선택은 직장가입자나 지역가입자처럼 일부 이력만 골라 보는 거예요. 제출처가 정한 경우에 써요
@@ -248,17 +250,17 @@ localSources:
 
 종이가 필요하면 PC에서 공단 홈페이지의 프린트 발급이나 정부24로 인쇄해요. 정부24에서 인쇄가 안 되면 프린터가 '발급 불가 프린터'로 잡히지 않았는지 정부24 공지의 조치 방법을 보세요.
 
-파일이 필요하면 공단 홈페이지에서 PDF로 받거나 정부24에서 전자문서지갑으로 받아요. 정부24 출력 화면은 PDF 저장이 막혀 있어요.
+파일이 필요하면 공단 홈페이지에서 PDF로 받거나 정부24에서 전자문서지갑으로 받아요. 정부24 출력 화면은 PDF 저장이 막혀 있습니다.
 
 공단 홈페이지 PDF가 암호를 물으면 보통 **생년월일 6자리**를 넣어요. 안 열리면 발급 화면 안내 문구를 다시 확인하세요.
 
-암호 걸린 파일은 다른 서류와 잘 안 합쳐져요. 제출처가 한 파일을 원하지 않는다면 따로 내는 게 안전해요.
+암호 걸린 파일은 다른 서류와 잘 안 합쳐지죠. 제출처가 한 파일을 원하지 않는다면 따로 내는 게 안전해요.
 
 암호를 없앤 사본은 개인정보 보호가 약해지고 원본으로 인정받지 못할 수도 있어요. 꼭 합쳐야 한다면 제출처에 먼저 묻고, 진위확인이 필요한 곳이라면 원본 파일이나 팩스·전자문서로 내세요.
 
 ### 대출 서류로 낼 때
 
-은행에서 재직 기간이나 직장 가입 여부를 보려고 이 서류를 달라고 할 때가 있어요.
+은행에서 재직 기간이나 직장 가입 여부를 보려고 이 서류를 달라고 할 때가 있습니다.
 
 공단은 이 서류가 건강보험 자격 확인용이라서 대출이나 경력 증명을 위해 이력을 새로 만들어 주지는 않는다고 안내해요. 은행마다 원하는 형태(전체 이력, 주민번호 표시, 발급일 기준)가 다르니 떼기 전에 확인하세요.
 
@@ -266,11 +268,11 @@ localSources:
 
 만 14세 미만이면 법정대리인(친권자)이 공단 지사에 가요. 법정대리인 신분증과 아이의 기본증명서(상세 또는 특정)를 챙기면 돼요.
 
-만 14세 이상이면 본인이나 법정대리인이 지사에 가고, 본인이 간다면 주민등록증이나 청소년증을 챙겨요. 간편인증이 된다면 홈페이지와 앱에서도 받을 수 있어요.
+만 14세 이상이면 본인이나 법정대리인이 지사에 가고, 본인이 간다면 주민등록증이나 청소년증을 챙겨요. 간편인증이 된다면 홈페이지와 앱에서도 받을 수 있습니다.
 
 ## 건강보험 자격득실확인서 이력이 안 나오거나 다를 때
 
 - **2000년 7월 1일 이전 이력**은 보통 안 나와요. 여러 의료보험 조합이 합쳐질 때 업무에 필요한 기간 자료만 옮겨 왔기 때문이에요
 - **주민등록번호나 이름이 바뀐 경우**에는 바뀌기 전 이력이 안 나오기도 해요. 가까운 공단 지사에 문의하세요
 
-공단은 이 서류를 건강보험 자격 확인용으로 안내해요. 다른 용도로 쓸 때의 책임은 지지 않는다고 하니, 제출처가 원하는 형태부터 확인하고 건강보험25시 앱을 열어 보세요!
+공단은 이 서류를 건강보험 자격 확인용으로 안내하고, 다른 용도로 쓸 때의 책임은 지지 않는다고 합니다. 그래서 떼기 전에 제출처가 원하는 형태부터 묻는 게 가장 빠른 길이에요.
