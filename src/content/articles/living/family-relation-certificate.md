@@ -33,7 +33,7 @@ summary: 가족관계증명서는 대법원 전자가족관계등록시스템에
 thumbnail: /images/thumbnails/family-relation-certificate.webp
 ogImage: /images/og/family-relation-certificate.png
 datePublished: 2026-10-22
-dateModified: 2026-11-16
+dateModified: 2026-12-21
 researchedAt: 2026-11-01
 author: operator
 ymyl: low
@@ -79,6 +79,8 @@ faq:
   - question: 상세증명서를 달라는데 꼭 내야 하나요?
     answer: 법은 증명서를 요구하는 쪽이 목적에 필요한 최소한의 일반증명서나 특정증명서를 요구하고, 상세증명서를 요구할 때는 그 이유를 설명하도록 정하고 있어요. 왜 상세가 필요한지 물어보고, 필요한 사람만 넣는 특정증명서로 대신할 수 있는지 확인해 보세요.
 changelog:
+  - date: 2026-12-21
+    summary: 첫 문단에 발급처와 무료 여부를 먼저 두고, 그림 4개를 새로 만들었어요.
   - date: 2026-11-16
     summary: 읽기 쉽게 다시 썼어요. 발급 4단계, 비용, 형제 나오게 하는 법, 제출용과 열람용을 그림 카드로 바꾸고 문단을 짧게 나눴어요.
   - date: 2026-11-01
@@ -121,19 +123,21 @@ localSources:
     level: S1
     checkedAt: 2026-10-22
 ---
-가족관계증명서를 떼야 하는데 어디서, 어떤 종류로, 누구 것을 떼야 할지 헷갈리죠. 제출처에서 "상세로 주세요" 같은 말까지 들으면 더 막막하고요.
+제출처에서 "가족관계증명서, 상세로 주세요"라는 말을 들으면 순간 멈칫하게 되죠?
 
-저도 최근에 온라인으로 직접 떼어 봤는데요. 신청하니 바로 나왔고, 따로 돈을 내지 않고 무료로 받았어요.
+가족관계증명서는 대법원 전자가족관계등록시스템에서 **무료**로 떼요. 본인·배우자·부모·자녀 것까지 PC나 휴대폰으로 바로 되고, 종류는 일반·상세·특정 중에 고르면 됩니다.
+
+저도 최근에 온라인으로 직접 떼어 봤는데요. 신청하니 바로 나왔고, 따로 돈을 내지 않았어요.
 
 <figure class="shot">
   <a href="/images/articles/family-cert-efamily-main.webp" class="shot__zoom"><img src="/images/articles/family-cert-efamily-main.webp" width="800" height="739" alt="대법원 전자가족관계등록시스템 첫 화면. 1번 증명서 발급의 가족관계증명서, 2번 증명서 진위확인, 3번 자주하는질문의 가족관계증명서에 형제자매가 나오지 않아요 질문, 4번 무인증명서발급기 위치 메뉴가 빨간 상자로 표시돼 있어요." loading="lazy" decoding="async"></a>
-  <figcaption>대법원 전자가족관계등록시스템 첫 화면이에요. 발급, 진위확인, 무인발급기 위치를 모두 여기서 찾아요. (2026년 11월 1일 확인)</figcaption>
+  <figcaption>대법원 전자가족관계등록시스템 첫 화면이에요. 발급, 진위확인, 무인발급기 위치를 모두 여기서 찾아요.</figcaption>
 </figure>
 
 ## 가족관계증명서 인터넷 발급 방법
 
 <figure class="shot">
-  <a href="/images/articles/family-relation-certificate-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/family-relation-certificate-card-1.webp" width="800" height="774"><img src="/images/articles/family-relation-certificate-card-1-m.webp" width="600" height="981" alt="가족관계증명서 인터넷 무료 발급 4단계. 1단계 전자가족관계등록시스템에서 증명서 발급, 가족관계증명서를 누른다. 2단계 공동인증서, 금융인증서, 간편인증으로 본인 확인을 한다. 3단계 발급대상자(본인, 배우자, 부모, 자녀)와 증명서 구분(일반, 상세, 특정)을 고른다. 4단계 받는 방법(직접 인쇄 또는 전자문서지갑)을 고르고 발급한다." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/family-relation-certificate-info-1.webp" class="shot__zoom"><img src="/images/articles/family-relation-certificate-info-1.webp" width="880" height="1120" alt="가족관계증명서 인터넷 발급 네 단계. 1 전자가족관계등록시스템에서 증명서 발급, 가족관계증명서 선택, 2 공동인증서·금융인증서·간편인증으로 본인 확인, 3 발급대상자(본인·배우자·부모·자녀)와 종류(일반·상세·특정) 선택, 4 직접 인쇄나 정부24 전자문서지갑으로 받기. 365일 24시간 무료이고 직접 인쇄는 PC에서만 돼요." loading="lazy" decoding="async"></a>
   <figcaption>네 단계면 끝나요. 직접 인쇄는 PC에서만 돼요.</figcaption>
 </figure>
 
@@ -144,31 +148,31 @@ localSources:
 3. 발급대상자(본인·배우자·부모·자녀)와 증명서 구분(일반·상세·특정)을 골라요
 4. 받는 방법을 직접 인쇄나 전자문서지갑 중에서 고르고 발급해요
 
-정부24에서 검색해도 대법원 시스템으로 넘어가는 '사이트가기'가 나와요. 실제 발급은 대법원 시스템에서 하고, 홈택스에서는 발급하지 않아요.
+정부24에서 검색해도 대법원 시스템으로 넘어가는 '사이트가기'가 나와요. 실제 발급은 대법원 시스템에서 하고, 홈택스에서는 발급하지 않습니다.
 
 ### 가족관계증명서 모바일 발급
 
-휴대폰에서는 기록사항을 열람하거나 **전자증명서**로 받으면 돼요. 종이 인쇄는 PC에서만 되고요.
+휴대폰에서는 기록사항을 열람하거나 **전자증명서**로 받으면 돼요. 종이 인쇄는 PC에서만 됩니다.
 
 1. 정부24 앱을 설치하고 회원가입한 뒤 **전자문서지갑**을 먼저 만들어요
 2. 휴대폰 브라우저로 전자가족관계등록시스템에 들어가 증명서 발급을 누르고 본인 확인을 해요
 3. 받는 방법을 **전자문서지갑**으로 골라 신청해요
 4. 정부24 앱 전자문서지갑에서 증명서를 보고 제출처에 바로 내요
 
-전자증명서는 휴대폰에 파일로 저장되는 게 아니에요. 암호화된 클라우드 저장소에 보관되고 전자문서지갑으로만 보여요. 지갑 관련 문의는 전자증명서 콜센터(1600-8613)에서 받아요.
+전자증명서는 휴대폰에 파일로 저장되는 게 아니에요. 암호화된 클라우드 저장소에 보관되고 전자문서지갑으로만 보여요. 지갑 관련 문의는 전자증명서 콜센터(1600-8613)에서 받습니다.
 
 ## 가족관계증명서 발급 비용과 시간
 
 <figure class="shot">
-  <a href="/images/articles/family-relation-certificate-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/family-relation-certificate-card-2.webp" width="800" height="455"><img src="/images/articles/family-relation-certificate-card-2-m.webp" width="600" height="768" alt="가족관계증명서 발급 비용, 1통 기준. 인터넷(PC·모바일)은 본인, 배우자, 부모, 자녀 증명서를 무료로 뗀다. 무인발급기는 지문으로 확인한 본인 것만 500원이다. 주민센터나 시구청 방문은 본인, 배우자, 직계혈족까지 1,000원이다." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/family-relation-certificate-info-2.webp" class="shot__zoom"><img src="/images/articles/family-relation-certificate-info-2.webp" width="880" height="1006" alt="가족관계증명서 발급 비용, 1통 기준. 인터넷(PC·모바일)은 본인·배우자·부모·자녀 증명서 무료, 무인발급기는 지문으로 확인한 본인 것만 500원, 주민센터·시구청 방문은 본인·배우자·직계혈족 1,000원이고 신분증이 필요해요." loading="lazy" decoding="async"></a>
   <figcaption>방문할 때는 신분증을 꼭 챙기세요.</figcaption>
 </figure>
 
-인터넷(PC·모바일)은 무료이고 365일 24시간 돼요. 장애나 점검이 있을 때만 잠시 멈춰요.
+인터넷(PC·모바일)은 무료이고 365일 24시간 돼요. 장애나 점검이 있을 때만 잠시 멈추죠.
 
 무인발급기는 500원인데 시간은 설치 장소마다 달라요. 주민센터·시구청 방문은 1,000원이고 평일 근무시간에 가야 해요(기관마다 다름). 동사무소(주민센터)에 갈 때는 신분증을 꼭 챙기세요.
 
-조부모나 손자녀처럼 인터넷으로 못 떼는 가족 증명서도 방문하면 직계혈족으로 청구하면 돼요. 위임장이 있으면 대리인도 받아요. 반면 무인발급기는 지문으로 본인만 확인하니까 가족 증명서는 안 나와요.
+조부모나 손자녀처럼 인터넷으로 못 떼는 가족 증명서도 방문하면 직계혈족으로 청구하면 돼요. 위임장이 있으면 대리인도 받아요. 반면 무인발급기는 지문으로 본인만 확인하니까 가족 증명서는 안 나옵니다.
 
 가까운 무인발급기는 시스템 첫 화면 아래 **무인증명서발급기 위치**에서 찾아보세요.
 
@@ -186,7 +190,7 @@ localSources:
 
 </div>
 
-알아 두면 좋은 점이 있어요. 증명서를 요구하는 쪽은 목적에 필요한 **최소한의 일반·특정증명서**를 요구해야 해요. 상세증명서를 달라고 할 땐 이유를 설명해야 하고요.
+알아 두면 좋은 점이 있어요. 증명서를 요구하는 쪽은 목적에 필요한 **최소한의 일반·특정증명서**를 요구해야 해요. 상세증명서를 달라고 할 땐 이유를 설명해야 합니다.
 
 참고로 특정증명서에서는 등록기준지와 본을 고른 경우에만 들어가요.
 
@@ -196,18 +200,18 @@ localSources:
 
 ## 부모 배우자 자녀 증명서 발급
 
-인터넷으로는 본인, 배우자, 부모, 자녀 것만 돼요. 조부모·손자녀는 안 돼요.
+인터넷으로는 본인, 배우자, 부모, 자녀 것만 됩니다. 조부모·손자녀는 안 돼요.
 
 부모 증명서는 내 인증서로 로그인한 뒤 발급대상자에서 '가족'을 고르고 부 또는 모를 선택하면 나와요. 대리 발급은 인터넷이 안 되고, 방문할 때 발급대상자가 서명·날인한 위임장과 그 사람 신분증 사본, 신청인 신분증이 있어야 해요.
 
 ### 가족관계증명서 형제 나오게 하는 법
 
 <figure class="shot">
-  <a href="/images/articles/family-relation-certificate-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/family-relation-certificate-card-3.webp" width="800" height="362"><img src="/images/articles/family-relation-certificate-card-3-m.webp" width="600" height="770" alt="가족관계증명서에 형제자매가 나오게 하는 법. 1 내 인증서로 로그인해 본인 확인을 한다. 2 발급대상자에서 가족을 고르고 부 또는 모를 선택한다. 3 부나 모의 증명서에 자녀로 나와 형제자매가 함께 표시된다." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/family-relation-certificate-info-3.webp" class="shot__zoom"><img src="/images/articles/family-relation-certificate-info-3.webp" width="880" height="946" alt="가족관계증명서에 형제자매를 보여 주는 법. 내 증명서에는 형제자매가 나오지 않아서, 부 또는 모의 가족관계증명서를 떼면 나와 형제자매가 자녀로 함께 나와요. 내 인증서로 로그인해 발급대상자에서 가족, 부 또는 모를 고르면 되고 할아버지·할머니도 같은 증명서에 부모로 나와요." loading="lazy" decoding="async"></a>
   <figcaption>할아버지·할머니도 부나 모의 증명서로 보여 줘요.</figcaption>
 </figure>
 
-내 가족관계증명서에는 형제자매가 나오지 않아요. 형제자매 관계를 보여야 한다면 **부 또는 모의 가족관계증명서**를 떼면 돼요. 그 증명서에 자녀로 나와서 형제자매가 함께 표시되거든요.
+내 가족관계증명서에는 형제자매가 나오지 않습니다. 형제자매 관계를 보여야 한다면 **부 또는 모의 가족관계증명서**를 떼면 돼요. 그 증명서에 자녀로 나와서 형제자매가 함께 표시되거든요.
 
 다른 가족도 내 증명서에 안 나오면 이렇게 증명해요.
 
@@ -219,18 +223,18 @@ localSources:
 | 2008년 이후 돌아가신 배우자·부모·자녀 | 내 인증서로 그 사람의 증명서 발급 가능 |
 | 2007년 12월 31일 이전에 돌아가신 가족 | 가족관계등록부가 없어 증명서에 나오지 않음(부모는 이름·성별만). 제적등본으로 확인 |
 
-내 일반증명서에 안 나오는 자녀(사망한 자녀, 혼인 외 자녀, 이전 혼인의 자녀)는 상세증명서에는 나와요.
+내 일반증명서에 안 나오는 자녀(사망한 자녀, 혼인 외 자녀, 이전 혼인의 자녀)도 상세증명서에는 나오죠.
 
 ## 가족관계증명서 제출용 열람용 받는 방법
 
 <figure class="shot">
-  <a href="/images/articles/family-relation-certificate-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/family-relation-certificate-card-4.webp" width="800" height="496"><img src="/images/articles/family-relation-certificate-card-4-m.webp" width="600" height="1007" alt="가족관계증명서 제출용과 열람용 비교. 제출용은 PC에서 직접 인쇄한 종이 증명서와 정부24 앱 전자문서지갑의 제출 기능으로 내는 공식 전자증명서다. 전자문서지갑은 발급일부터 90일 동안 제출할 수 있다. 열람용은 지갑에서 내려받은 파일과 화면 캡처로 제출용으로 못 쓰고, 팩스로 받는 서비스는 없다." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/family-relation-certificate-info-4.webp" class="shot__zoom"><img src="/images/articles/family-relation-certificate-info-4.webp" width="880" height="1122" alt="가족관계증명서 제출용과 열람용. 제출용은 PC에서 직접 인쇄한 종이 증명서와 전자문서지갑의 제출 기능으로 낸 전자증명서이고, 열람용은 지갑에서 내려받은 파일과 화면 캡처예요. 전자문서지갑은 발급일부터 90일 동안 제출할 수 있어요." loading="lazy" decoding="async"></a>
   <figcaption>내려받은 파일을 그대로 내면 안 돼요.</figcaption>
 </figure>
 
 발급할 때 주민등록번호 일부를 가릴 수 있어요. 제출처가 뒷자리까지 달라고 하지 않았다면 가려서 내는 게 좋아요.
 
-받는 방법은 두 가지예요. 직접 인쇄는 종이 증명서이고 PC에서만 돼요. 전자문서지갑은 정부24 앱으로 받는 공식 전자증명서인데, 발급일부터 **90일 동안** 지갑에서 개인·기관에 바로 내면 돼요.
+받는 방법은 두 가지입니다. 직접 인쇄는 종이 증명서이고 PC에서만 돼요. 전자문서지갑은 정부24 앱으로 받는 공식 전자증명서인데, 발급일부터 **90일 동안** 지갑에서 개인·기관에 바로 내면 돼요.
 
 여기서 조심할 게 있어요. 지갑에서 파일로 내려받으면 **열람용**이 돼서 제출용으로 못 써요. 제출할 땐 지갑의 제출 기능을 쓰거나 PC에서 직접 인쇄하세요.
 
@@ -242,7 +246,7 @@ localSources:
 - 종이가 필요하면 PC에서 받는 방법을 '직접 인쇄'로 골라 발급해요
 - 팩스로 받는 서비스는 없어요
 
-증명서는 인쇄 전에 PDF로 만들어져 화면에 떠요. 크롬·엣지는 PDF 뷰어가 들어 있어서 따로 설치할 게 없어요.
+증명서는 인쇄 전에 PDF로 만들어져 화면에 떠요. 크롬·엣지는 PDF 뷰어가 들어 있어서 따로 설치할 게 없습니다.
 
 ## 가족관계증명서 발급 안됨
 
@@ -264,6 +268,6 @@ localSources:
 
 ### 은행·보험사 앱에서 자동 제출이 안 된다면
 
-법원은 앱이 가족관계증명서를 자동으로 가져가는 방식(스크래핑)을 제한한다고 안내했어요. 일부 기관에는 한시적 유예를 적용했고요.
+법원은 앱이 가족관계증명서를 자동으로 가져가는 방식(스크래핑)을 제한한다고 안내했어요. 일부 기관에는 한시적 유예를 적용했습니다.
 
-서비스마다 지원 여부가 달라요. 막히면 직접 발급해서 내거나, 전자문서지갑으로 제출이 되는지 확인해 보세요!
+서비스마다 지원 여부가 다릅니다. 막히면 직접 발급해서 내거나, 전자문서지갑으로 받아 주는지 그 기관에 물어보면 돼요.
