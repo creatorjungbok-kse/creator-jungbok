@@ -2,7 +2,7 @@
 title: 퇴직금 세금 계산기 몇 퍼센트 떼고 근속연수별 세후 얼마 남나
 seoTitle: 퇴직금 세금 계산기 몇 퍼센트 떼나
 cardTitle: 퇴직금 세금 계산기
-description: 퇴직금 세금(퇴직소득세)은 월급 500만원 이하·근속 5년 이하면 1%에서 2% 안팎이에요. 계산 순서와 근속연수별 세후 표를 정리했어요.
+description: 퇴직금 세금(퇴직소득세)은 월급 500만원 이하·근속 5년 이하면 1%에서 2% 안팎이에요. 계산 순서와 근속연수별 세후 표, IRP 환급 방법을 정리했습니다.
 subcategory: job-loss
 contentType: guide
 contentMode: evergreen
@@ -24,7 +24,7 @@ summary: 퇴직금에는 월급처럼 근로소득세가 아니라 퇴직소득�
 thumbnail: /images/thumbnails/severance-pay-tax.webp
 ogImage: /images/og/severance-pay-tax.png
 datePublished: 2026-10-25
-dateModified: 2026-11-16
+dateModified: 2026-12-22
 researchedAt: 2026-10-27
 author: operator
 ymyl: medium
@@ -74,6 +74,8 @@ faq:
   - question: 퇴직금 세금 계산기와 실제로 뗀 세금이 다르면요?
     answer: 비과세 퇴직소득, 중간정산이나 여러 번 받은 퇴직금의 정산, 임원 퇴직금 한도가 있으면 결과가 달라질 수 있어요. 실제로 뗀 세금은 회사가 주는 퇴직소득 원천징수영수증이 기준이에요.
 changelog:
+  - date: 2026-12-22
+    summary: 계산 예시로 바로 시작하게 첫머리를 바꾸고, 겹치던 국세청 사례 문단을 하나로 줄였어요. 연금 감면은 수령 기간이 아니라 수령 연차 기준(1년차부터 10년차 30%, 11년차부터 40%, 21년차부터 50%)으로 고치고 그림 4개를 새로 만들었어요.
   - date: 2026-11-16
     summary: 읽기 쉽게 다시 썼어요. 근속연수별 세금 비율, 계산 순서 예시, 일시금과 IRP 차이, 환급 순서를 그림 카드로 바꾸고 법조문 번호를 뺐어요.
   - date: 2026-10-28
@@ -126,13 +128,13 @@ localSources:
     level: S1
     checkedAt: 2026-10-25
 ---
-퇴직금 받을 날이 다가오면 '세금 떼고 나면 얼마 남지?'가 제일 궁금하시죠?
+월급 500만원으로 10년 일하고 퇴직금 5,000만원을 받으면 세금은 **74만 8천원**이에요. 퇴직금의 1.5% 정도죠.
 
-월급처럼 10% 넘게 떼일까 걱정하는 분도 많은데, 퇴직금은 계산 방식이 달라서 생각보다 훨씬 적게 떼요. 근속연수별로 실제 얼마인지 숫자로 정리했고, 위 **퇴직금 세금 계산기**에 내 퇴직금과 근무 기간을 넣으면 바로 나와요.
+월급처럼 10% 넘게 떼일까 걱정하는 분도 많지만, 퇴직금은 계산 방식이 달라서 생각보다 훨씬 적게 뗍니다. 내 퇴직금은 위 **퇴직금 세금 계산기**에 금액과 근무 기간만 넣으면 나와요.
 
 ## 퇴직금 세금 몇 퍼센트 떼나
 
-퇴직금에는 **퇴직소득세**와 그 10%인 **지방소득세**가 붙어요. 월급처럼 세율을 그대로 곱하지 않고, 일한 햇수만큼 공제를 크게 해 준 뒤 계산하거든요.
+퇴직금에는 **퇴직소득세**와 그 10%인 **지방소득세**가 붙어요. 월급처럼 세율을 그대로 곱하지 않고, 일한 햇수만큼 공제를 크게 해 준 뒤 계산합니다.
 
 그래서 월급 300만원에서 500만원, 근속 5년 이하라면 세금은 **퇴직금의 1%에서 2% 안팎**이에요. 오래 일할수록 더 낮아지고, 월급이 많고 근무 기간이 짧을수록 비율은 올라가요.
 
@@ -158,7 +160,7 @@ localSources:
 ### 근속연수에 따라 달라지는 세금
 
 <figure class="shot">
-  <a href="/images/articles/severance-pay-tax-card-1.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-pay-tax-card-1.webp" width="800" height="509"><img src="/images/articles/severance-pay-tax-card-1-m.webp" width="600" height="759" alt="퇴직금 5,000만원을 받을 때 근속연수별 세금 비율. 퇴직소득세와 지방소득세를 더한 세금은 3년 근무 4,138,200원으로 8.3%, 5년 근무 2,358,120원으로 4.7%, 10년 근무 748,000원으로 1.5%, 20년 근무는 0원이다." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/severance-pay-tax-info-1.webp" class="shot__zoom"><img src="/images/articles/severance-pay-tax-info-1.webp" width="880" height="1048" alt="퇴직금 5,000만원을 받을 때 근속연수별 세금. 퇴직소득세와 지방소득세를 더하면 3년 근무 4,138,200원(8.3%), 5년 근무 2,358,120원(4.7%), 10년 근무 748,000원(1.5%), 20년 근무 0원이에요. 비과세 소득 없음, 지방소득세 10원 미만 버림 기준이에요." loading="lazy" decoding="async"></a>
   <figcaption>같은 5,000만원이라도 오래 일할수록 세금이 크게 줄어요.</figcaption>
 </figure>
 
@@ -197,14 +199,12 @@ localSources:
 2. **근무 기간**을 년과 개월로 넣어요. 입사일부터 퇴사일까지예요. 1년이 안 되는 기간이 있으면 개월이든 며칠이든 1년을 더해 계산해요(4년 3개월 → 5년). 며칠만 남았다면 개월에 1을 넣으면 돼요
 3. 결과에서 **세후 퇴직금**과 떼는 세금(퇴직소득세 + 지방소득세)을 봐요. '계산 과정 보기'를 누르면 아래 6단계 숫자가 다 나와요
 
-계산기는 소득세법 공제표와 세율로 계산해요. 국세청 계산 사례(20년 근무, 퇴직금 1억원 → 퇴직소득세 112만원)와 같은 결과가 나와요.
-
-다만 비과세 퇴직소득, 중간정산 정산, 임원 퇴직금 한도는 반영하지 않아요. 이런 경우엔 홈택스 모의계산이나 원천징수영수증으로 확인하세요.
+계산기는 소득세법 공제표와 세율로 계산해요. 다만 비과세 퇴직소득, 중간정산 정산, 임원 퇴직금 한도는 반영하지 않아서, 이런 경우엔 홈택스 모의계산이나 원천징수영수증이 기준입니다.
 
 ## 퇴직금 퇴직소득세 계산 순서
 
 <figure class="shot">
-  <a href="/images/articles/severance-pay-tax-card-2.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-pay-tax-card-2.webp" width="800" height="913"><img src="/images/articles/severance-pay-tax-card-2-m.webp" width="600" height="1210" alt="퇴직소득세 계산 순서 예시. 10년 근무하고 퇴직금 5,000만원을 받으면 1 근속연수공제 1,500만원을 빼고, 2 근속연수로 나누고 12를 곱한 환산급여는 4,200만원, 3 환산급여공제 2,840만원을 빼면 과세표준 1,360만원, 4 세율 6%를 곱해 81.6만원, 5 12로 나누고 10년을 곱해 퇴직소득세 68만원에 지방소득세 6.8만원을 더하면 74.8만원이다." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/severance-pay-tax-info-2.webp" class="shot__zoom"><img src="/images/articles/severance-pay-tax-info-2.webp" width="880" height="1342" alt="10년 근무하고 퇴직금 5,000만원을 받을 때 퇴직소득세 계산 순서. 1 근속연수공제 1,500만원을 빼요. 2 10년으로 나누고 12를 곱한 환산급여는 4,200만원이에요. 3 환산급여공제 2,840만원을 빼요. 4 과세표준 1,360만원에 6%를 곱하면 81.6만원. 5 12로 나누고 10년을 곱한 퇴직소득세는 68만원. 6 지방소득세 6.8만원을 더하면 떼는 세금은 74.8만원이에요." loading="lazy" decoding="async"></a>
   <figcaption>세금은 74.8만원(약 1.5%), 세후 퇴직금은 약 4,925만원이에요.</figcaption>
 </figure>
 
@@ -240,12 +240,12 @@ localSources:
 
 퇴직금이 근속연수공제보다 적으면 퇴직금만큼만 공제되고 세금은 없어요.
 
-국세청 계산 사례(20년 근무, 퇴직금 1억원)도 퇴직소득세가 112만원이라 위 계산과 결과가 같아요. 지방소득세 11.2만원을 더하면 123.2만원이에요.
+국세청 계산 사례(20년 근무, 퇴직금 1억원)도 퇴직소득세가 112만원으로, 이 순서대로 계산한 결과와 같아요. 지방소득세 11.2만원을 더하면 123.2만원이죠.
 
 ## 퇴직금 일시금과 IRP 세금 떼는 시점
 
 <figure class="shot">
-  <a href="/images/articles/severance-pay-tax-card-3.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-pay-tax-card-3.webp" width="800" height="456"><img src="/images/articles/severance-pay-tax-card-3-m.webp" width="600" height="881" alt="퇴직금 일시금과 IRP 세금 차이. 일시금은 회사가 퇴직금을 줄 때 퇴직소득세와 지방소득세를 떼고 주며, 받은 날부터 60일 안에 IRP에 넣으면 뗀 세금을 돌려받는다. IRP 등 연금계좌로 받으면 연금 외로 꺼내기 전까지 세금을 떼지 않고, 연금으로 나눠 받으면 수령 기간에 따라 세금이 30%부터 50%까지 줄어든다." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/severance-pay-tax-info-3.webp" class="shot__zoom"><img src="/images/articles/severance-pay-tax-info-3.webp" width="880" height="1174" alt="퇴직금 일시금과 IRP 연금계좌 차이. 일시금은 받을 때 바로 회사가 세금을 떼고, 60일 안에 IRP에 넣으면 환급받아요. IRP 연금계좌는 연금 외로 꺼낼 때 세금을 떼고, 연금으로 받으면 1년차부터 10년차 30%, 11년차부터 40%, 21년차부터 50% 세금이 줄어요." loading="lazy" decoding="async"></a>
   <figcaption>IRP는 세금을 없애는 게 아니라 꺼낼 때까지 미뤄 줘요.</figcaption>
 </figure>
 
@@ -258,11 +258,11 @@ IRP 같은 연금계좌로 받으면 연금 외로 꺼내기 전까지는 세금
 ### 이미 뗀 퇴직금 세금 환급받는 법
 
 <figure class="shot">
-  <a href="/images/articles/severance-pay-tax-card-4.webp" class="shot__zoom"><picture><source media="(min-width: 768px)" srcset="/images/articles/severance-pay-tax-card-4.webp" width="800" height="387"><img src="/images/articles/severance-pay-tax-card-4-m.webp" width="600" height="939" alt="이미 뗀 퇴직금 세금을 IRP로 환급받는 순서. 1 퇴사일이 아니라 실제로 받은 날부터 60일 안인지 확인한다. 2 IRP 계좌가 없으면 은행·증권사 앱에서 만든다. 3 IRP에 넣으면서 금융회사에 과세이연계좌신고서를 낸다. 4 금융회사가 신고서를 회사에 보내고 회사가 뗀 세금을 IRP 계좌로 환급한다." loading="lazy" decoding="async"></picture></a>
+  <a href="/images/articles/severance-pay-tax-info-4.webp" class="shot__zoom"><img src="/images/articles/severance-pay-tax-info-4.webp" width="880" height="1276" alt="이미 뗀 퇴직금 세금을 돌려받는 순서. 퇴직금을 실제로 받은 날부터 60일 안이어야 하고 퇴사일 기준이 아니에요. 1 은행·증권사 앱에서 IRP 계좌를 만들어요. 2 퇴직금을 넣고 금융회사에 과세이연계좌신고서를 내요. 3 금융회사가 신고서를 회사에 보내고 회사가 세금을 환급해요. 4 환급금은 내 통장이 아니라 IRP 계좌로 들어와요." loading="lazy" decoding="async"></a>
   <figcaption>환급금은 내 통장이 아니라 IRP 계좌로 들어와요.</figcaption>
 </figure>
 
-퇴직금을 일시금으로 받아 세금이 이미 떼였어도 괜찮아요. **받은 날부터 60일 안에** IRP 같은 연금계좌에 넣으면 뗀 세금을 돌려받아요.
+퇴직금을 일시금으로 받아 세금이 이미 떼였어도 늦지 않았어요. **받은 날부터 60일 안에** IRP 같은 연금계좌에 넣으면 뗀 세금을 돌려받아요.
 
 1. 퇴직금을 받은 날을 확인해요. 60일은 퇴사일이 아니라 **실제로 받은 날**부터 세요
 2. IRP 계좌가 없으면 은행·증권사 앱에서 만들어요
@@ -274,13 +274,15 @@ IRP 같은 연금계좌로 받으면 연금 외로 꺼내기 전까지는 세금
 
 일부만 넣으면 넣은 금액 비율만큼만 환급돼요. 회사가 폐업했다면 금융회사가 세무서에 신고서를 내고, 세무서가 직접 환급해 주기도 해요.
 
-환급은 세금을 없애 주는 게 아니라 **꺼낼 때까지 미뤄 주는 것**이에요. 나중에 연금으로 나눠 받으면 수령 기간에 따라 세금이 줄어요.
+환급은 세금을 없애 주는 게 아니라 **꺼낼 때까지 미뤄 주는 것**이에요. 나중에 연금으로 나눠 받으면 몇 년차에 받느냐에 따라 세금이 줄어요.
 
-| 연금 수령 기간 | 줄어드는 세금 |
+| 연금 수령 연차 | 줄어드는 세금 |
 |---|---|
-| 10년 이하 | 30% |
-| 10년 초과 | 40% |
-| 20년 초과 | 50% |
+| 1년차부터 10년차 | 30% |
+| 11년차부터 | 40% |
+| 21년차부터 | 50% |
+
+21년차부터 50% 구간은 2026년에 받는 연금부터 적용돼요.
 
 ## 내 퇴직금 세금 확인하는 곳
 
@@ -288,6 +290,4 @@ IRP 같은 연금계좌로 받으면 연금 외로 꺼내기 전까지는 세금
 - **홈택스 모의계산**은 오른쪽 위 '모의계산'에서 '퇴직소득 세액계산'을 고르고 입사일, 퇴사일, 퇴직금을 넣어요
 - **원천징수영수증**에는 실제로 뗀 세금이 적혀 있어요. 회사는 퇴직소득을 준 날이 속한 달의 다음 달 말일까지 이걸 줘야 해요
 
-중간정산을 받았거나 퇴직금을 여러 번 받았다면 '퇴직소득 세액정산' 규정 때문에 계산이 달라질 수 있어요. 회사 담당자나 국세청 상담센터(국번 없이 126)에 물어보는 게 정확해요.
-
-월급 500만원으로 10년 일해 퇴직금 5,000만원을 받으면 세금은 74만 8천원, 세후 약 4,925만원이에요. 근속연수가 길수록, 그리고 IRP에 넣어 연금으로 받을수록 세금은 더 줄어드니 받기 전에 계산기부터 돌려 보세요!
+중간정산을 받았거나 퇴직금을 여러 번 받았다면 '퇴직소득 세액정산' 규정 때문에 계산이 달라질 수 있어요. 회사 담당자나 국세청 상담센터(국번 없이 126)에 물어보는 게 정확합니다.
