@@ -56,7 +56,7 @@ faq:
   - question: CLAUDE.md는 어디에 두나요?
     answer: 작업하는 폴더(프로젝트 폴더)에 ./CLAUDE.md로 두면 그 프로젝트에서, 내 홈 폴더 안 .claude 폴더에 CLAUDE.md로 두면 모든 프로젝트에서 읽어요. 클로드 코드에서 /init을 입력하면 처음 파일을 자동으로 만들어 줘요.
   - question: 클로드가 지난 대화를 기억하나요?
-    answer: 메모리 기능이 있어서 대화를 바탕으로 기억을 만들 수 있어요. 지난 대화를 검색해 참고하는 기능은 Pro, Max, Team, Enterprise 같은 유료 플랜에서 돼요.
+    answer: 메모리 기능이 있어서 대화를 바탕으로 기억을 만들 수 있어요. 지난 대화를 검색해 참고하는 기능은 Pro, Max, Ultra, Team, Enterprise 같은 유료 플랜에서 돼요.
 related: [/digital/claude-pricing/, /digital/claude-code-pricing/, /digital/claude-discount/]
 sourceIds: [local:help-start, local:help-signin, local:code-setup, local:help-projects, local:help-upload, local:help-memory, local:help-instructions, local:code-memory]
 localSources:
